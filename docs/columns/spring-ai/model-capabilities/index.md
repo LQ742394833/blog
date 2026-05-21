@@ -16,6 +16,7 @@ category: SpringAI 知识技术专栏/专题深化/模型能力
 
 这一分类用于沉淀不同模型能力的选型和使用经验。它承接 `SpringAI 菜鸟教程` 中的入门章节：
 
+- [主流大模型综合对比：能力、场景、接受度与性价比](/columns/spring-ai/model-capabilities/mainstream-llm-comparison)
 - [多模态模型选择和使用](/spring-ai/04-multimodal-models)
 - [向量模型的使用](/spring-ai/05-embedding-models)
 

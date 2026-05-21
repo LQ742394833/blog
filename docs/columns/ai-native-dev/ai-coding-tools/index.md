@@ -26,6 +26,7 @@ category: AI 原生开发效率专栏/AI 编程工具
 
 ## 建议文章
 
+- [Vibe Coding 主流大模型 + IDE 组合对比](/columns/ai-native-dev/ai-coding-tools/vibe-coding-model-ide-comparison)
 - Cursor 入门：用自然语言修改一个 Java 项目。
 - IntelliJ IDEA 用户如何接入 AI 编程插件。
 - 如何给 AI 提供高质量项目上下文。

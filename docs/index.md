@@ -1,44 +1,41 @@
 ---
-title: LLCode博客
-description: LLCode 的个人技术教程站，聚焦 Java、AI 应用开发与工程实践。
+layout: home
+title: 首页
+description: LLCoding 的个人技术教程站，聚焦 Java、AI 应用开发与工程实践。
 date: 2026-05-21
 tags:
-  - LLCode
+  - LLCoding
   - 技术博客
 category: 首页
+hero:
+  name: LLCoding博客
+  text: Java 工程师的 AI 应用与工程化笔记
+  tagline: 系统整理 Spring AI、Vibe Coding、RAG、Agent、本地大模型和企业级工程化实践。
+  image:
+    src: /images/llcode-logo.svg
+    alt: LLCoding博客
+  actions:
+    - theme: brand
+      text: 技术专栏
+      link: /columns/
+    - theme: alt
+      text: SpringAI 菜鸟教程
+      link: /spring-ai/
+features:
+  - title: SpringAI 知识技术专栏
+    details: 从 Spring Boot 接入大模型开始，延伸到 Prompt、Function Calling、RAG、Agent、本地模型和企业级工程化。
+    link: /columns/spring-ai/
+    linkText: 进入专栏
+  - title: AI 原生开发效率专栏
+    details: 面向 Java 工程师整理 Vibe Coding、AI 编程工具、MCP、Prompt 驱动开发和 Coding Agent 工作流。
+    link: /columns/ai-native-dev/
+    linkText: 查看路线
+  - title: SpringAI 菜鸟教程
+    details: 按顺序跑通 ChatClient、多模态模型、向量模型、提示词工程、工具调用和 RAG 的最小可用示例。
+    link: /spring-ai/
+    linkText: 开始学习
+  - title: 博客部署与维护
+    details: 使用 VitePress 编写 Markdown 内容，源码托管到 Gitee，静态站点通过 Cloudflare Pages 发布。
+    link: /articles/deploy-and-maintenance
+    linkText: 查看维护流程
 ---
-
-# LLCode博客
-
-这里是 LLCode 的个人技术教程站，主要记录 Java、AI 应用开发、工具链和项目实战经验。
-
-## 当前专题
-
-### 技术专栏
-
-按“专栏 -> 分类 -> 文章”组织长期内容，例如 `SpringAI 知识技术专栏 -> AI学习 -> AI学习路线`。
-
-[查看技术专栏](/columns/)
-
-推荐先从两条路线开始：
-
-- [Java 工程师 Vibe Coding 路线](/columns/ai-native-dev/vibe-coding/java-vibe-coding-roadmap)
-- [Java AI 应用工程路线](/columns/spring-ai/ai-learning/java-ai-application-roadmap)
-
-### SpringAI 菜鸟教程
-
-归属于 `SpringAI 知识技术专栏`。从一个能跑通的 Spring Boot + Spring AI 示例开始，逐步学习 ChatClient、Prompt 模板、OpenAI 兼容模型接入和 RAG 基础。
-
-[开始阅读](/spring-ai/)
-
-## 内容方向
-
-- Java 后端开发
-- Spring Boot 与 Spring AI
-- AI 应用工程化
-- 静态博客搭建、部署与维护
-- 开发工具与效率实践
-
-## 维护方式
-
-本站基于 VitePress 构建，内容用 Markdown 编写，源码建议放在 Gitee，静态网站通过 Cloudflare Pages 发布。

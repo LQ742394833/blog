@@ -1,0 +1,159 @@
+import { defineConfig } from 'vitepress'
+
+export default defineConfig({
+  title: 'LLCoding博客',
+  titleTemplate: 'LLCoding博客 | :title',
+  description: '专注 Java、AI 应用开发和工程实践的个人技术教程站',
+  lang: 'zh-CN',
+  cleanUrls: true,
+  lastUpdated: true,
+  appearance: true,
+  head: [
+    ['link', { rel: 'icon', type: 'image/svg+xml', href: '/images/llcode-logo.svg' }]
+  ],
+  themeConfig: {
+    logo: '/images/llcode-logo.svg',
+    nav: [
+      { text: '首页', link: '/' },
+      { text: '技术专栏', link: '/columns/' },
+      { text: '技术文章', link: '/articles/' },
+      { text: '关于 LLCoding', link: '/about' }
+    ],
+    sidebar: {
+      '/spring-ai/': [
+        {
+          text: 'SpringAI 菜鸟教程',
+          items: [
+            { text: '教程介绍', link: '/spring-ai/' },
+            { text: '01. Spring AI 是什么', link: '/spring-ai/01-intro' },
+            { text: '02. Spring Boot 项目搭建', link: '/spring-ai/02-quick-start' },
+            { text: '03. 第一个 ChatClient 示例', link: '/spring-ai/03-chat-client' },
+            { text: '04. 多模态模型选择和使用', link: '/spring-ai/04-multimodal-models' },
+            { text: '05. 向量模型的使用', link: '/spring-ai/05-embedding-models' },
+            { text: '06. 提示词工程', link: '/spring-ai/04-prompt-template' },
+            { text: '07. Function Calling', link: '/spring-ai/05-function-calling' },
+            { text: '08. RAG 增强检索', link: '/spring-ai/05-rag-basic' },
+            { text: '09. 常见错误与排查', link: '/spring-ai/06-troubleshooting' }
+          ]
+        }
+      ],
+      '/articles/': [
+        {
+          text: '技术文章',
+          items: [
+            { text: '文章列表', link: '/articles/' },
+            { text: '博客部署与维护', link: '/articles/deploy-and-maintenance' }
+          ]
+        }
+      ],
+      '/columns/ai-native-dev/': [
+        {
+          text: 'AI 原生开发效率专栏',
+          items: [
+            { text: '专栏介绍', link: '/columns/ai-native-dev/' },
+            {
+              text: 'Vibe Coding 入门',
+              collapsed: false,
+              items: [
+                { text: '分类介绍', link: '/columns/ai-native-dev/vibe-coding/' },
+                { text: 'Java 工程师 Vibe Coding 路线', link: '/columns/ai-native-dev/vibe-coding/java-vibe-coding-roadmap' }
+              ]
+            },
+            {
+              text: 'AI 编程工具',
+              collapsed: false,
+              items: [
+                { text: '分类介绍', link: '/columns/ai-native-dev/ai-coding-tools/' },
+                { text: '模型 + IDE 组合对比', link: '/columns/ai-native-dev/ai-coding-tools/vibe-coding-model-ide-comparison' }
+              ]
+            },
+            { text: 'Prompt 驱动开发', link: '/columns/ai-native-dev/prompt-driven-development/' },
+            { text: 'MCP 与工具连接', link: '/columns/ai-native-dev/mcp-tools/' },
+            { text: 'Coding Agent', link: '/columns/ai-native-dev/coding-agent/' }
+          ]
+        }
+      ],
+      '/columns/spring-ai/': [
+        {
+          text: 'SpringAI 知识技术专栏',
+          items: [
+            { text: '专栏介绍', link: '/columns/spring-ai/' },
+            { text: '菜鸟教程', link: '/spring-ai/' },
+            {
+              text: 'AI学习',
+              collapsed: true,
+              items: [
+                { text: '分类介绍', link: '/columns/spring-ai/ai-learning/' },
+                { text: 'AI学习路线：从概念到应用', link: '/columns/spring-ai/ai-learning/ai-learning-roadmap' },
+                { text: 'Java AI 应用工程路线', link: '/columns/spring-ai/ai-learning/java-ai-application-roadmap' }
+              ]
+            },
+            {
+              text: '专题深化',
+              collapsed: false,
+              items: [
+                {
+                  text: '模型能力',
+                  collapsed: false,
+                  items: [
+                    { text: '分类介绍', link: '/columns/spring-ai/model-capabilities/' },
+                    { text: '主流大模型综合对比', link: '/columns/spring-ai/model-capabilities/mainstream-llm-comparison' }
+                  ]
+                },
+                { text: 'Prompt 工程', link: '/columns/spring-ai/prompt-engineering/' },
+                { text: 'Function Calling', link: '/columns/spring-ai/function-calling/' },
+                { text: 'RAG 增强检索', link: '/columns/spring-ai/rag/' },
+                { text: 'Agent 开发', link: '/columns/spring-ai/agent-development/' },
+                { text: '大模型本地搭建', link: '/columns/spring-ai/local-llm-deployment/' },
+                { text: '本地大模型微调', link: '/columns/spring-ai/local-llm-finetuning/' },
+                { text: '企业级工程化', link: '/columns/spring-ai/enterprise-engineering/' }
+              ]
+            },
+            {
+              text: '项目实战',
+              collapsed: true,
+              items: [
+                { text: '分类介绍', link: '/columns/spring-ai/project-practice/' }
+              ]
+            }
+          ]
+        }
+      ],
+      '/columns/': [
+        {
+          text: '技术专栏',
+          items: [
+            { text: '专栏首页', link: '/columns/' },
+            { text: 'AI 原生开发效率专栏', link: '/columns/ai-native-dev/' },
+            { text: 'SpringAI 知识技术专栏', link: '/columns/spring-ai/' }
+          ]
+        }
+      ]
+    },
+    socialLinks: [
+      { icon: 'github', link: 'https://github.com/' }
+    ],
+    search: {
+      provider: 'local'
+    },
+    outline: {
+      level: [2, 3],
+      label: '本页目录'
+    },
+    docFooter: {
+      prev: '上一篇',
+      next: '下一篇'
+    },
+    lastUpdated: {
+      text: '最后更新',
+      formatOptions: {
+        dateStyle: 'medium',
+        timeStyle: 'short'
+      }
+    },
+    darkModeSwitchLabel: '切换深色模式',
+    sidebarMenuLabel: '菜单',
+    returnToTopLabel: '返回顶部',
+    langMenuLabel: '语言'
+  }
+})
