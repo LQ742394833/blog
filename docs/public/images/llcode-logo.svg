@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img" aria-label="LLCode logo">
+  <rect width="96" height="96" rx="18" fill="#111827"/>
+  <path d="M24 24h10v38h24v10H24V24Z" fill="#38bdf8"/>
+  <path d="M44 24h10v38h18v10H44V24Z" fill="#a3e635"/>
+  <path d="M67 33l10 15-10 15-7-4 7-11-7-11 7-4Z" fill="#f8fafc"/>
+</svg>

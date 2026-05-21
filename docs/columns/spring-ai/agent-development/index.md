@@ -1,0 +1,174 @@
+---
+title: Agent 开发
+description: SpringAI 知识技术专栏下的 Agent 开发分类，整理 Agent Loop、Planning、Tool Use、Memory 和多步骤任务。
+date: 2026-05-21
+tags:
+  - AI Agent
+  - Spring AI
+category: SpringAI 知识技术专栏/专题深化/Agent 开发
+---
+
+# Agent 开发
+
+Agent 不是一个更长的 Prompt，而是一种任务执行架构。普通聊天通常是“一问一答”，Agent 则会围绕一个目标多次规划、调用工具、观察结果、继续执行，直到任务完成或触发终止条件。
+
+它位于菜鸟教程之后，适合在掌握 ChatClient、Prompt、Function Calling 和 RAG 之后学习。
+
+## 和菜鸟教程的关系
+
+- 菜鸟教程：先掌握模型调用、工具调用和知识库问答这些 Agent 的基础能力。
+- Agent 开发：把这些能力组合成可规划、可执行、可观察、可重试的任务循环。
+
+## Agent Loop
+
+典型循环：
+
+```text
+Goal
+  -> Plan
+  -> Act
+  -> Observe
+  -> Reflect
+  -> Done / Continue
+```
+
+Java 后端里可以把它理解成一个状态机，而不是单纯的聊天接口。
+
+## 最小 Agent 状态对象
+
+```java
+public record AgentState(
+    String goal,
+    List<String> steps,
+    List<String> observations,
+    int round,
+    boolean finished
+) {
+}
+```
+
+每轮执行时，都把目标、已执行步骤、观察结果和轮次传给模型，让模型决定下一步。
+
+## 简化版 Agent Loop 示例
+
+```java
+public String runAgent(String goal) {
+    AgentState state = new AgentState(goal, new ArrayList<>(), new ArrayList<>(), 0, false);
+
+    while (!state.finished() && state.round() < 5) {
+        String nextAction = chatClient.prompt()
+            .system("""
+                你是任务规划 Agent。
+                请根据目标和观察结果决定下一步。
+                只能返回 SEARCH_KB、CALL_TOOL、FINAL_ANSWER 三种动作之一。
+                """)
+            .user("""
+                目标：%s
+                已执行步骤：%s
+                观察结果：%s
+                """.formatted(state.goal(), state.steps(), state.observations()))
+            .call()
+            .content();
+
+        state = executeNextAction(state, nextAction);
+    }
+
+    return buildFinalAnswer(state);
+}
+```
+
+这个示例只是说明结构。生产实现要把动作类型、参数、工具结果和异常都结构化。
+
+## 工具调用和 RAG 的组合
+
+Agent 常见能力组合：
+
+```text
+用户目标：帮我分析订单异常并给处理建议
+  -> RAG 检索订单处理规范
+  -> Tool Calling 查询订单状态
+  -> Tool Calling 查询物流信息
+  -> 模型综合规范和实时数据
+  -> 输出处理建议
+```
+
+Agent 的价值在于多步骤组合，而不是只调用一个工具。
+
+## Memory 设计
+
+Agent 需要记忆，但记忆不能无限增长。
+
+常见类型：
+
+- 短期记忆：当前会话中的最近消息。
+- 任务记忆：当前任务的步骤和观察结果。
+- 长期记忆：用户偏好、历史任务摘要、知识库。
+
+Java 应用里建议把任务记忆持久化：
+
+```java
+public record AgentRunRecord(
+    String runId,
+    String userId,
+    String goal,
+    String status,
+    String currentStep,
+    String summary
+) {
+}
+```
+
+这样失败后可以重试，也方便审计。
+
+## 终止条件
+
+Agent 必须有明确终止条件：
+
+- 达到最大轮次。
+- 工具调用失败次数超过阈值。
+- 模型输出 `FINAL_ANSWER`。
+- 用户取消任务。
+- 超过时间限制。
+- 触发安全策略。
+
+不要让 Agent 无限循环。
+
+## Multi-Agent 协作
+
+多 Agent 不是越多越好。只有当任务确实需要角色分工时才引入。
+
+常见模式：
+
+- Planner：拆解任务。
+- Executor：执行工具调用。
+- Reviewer：检查结果是否满足要求。
+- Researcher：负责资料检索。
+
+示例：
+
+```text
+Planner 生成计划
+  -> Researcher 检索资料
+  -> Executor 调用业务工具
+  -> Reviewer 检查答案
+  -> 输出最终结果
+```
+
+多 Agent 会增加成本、延迟和调试复杂度。入门阶段先做好单 Agent。
+
+## 常见误区
+
+- 把 Agent 当成一个超长 Prompt。
+- 没有最大轮次，导致循环失控。
+- 工具权限不受控。
+- 没有记录每一步观察结果。
+- 没有失败重试和人工接管。
+- 多 Agent 过早引入，复杂度超过收益。
+
+## 后续深化选题
+
+- AI Agent 是什么：和普通聊天机器人的区别。
+- 用 Spring AI 实现一个简单 Agent Loop。
+- Agent 如何选择工具。
+- Agent 记忆机制和任务状态管理。
+- Planner / Executor / Reviewer 模式。
