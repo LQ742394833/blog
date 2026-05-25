@@ -3,16 +3,10 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "workspaces": [
-    "apps/ai-terminal"
-  ],
   "scripts": {
     "docs:dev": "vitepress dev docs --host 0.0.0.0",
     "docs:build": "vitepress build docs",
-    "docs:preview": "vitepress preview docs --host 0.0.0.0",
-    "ai-terminal:dev": "npm run dev -w apps/ai-terminal",
-    "ai-terminal:build": "npm run build -w apps/ai-terminal",
-    "ai-terminal:test": "npm run test -w apps/ai-terminal"
+    "docs:preview": "vitepress preview docs --host 0.0.0.0"
   },
   "devDependencies": {
     "vitepress": "^1.6.4"
