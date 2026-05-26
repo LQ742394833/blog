@@ -15,6 +15,7 @@ category: 技术文章
 
 ## 已发布
 
+- [Spring AI MCP 入门：让你的 Java AI 应用安全接入外部工具](/articles/spring-ai-mcp-for-beginners)
 - [Spring AI 结构化输出入门：别再让模型“随缘返回 JSON”](/articles/spring-ai-structured-output-for-beginners)
 - [Spring AI 会话记忆入门：让你的聊天接口真正“记住上下文”](/articles/spring-ai-chat-memory-for-beginners)
 - [博客部署与维护](/articles/deploy-and-maintenance)

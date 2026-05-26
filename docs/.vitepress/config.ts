@@ -42,6 +42,7 @@ export default defineConfig({
           text: '技术文章',
           items: [
             { text: '文章列表', link: '/articles/' },
+            { text: 'Spring AI MCP 入门', link: '/articles/spring-ai-mcp-for-beginners' },
             { text: 'Spring AI 结构化输出入门', link: '/articles/spring-ai-structured-output-for-beginners' },
             { text: 'Spring AI 会话记忆入门', link: '/articles/spring-ai-chat-memory-for-beginners' },
             { text: '博客部署与维护', link: '/articles/deploy-and-maintenance' }
