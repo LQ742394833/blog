@@ -15,6 +15,7 @@ category: 技术文章
 
 ## 已发布
 
+- [Spring AI 可观测性与成本治理入门：别让你的 AI 接口上线后变成黑盒](/articles/spring-ai-observability-cost-governance-for-beginners)
 - [Spring AI MCP 入门：让你的 Java AI 应用安全接入外部工具](/articles/spring-ai-mcp-for-beginners)
 - [Spring AI 结构化输出入门：别再让模型“随缘返回 JSON”](/articles/spring-ai-structured-output-for-beginners)
 - [Spring AI 会话记忆入门：让你的聊天接口真正“记住上下文”](/articles/spring-ai-chat-memory-for-beginners)
