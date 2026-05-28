@@ -15,6 +15,7 @@ category: 技术文章
 
 ## 已发布
 
+- [Spring AI 提示注入防护入门：别让外部内容带偏你的 Java AI 应用](/articles/spring-ai-prompt-injection-defense-for-beginners)
 - [Spring AI 可观测性与成本治理入门：别让你的 AI 接口上线后变成黑盒](/articles/spring-ai-observability-cost-governance-for-beginners)
 - [Spring AI MCP 入门：让你的 Java AI 应用安全接入外部工具](/articles/spring-ai-mcp-for-beginners)
 - [Spring AI 结构化输出入门：别再让模型“随缘返回 JSON”](/articles/spring-ai-structured-output-for-beginners)

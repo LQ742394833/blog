@@ -42,6 +42,7 @@ export default defineConfig({
           text: '技术文章',
           items: [
             { text: '文章列表', link: '/articles/' },
+            { text: 'Spring AI 提示注入防护入门', link: '/articles/spring-ai-prompt-injection-defense-for-beginners' },
             { text: 'Spring AI 可观测性与成本治理入门', link: '/articles/spring-ai-observability-cost-governance-for-beginners' },
             { text: 'Spring AI MCP 入门', link: '/articles/spring-ai-mcp-for-beginners' },
             { text: 'Spring AI 结构化输出入门', link: '/articles/spring-ai-structured-output-for-beginners' },
