@@ -15,6 +15,8 @@ category: 技术文章
 
 ## 已发布
 
+- [Spring AI 评估测试入门：别让你的 Java AI 应用只会“看起来答对了”](/articles/spring-ai-evaluation-testing-for-beginners)
+- [Spring AI RAG 入门：让你的 Java AI 应用基于资料回答，而不是靠“猜”](/articles/spring-ai-rag-for-beginners)
 - [Spring AI Tool Calling 入门：让你的 Java AI 应用真正会调用工具](/articles/spring-ai-tool-calling-for-beginners)
 - [Spring AI 提示注入防护入门：别让外部内容带偏你的 Java AI 应用](/articles/spring-ai-prompt-injection-defense-for-beginners)
 - [Spring AI 可观测性与成本治理入门：别让你的 AI 接口上线后变成黑盒](/articles/spring-ai-observability-cost-governance-for-beginners)
