@@ -1,4 +1,4 @@
-import { defineConfig } from 'vitepress'
+﻿import { defineConfig } from 'vitepress'
 
 export default defineConfig({
   title: 'LLCoding博客',
@@ -39,12 +39,15 @@ export default defineConfig({
       ],
       '/articles/': [
         {
-          text: '技术文章',
-          items: [
-            { text: '文章列表', link: '/articles/' },
-            { text: 'Spring AI 评估测试入门', link: '/articles/spring-ai-evaluation-testing-for-beginners' },
-            { text: 'Spring AI RAG 入门', link: '/articles/spring-ai-rag-for-beginners' },
-            { text: 'Spring AI Tool Calling 入门', link: '/articles/spring-ai-tool-calling-for-beginners' },
+            text: '技术文章',
+            items: [
+              { text: '文章列表', link: '/articles/' },
+              { text: 'Spring AI ChatClient 流式输出入门', link: '/articles/spring-ai-streaming-for-beginners' },
+              { text: 'Spring AI + Ollama 入门', link: '/articles/spring-ai-ollama-for-beginners' },
+              { text: 'Spring AI Advisor 入门', link: '/articles/spring-ai-advisors-for-beginners' },
+              { text: 'Spring AI 评估测试入门', link: '/articles/spring-ai-evaluation-testing-for-beginners' },
+              { text: 'Spring AI RAG 入门', link: '/articles/spring-ai-rag-for-beginners' },
+              { text: 'Spring AI Tool Calling 入门', link: '/articles/spring-ai-tool-calling-for-beginners' },
             { text: 'Spring AI 提示注入防护入门', link: '/articles/spring-ai-prompt-injection-defense-for-beginners' },
             { text: 'Spring AI 可观测性与成本治理入门', link: '/articles/spring-ai-observability-cost-governance-for-beginners' },
             { text: 'Spring AI MCP 入门', link: '/articles/spring-ai-mcp-for-beginners' },

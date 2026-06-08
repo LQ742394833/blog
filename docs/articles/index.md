@@ -1,4 +1,4 @@
----
+﻿---
 title: 技术文章
 description: LLCode博客的技术文章列表。
 date: 2026-05-21
@@ -15,6 +15,9 @@ category: 技术文章
 
 ## 已发布
 
+- [Spring AI ChatClient 流式输出入门：让你的 Java AI 接口先实时返回，再谈复杂 Agent](/articles/spring-ai-streaming-for-beginners)
+- [Spring AI + Ollama 入门：让你的 Java 应用先跑通本地大模型](/articles/spring-ai-ollama-for-beginners)
+- [Spring AI Advisor 入门：把记忆、检索、日志和拦截接到同一条调用链](/articles/spring-ai-advisors-for-beginners)
 - [Spring AI 评估测试入门：别让你的 Java AI 应用只会“看起来答对了”](/articles/spring-ai-evaluation-testing-for-beginners)
 - [Spring AI RAG 入门：让你的 Java AI 应用基于资料回答，而不是靠“猜”](/articles/spring-ai-rag-for-beginners)
 - [Spring AI Tool Calling 入门：让你的 Java AI 应用真正会调用工具](/articles/spring-ai-tool-calling-for-beginners)
