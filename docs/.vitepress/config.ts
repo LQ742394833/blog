@@ -42,6 +42,7 @@ export default defineConfig({
             text: '技术文章',
             items: [
               { text: '文章列表', link: '/articles/' },
+              { text: 'Spring AI 多模态入门', link: '/articles/spring-ai-multimodal-for-beginners' },
               { text: 'Spring AI 多模型路由入门', link: '/articles/spring-ai-model-routing-for-beginners' },
               { text: 'Spring AI ChatClient 流式输出入门', link: '/articles/spring-ai-streaming-for-beginners' },
               { text: 'Spring AI + Ollama 入门', link: '/articles/spring-ai-ollama-for-beginners' },

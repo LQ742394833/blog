@@ -15,6 +15,7 @@ category: 技术文章
 
 ## 已发布
 
+- [Spring AI 多模态入门：让你的 Java 应用先“看懂图片”，再谈复杂 AI 场景](/articles/spring-ai-multimodal-for-beginners)
 - [Spring AI 多模型路由入门：让你的 Java 应用按任务选择更合适的大模型](/articles/spring-ai-model-routing-for-beginners)
 - [Spring AI ChatClient 流式输出入门：让你的 Java AI 接口先实时返回，再谈复杂 Agent](/articles/spring-ai-streaming-for-beginners)
 - [Spring AI + Ollama 入门：让你的 Java 应用先跑通本地大模型](/articles/spring-ai-ollama-for-beginners)
