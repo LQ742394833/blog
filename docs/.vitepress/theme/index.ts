@@ -2,6 +2,7 @@ import DefaultTheme from 'vitepress/theme'
 import type { Theme } from 'vitepress'
 import { h } from 'vue'
 import CursorMagnet from './components/CursorMagnet.vue'
+import HomeHeroInfo from './components/HomeHeroInfo.vue'
 import './styles.css'
 
 export default {
@@ -11,7 +12,9 @@ export default {
   },
   Layout() {
     return h('div', null, [
-      h(DefaultTheme.Layout),
+      h(DefaultTheme.Layout, null, {
+        'home-hero-info': () => h(HomeHeroInfo)
+      }),
       h(CursorMagnet)
     ])
   }

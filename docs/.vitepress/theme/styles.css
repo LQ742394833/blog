@@ -49,6 +49,10 @@
 }
 
 @media (min-width: 960px) {
+  :root {
+    --vp-sidebar-width: 300px;
+  }
+
   .VPNavBar.has-sidebar .title {
     backdrop-filter: none;
     -webkit-backdrop-filter: none;
@@ -57,6 +61,10 @@
   .VPNavBar.has-sidebar:not(.home.top) .content-body {
     backdrop-filter: saturate(140%) blur(12px);
     -webkit-backdrop-filter: saturate(140%) blur(12px);
+  }
+
+  .VPSidebar {
+    width: var(--vp-sidebar-width);
   }
 }
 
@@ -94,6 +102,13 @@
 .VPHome .VPHero .tagline {
   max-width: 720px;
   line-height: 1.75;
+  text-wrap: balance;
+}
+
+@media (min-width: 960px) {
+  .VPHome .VPHero .tagline {
+    max-width: 760px;
+  }
 }
 
 .VPHome .VPFeature {
@@ -115,6 +130,154 @@
 .VPButton.brand:hover {
   border-color: var(--vp-c-brand-1);
   background-color: var(--vp-c-brand-1);
+}
+
+.ll-home-hero-info .heading {
+  display: flex;
+  flex-direction: column;
+}
+
+.ll-home-hero-info .name {
+  width: fit-content;
+  max-width: 392px;
+  letter-spacing: -0.4px;
+  line-height: 40px;
+  font-size: 32px;
+  font-weight: 700;
+  white-space: pre-wrap;
+}
+
+.ll-home-hero-info .clip {
+  background: linear-gradient(120deg, var(--ll-accent-1), var(--ll-accent-2) 48%, var(--ll-accent-3));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.ll-home-hero-info .text {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  max-width: 392px;
+  color: var(--vp-c-text-1);
+  letter-spacing: -0.8px;
+  line-height: 1.12;
+  font-size: 32px;
+  font-weight: 700;
+  text-wrap: balance;
+}
+
+.ll-home-hero-info .line {
+  display: block;
+}
+
+.ll-home-hero-info .ai-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 0.08em;
+  padding: 0.02em 0.26em 0.08em;
+  border: 1px solid rgba(103, 232, 249, 0.42);
+  border-radius: 16px;
+  background:
+    radial-gradient(circle at 30% 30%, rgba(240, 253, 250, 0.95), rgba(103, 232, 249, 0.9) 45%, rgba(37, 99, 235, 0.88));
+  box-shadow:
+    0 0 0 1px rgba(255, 255, 255, 0.06) inset,
+    0 8px 22px rgba(37, 99, 235, 0.28),
+    0 0 24px rgba(103, 232, 249, 0.3);
+  color: #06131a;
+  font-weight: 800;
+  line-height: 1;
+  vertical-align: middle;
+}
+
+.dark .ll-home-hero-info .ai-badge {
+  color: #041017;
+  border-color: rgba(94, 234, 212, 0.46);
+  box-shadow:
+    0 0 0 1px rgba(255, 255, 255, 0.08) inset,
+    0 10px 28px rgba(15, 118, 110, 0.3),
+    0 0 28px rgba(94, 234, 212, 0.34);
+}
+
+.ll-home-hero-info .tagline {
+  padding-top: 8px;
+  max-width: 392px;
+  line-height: 28px;
+  font-size: 18px;
+  font-weight: 500;
+  white-space: pre-wrap;
+  color: var(--vp-c-text-2);
+  text-wrap: balance;
+}
+
+.VPHero.has-image .ll-home-hero-info .name,
+.VPHero.has-image .ll-home-hero-info .text,
+.VPHero.has-image .ll-home-hero-info .tagline {
+  margin: 0 auto;
+}
+
+@media (min-width: 640px) {
+  .ll-home-hero-info .name,
+  .ll-home-hero-info .text {
+    max-width: 576px;
+    font-size: 48px;
+  }
+
+  .ll-home-hero-info .name {
+    line-height: 56px;
+  }
+
+  .ll-home-hero-info .text {
+    gap: 6px;
+  }
+
+  .ll-home-hero-info .ai-badge {
+    border-radius: 20px;
+  }
+
+  .ll-home-hero-info .tagline {
+    padding-top: 12px;
+    max-width: 576px;
+    line-height: 32px;
+    font-size: 20px;
+  }
+}
+
+@media (min-width: 960px) {
+  .ll-home-hero-info .name,
+  .ll-home-hero-info .text {
+    max-width: 620px;
+    font-size: 56px;
+  }
+
+  .ll-home-hero-info .name {
+    line-height: 64px;
+  }
+
+  .ll-home-hero-info .text {
+    gap: 8px;
+  }
+
+  .ll-home-hero-info .ai-badge {
+    border-radius: 24px;
+    box-shadow:
+      0 0 0 1px rgba(255, 255, 255, 0.08) inset,
+      0 12px 30px rgba(37, 99, 235, 0.26),
+      0 0 30px rgba(103, 232, 249, 0.34);
+  }
+
+  .ll-home-hero-info .tagline {
+    max-width: 760px;
+    line-height: 36px;
+    font-size: 24px;
+  }
+
+  .VPHero.has-image .ll-home-hero-info .name,
+  .VPHero.has-image .ll-home-hero-info .text,
+  .VPHero.has-image .ll-home-hero-info .tagline {
+    margin: 0;
+  }
 }
 
 .ll-cursor {

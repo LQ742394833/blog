@@ -1,6 +1,6 @@
 ---
 title: 技术专栏
-description: LLCode博客的多级技术专栏入口，用于按栏目、分类和文章组织内容。
+description: LLCoding 博客的专题专栏入口，用于按主题、阅读阶段和内容角色组织长期内容。
 date: 2026-05-21
 tags:
   - 技术专栏
@@ -10,38 +10,52 @@ category: 技术专栏
 
 # 技术专栏
 
-这里用于承载更长期、更系统的内容。推荐按“专栏 -> 分类 -> 文章”组织。
+这里承载更长期、更系统的内容。当前整站采用“教程主线 + 专题专栏 + 独立归档”的组织方式：
+
+1. 想按顺序系统学习，请先看 [Spring AI 教程主线](/spring-ai/)。
+2. 想按主题深入某个方向，请从下面的专栏进入。
+3. 想单篇查阅独立文章，请看 [技术文章归档](/articles/)。
 
 ## 当前专栏
 
-### AI 原生开发效率专栏
+### AI 原生开发专栏
 
-面向 Java 工程师的 AI 辅助开发路线，覆盖 Vibe Coding、AI 编程工具、Prompt 驱动开发、MCP 和 Coding Agent。
+面向 Java 工程师整理 AI Coding 的协作方式、工具教程、Prompt 方法、MCP 接入、Coding Agent 和踩坑复盘。
 
 [进入专栏](/columns/ai-native-dev/)
 
-### SpringAI 知识技术专栏
+### Spring AI 专题深挖
 
-围绕 Spring AI、AI 应用开发、提示词工程、Function Calling、RAG、向量检索等主题展开。
+围绕 Spring AI、RAG、Prompt、Function Calling、模型能力、Agent 与企业级工程化展开持续沉淀。
 
 [进入专栏](/columns/spring-ai/)
 
-[阅读 SpringAI 菜鸟教程](/spring-ai/)
+## 推荐阅读入口
+
+- [从 Spring AI 教程主线开始](/spring-ai/)
+- [进入 AI 原生开发专栏](/columns/ai-native-dev/)
+- [进入 Spring AI 专题深挖](/columns/spring-ai/)
 
 ## 推荐层级
 
 ```text
-技术专栏
-  -> AI 原生开发效率专栏
-    -> Vibe Coding 入门
-      -> Java 工程师 Vibe Coding 路线
-  -> SpringAI 知识技术专栏
-    -> 菜鸟教程
-      -> Spring Boot 项目搭建
-    -> AI学习
-      -> AI学习路线：从概念到应用
-    -> 项目实战
-      -> Spring Boot + Spring AI 实战项目
+首页
+  -> Spring AI 教程主线
+    -> 按顺序学习基础能力与工程化能力
+  -> 技术专栏
+    -> AI 原生开发专栏
+      -> Vibe Coding 与协作模式
+      -> AI Coding 工具教程
+      -> Prompt 驱动开发
+      -> MCP 与工具连接
+      -> Coding Agent
+      -> AI Coding 避坑指南
+      -> 工具选型与组合对比
+    -> Spring AI 专题深挖
+      -> 学习路线
+      -> 模型与能力
+      -> 提示与交互
+      -> 工具与 Agent
+      -> RAG 与知识库
+      -> 工程化与实战
 ```
-
-这种结构可以自然扩展到更多专栏，例如 Java 后端、开发工具、静态博客、云部署等。

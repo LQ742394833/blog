@@ -1,20 +1,25 @@
-﻿---
-title: 技术文章
-description: LLCode博客的技术文章列表。
+---
+title: 技术文章归档
+description: LLCoding 博客的独立文章归档区，用于收纳不进入主教程和专题专栏的内容。
 date: 2026-05-21
 tags:
   - 技术文章
+  - 内容归档
 category: 技术文章
 ---
 
-# 技术文章
+# 技术文章归档
 
-这里放独立技术文章和博客维护记录。
+这里用于放置独立技术文章、站点维护记录和写作模板。
 
-如果文章需要长期归档和多级分类，建议放入 [技术专栏](/columns/)。
+如果文章需要长期归档、多级分类或形成学习路径，优先放入：
 
-## 已发布
+- [Spring AI 教程主线](/spring-ai/)
+- [技术专栏](/columns/)
 
+## 当前收录
+
+- [Spring AI Embedding 与 PGvector 入门：让你的 Java 应用先学会相似度检索，再谈复杂 RAG](/articles/spring-ai-embedding-pgvector-for-beginners)
 - [Spring AI 多模态入门：让你的 Java 应用先“看懂图片”，再谈复杂 AI 场景](/articles/spring-ai-multimodal-for-beginners)
 - [Spring AI 多模型路由入门：让你的 Java 应用按任务选择更合适的大模型](/articles/spring-ai-model-routing-for-beginners)
 - [Spring AI ChatClient 流式输出入门：让你的 Java AI 接口先实时返回，再谈复杂 Agent](/articles/spring-ai-streaming-for-beginners)

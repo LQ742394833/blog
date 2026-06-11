@@ -15,8 +15,9 @@ export default defineConfig({
     logo: '/images/llcode-logo.svg',
     nav: [
       { text: '首页', link: '/' },
+      { text: 'Spring AI 教程', link: '/spring-ai/' },
       { text: '技术专栏', link: '/columns/' },
-      { text: '技术文章', link: '/articles/' },
+      { text: '文章归档', link: '/articles/' },
       { text: '关于 LLCoding', link: '/about' }
     ],
     sidebar: {
@@ -39,9 +40,10 @@ export default defineConfig({
       ],
       '/articles/': [
         {
-            text: '技术文章',
+            text: '技术文章归档',
             items: [
-              { text: '文章列表', link: '/articles/' },
+              { text: '归档说明', link: '/articles/' },
+              { text: 'Spring AI Embedding 与 PGvector 入门', link: '/articles/spring-ai-embedding-pgvector-for-beginners' },
               { text: 'Spring AI 多模态入门', link: '/articles/spring-ai-multimodal-for-beginners' },
               { text: 'Spring AI 多模型路由入门', link: '/articles/spring-ai-model-routing-for-beginners' },
               { text: 'Spring AI ChatClient 流式输出入门', link: '/articles/spring-ai-streaming-for-beginners' },
@@ -61,11 +63,11 @@ export default defineConfig({
       ],
       '/columns/ai-native-dev/': [
         {
-          text: 'AI 原生开发效率专栏',
+          text: 'AI 原生开发专栏',
           items: [
             { text: '专栏介绍', link: '/columns/ai-native-dev/' },
             {
-              text: 'Vibe Coding 入门',
+              text: 'Vibe Coding 与协作模式',
               collapsed: false,
               items: [
                 { text: '分类介绍', link: '/columns/ai-native-dev/vibe-coding/' },
@@ -73,16 +75,37 @@ export default defineConfig({
               ]
             },
             {
-              text: 'AI 编程工具',
+              text: 'AI Coding 工具教程',
               collapsed: false,
               items: [
-                { text: '分类介绍', link: '/columns/ai-native-dev/ai-coding-tools/' },
-                { text: '模型 + IDE 组合对比', link: '/columns/ai-native-dev/ai-coding-tools/vibe-coding-model-ide-comparison' }
+                { text: '分类介绍', link: '/columns/ai-native-dev/ai-coding-tools-guide/' },
+                { text: 'Cursor 入门', link: '/columns/ai-native-dev/ai-coding-tools-guide/cursor-quick-start' },
+                { text: 'Claude Code 入门', link: '/columns/ai-native-dev/ai-coding-tools-guide/claude-code-quick-start' },
+                { text: 'Codex 入门', link: '/columns/ai-native-dev/ai-coding-tools-guide/codex-quick-start' },
+                { text: '项目上下文准备', link: '/columns/ai-native-dev/ai-coding-tools-guide/context-for-ai-coding' },
+                { text: '多工具协作工作流', link: '/columns/ai-native-dev/ai-coding-tools-guide/multi-tool-workflow' },
+                { text: '团队协作与规范接入', link: '/columns/ai-native-dev/ai-coding-tools-guide/team-standards-integration' }
               ]
             },
             { text: 'Prompt 驱动开发', link: '/columns/ai-native-dev/prompt-driven-development/' },
             { text: 'MCP 与工具连接', link: '/columns/ai-native-dev/mcp-tools/' },
-            { text: 'Coding Agent', link: '/columns/ai-native-dev/coding-agent/' }
+            { text: 'Coding Agent', link: '/columns/ai-native-dev/coding-agent/' },
+            {
+              text: 'AI Coding 避坑指南',
+              collapsed: false,
+              items: [
+                { text: '分类介绍', link: '/columns/ai-native-dev/ai-coding-pitfalls/' },
+                { text: '防御性代码与一次性辅助方法', link: '/columns/ai-native-dev/ai-coding-pitfalls/avoid-defensive-overdesign-in-ai-coding' }
+              ]
+            },
+            {
+              text: '工具选型与组合对比',
+              collapsed: false,
+              items: [
+                { text: '分类介绍', link: '/columns/ai-native-dev/tool-selection-comparison/' },
+                { text: '模型 + IDE 组合对比', link: '/columns/ai-native-dev/ai-coding-tools/vibe-coding-model-ide-comparison' }
+              ]
+            }
           ]
         }
       ],
@@ -137,8 +160,8 @@ export default defineConfig({
           text: '技术专栏',
           items: [
             { text: '专栏首页', link: '/columns/' },
-            { text: 'AI 原生开发效率专栏', link: '/columns/ai-native-dev/' },
-            { text: 'SpringAI 知识技术专栏', link: '/columns/spring-ai/' }
+            { text: 'AI 原生开发专栏', link: '/columns/ai-native-dev/' },
+            { text: 'Spring AI 专题深挖', link: '/columns/spring-ai/' }
           ]
         }
       ]

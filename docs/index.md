@@ -8,34 +8,34 @@ tags:
   - 技术博客
 category: 首页
 hero:
-  name: LLCoding博客
+  name: LLCoding 博客
   text: Java 工程师的 AI 应用与工程化笔记
-  tagline: 系统整理 Spring AI、Vibe Coding、RAG、Agent、本地大模型和企业级工程化实践。
+  tagline: 以教程主线带你系统学习 Spring AI，以专题专栏沉淀 AI Coding、工具协作、RAG、Agent 与工程化实践。
   image:
     src: /images/llcode-logo.svg
-    alt: LLCoding博客
+    alt: LLCoding 博客
   actions:
     - theme: brand
-      text: 技术专栏
-      link: /columns/
-    - theme: alt
-      text: SpringAI 菜鸟教程
+      text: 从 Spring AI 教程开始
       link: /spring-ai/
+    - theme: alt
+      text: 查看技术专栏
+      link: /columns/
 features:
-  - title: SpringAI 知识技术专栏
-    details: 从 Spring Boot 接入大模型开始，延伸到 Prompt、Function Calling、RAG、Agent、本地模型和企业级工程化。
+  - title: Spring AI 教程主线
+    details: 面向已有 Java 基础的开发者，按顺序学习项目接入、Prompt、结构化输出、工具调用、RAG 与排查方法。
+    link: /spring-ai/
+    linkText: 顺序学习
+  - title: Spring AI 专题深挖
+    details: 按模型能力、Prompt、RAG、Agent、工程化等主题继续深入，把零散知识整理成可复用的专题专栏。
     link: /columns/spring-ai/
-    linkText: 进入专栏
-  - title: AI 原生开发效率专栏
-    details: 面向 Java 工程师整理 Vibe Coding、AI 编程工具、MCP、Prompt 驱动开发和 Coding Agent 工作流。
+    linkText: 进入专题
+  - title: AI 原生开发专栏
+    details: 系统整理 Vibe Coding、AI Coding 工具教程、Prompt 驱动开发、MCP、Coding Agent 与避坑经验。
     link: /columns/ai-native-dev/
     linkText: 查看路线
-  - title: SpringAI 菜鸟教程
-    details: 按顺序跑通 ChatClient、多模态模型、向量模型、提示词工程、工具调用和 RAG 的最小可用示例。
-    link: /spring-ai/
-    linkText: 开始学习
-  - title: 博客部署与维护
-    details: 使用 VitePress 编写 Markdown 内容，源码托管到 Gitee，静态站点通过 Cloudflare Pages 发布。
-    link: /articles/deploy-and-maintenance
-    linkText: 查看维护流程
+  - title: 独立文章归档
+    details: 放置不适合进入教程主线或专题专栏的独立文章、维护记录与写作模板，方便单篇查阅。
+    link: /articles/
+    linkText: 查看归档
 ---
