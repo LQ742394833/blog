@@ -19,6 +19,9 @@ category: 技术文章
 
 ## 当前收录
 
+- [Spring AI MCP Server 入门：把你的 Spring Boot 能力暴露给 AI 客户端](/articles/spring-ai-mcp-server-for-beginners)
+- [Spring AI 上下文工程入门：别只会堆 Prompt，要先把信息送对地方](/articles/spring-ai-context-engineering-for-beginners)
+- [Spring AI Agentic Workflow 入门：别一上来就做全自主 Agent](/articles/spring-ai-agentic-workflows-for-beginners)
 - [Spring AI Embedding 与 PGvector 入门：让你的 Java 应用先学会相似度检索，再谈复杂 RAG](/articles/spring-ai-embedding-pgvector-for-beginners)
 - [Spring AI 多模态入门：让你的 Java 应用先“看懂图片”，再谈复杂 AI 场景](/articles/spring-ai-multimodal-for-beginners)
 - [Spring AI 多模型路由入门：让你的 Java 应用按任务选择更合适的大模型](/articles/spring-ai-model-routing-for-beginners)

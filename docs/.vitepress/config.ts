@@ -43,6 +43,9 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'Spring AI MCP Server 入门', link: '/articles/spring-ai-mcp-server-for-beginners' },
+              { text: 'Spring AI 上下文工程入门', link: '/articles/spring-ai-context-engineering-for-beginners' },
+              { text: 'Spring AI Agentic Workflow 入门', link: '/articles/spring-ai-agentic-workflows-for-beginners' },
               { text: 'Spring AI Embedding 与 PGvector 入门', link: '/articles/spring-ai-embedding-pgvector-for-beginners' },
               { text: 'Spring AI 多模态入门', link: '/articles/spring-ai-multimodal-for-beginners' },
               { text: 'Spring AI 多模型路由入门', link: '/articles/spring-ai-model-routing-for-beginners' },
@@ -82,6 +85,8 @@ export default defineConfig({
                 { text: 'Cursor 入门', link: '/columns/ai-native-dev/ai-coding-tools-guide/cursor-quick-start' },
                 { text: 'Claude Code 入门', link: '/columns/ai-native-dev/ai-coding-tools-guide/claude-code-quick-start' },
                 { text: 'Codex 入门', link: '/columns/ai-native-dev/ai-coding-tools-guide/codex-quick-start' },
+                { text: 'Plan 模式使用指南', link: '/columns/ai-native-dev/ai-coding-tools-guide/plan-mode-for-ai-coding' },
+                { text: '主代理与多子代理协同', link: '/columns/ai-native-dev/ai-coding-tools-guide/main-agent-and-subagents-workflow' },
                 { text: '项目上下文准备', link: '/columns/ai-native-dev/ai-coding-tools-guide/context-for-ai-coding' },
                 { text: '多工具协作工作流', link: '/columns/ai-native-dev/ai-coding-tools-guide/multi-tool-workflow' },
                 { text: '团队协作与规范接入', link: '/columns/ai-native-dev/ai-coding-tools-guide/team-standards-integration' }
@@ -95,7 +100,9 @@ export default defineConfig({
               collapsed: false,
               items: [
                 { text: '分类介绍', link: '/columns/ai-native-dev/ai-coding-pitfalls/' },
-                { text: '防御性代码与一次性辅助方法', link: '/columns/ai-native-dev/ai-coding-pitfalls/avoid-defensive-overdesign-in-ai-coding' }
+                { text: '防御性代码与一次性辅助方法', link: '/columns/ai-native-dev/ai-coding-pitfalls/avoid-defensive-overdesign-in-ai-coding' },
+                { text: '如何判断 AI 代码过度设计', link: '/columns/ai-native-dev/ai-coding-pitfalls/how-to-review-ai-code-for-overengineering' },
+                { text: '兜底方案的使用边界', link: '/columns/ai-native-dev/ai-coding-pitfalls/fallback-boundary-in-ai-coding' }
               ]
             },
             {
