@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'Spring AI 调用限流与重试入门', link: '/articles/spring-ai-rate-limit-and-retry-for-beginners' },
               { text: 'Spring AI MCP Server 入门', link: '/articles/spring-ai-mcp-server-for-beginners' },
               { text: 'Spring AI 上下文工程入门', link: '/articles/spring-ai-context-engineering-for-beginners' },
               { text: 'Spring AI Agentic Workflow 入门', link: '/articles/spring-ai-agentic-workflows-for-beginners' },

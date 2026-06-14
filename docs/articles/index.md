@@ -19,6 +19,7 @@ category: 技术文章
 
 ## 当前收录
 
+- [Spring AI 调用限流与重试入门：别让 429 和超时拖垮你的 Java AI 接口](/articles/spring-ai-rate-limit-and-retry-for-beginners)
 - [Spring AI MCP Server 入门：把你的 Spring Boot 能力暴露给 AI 客户端](/articles/spring-ai-mcp-server-for-beginners)
 - [Spring AI 上下文工程入门：别只会堆 Prompt，要先把信息送对地方](/articles/spring-ai-context-engineering-for-beginners)
 - [Spring AI Agentic Workflow 入门：别一上来就做全自主 Agent](/articles/spring-ai-agentic-workflows-for-beginners)
