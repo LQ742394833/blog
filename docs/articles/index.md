@@ -19,6 +19,7 @@ category: 技术文章
 
 ## 当前收录
 
+- [Spring AI Prompt Engineering Patterns 入门：把提示词从“临时字符串”变成可维护的工程资产](/articles/spring-ai-prompt-engineering-patterns-for-beginners)
 - [Spring AI 调用限流与重试入门：别让 429 和超时拖垮你的 Java AI 接口](/articles/spring-ai-rate-limit-and-retry-for-beginners)
 - [Spring AI MCP Server 入门：把你的 Spring Boot 能力暴露给 AI 客户端](/articles/spring-ai-mcp-server-for-beginners)
 - [Spring AI 上下文工程入门：别只会堆 Prompt，要先把信息送对地方](/articles/spring-ai-context-engineering-for-beginners)
