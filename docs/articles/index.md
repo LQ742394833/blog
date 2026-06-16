@@ -1,6 +1,6 @@
 ---
 title: 技术文章归档
-description: LLCoding 博客的独立文章归档区，用于收纳不进入主教程和专题专栏的内容。
+description: LLCoding 博客的独立文章归档区，用于收录不进入主教程和专题专栏的内容。
 date: 2026-05-21
 tags:
   - 技术文章
@@ -19,6 +19,7 @@ category: 技术文章
 
 ## 当前收录
 
+- [Spring AI Token 预算治理入门：别让上下文越堆越多，最后把成本和延迟一起拉爆](/articles/spring-ai-token-budgeting-for-beginners)
 - [Spring AI Prompt Engineering Patterns 入门：把提示词从“临时字符串”变成可维护的工程资产](/articles/spring-ai-prompt-engineering-patterns-for-beginners)
 - [Spring AI 调用限流与重试入门：别让 429 和超时拖垮你的 Java AI 接口](/articles/spring-ai-rate-limit-and-retry-for-beginners)
 - [Spring AI MCP Server 入门：把你的 Spring Boot 能力暴露给 AI 客户端](/articles/spring-ai-mcp-server-for-beginners)
