@@ -19,6 +19,7 @@ category: 技术文章
 
 ## 当前收录
 
+- [Spring AI 高级 RAG 优化入门：为什么检索命中了，答案还是不对](/articles/spring-ai-advanced-rag-for-beginners)
 - [Spring AI Token 预算治理入门：别让上下文越堆越多，最后把成本和延迟一起拉爆](/articles/spring-ai-token-budgeting-for-beginners)
 - [Spring AI Prompt Engineering Patterns 入门：把提示词从“临时字符串”变成可维护的工程资产](/articles/spring-ai-prompt-engineering-patterns-for-beginners)
 - [Spring AI 调用限流与重试入门：别让 429 和超时拖垮你的 Java AI 接口](/articles/spring-ai-rate-limit-and-retry-for-beginners)
