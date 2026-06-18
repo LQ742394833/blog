@@ -19,6 +19,7 @@ category: 技术文章
 
 ## 当前收录
 
+- [Spring AI 持久化会话记忆入门：别让你的聊天接口一重启就“失忆”](/articles/spring-ai-persistent-chat-memory-for-beginners)
 - [Spring AI 高级 RAG 优化入门：为什么检索命中了，答案还是不对](/articles/spring-ai-advanced-rag-for-beginners)
 - [Spring AI Token 预算治理入门：别让上下文越堆越多，最后把成本和延迟一起拉爆](/articles/spring-ai-token-budgeting-for-beginners)
 - [Spring AI Prompt Engineering Patterns 入门：把提示词从“临时字符串”变成可维护的工程资产](/articles/spring-ai-prompt-engineering-patterns-for-beginners)

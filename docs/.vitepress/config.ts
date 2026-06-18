@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'Spring AI 持久化会话记忆入门', link: '/articles/spring-ai-persistent-chat-memory-for-beginners' },
               { text: 'Spring AI 高级 RAG 优化入门', link: '/articles/spring-ai-advanced-rag-for-beginners' },
               { text: 'Spring AI Token 预算治理入门', link: '/articles/spring-ai-token-budgeting-for-beginners' },
               { text: 'Spring AI Prompt Engineering Patterns 入门', link: '/articles/spring-ai-prompt-engineering-patterns-for-beginners' },
