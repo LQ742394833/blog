@@ -19,6 +19,7 @@ category: 技术文章
 
 ## 当前收录
 
+- [OpenAI Responses API 入门：为什么 2026 年做新的 Java AI 接口，不该再从 Chat Completions 开始](/articles/openai-responses-api-for-java-beginners)
 - [Spring AI 持久化会话记忆入门：别让你的聊天接口一重启就“失忆”](/articles/spring-ai-persistent-chat-memory-for-beginners)
 - [Spring AI 高级 RAG 优化入门：为什么检索命中了，答案还是不对](/articles/spring-ai-advanced-rag-for-beginners)
 - [Spring AI Token 预算治理入门：别让上下文越堆越多，最后把成本和延迟一起拉爆](/articles/spring-ai-token-budgeting-for-beginners)
