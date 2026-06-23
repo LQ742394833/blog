@@ -19,6 +19,7 @@ category: 技术文章
 
 ## 当前收录
 
+- [OpenAI Background mode 入门：让 Java AI 长任务不再阻塞接口](/articles/openai-background-mode-for-java-beginners)
 - [OpenAI Batch API 入门：让 Java AI 离线任务更便宜、更稳、更适合批量处理](/articles/openai-batch-api-for-java-beginners)
 - [OpenAI Responses API 入门：为什么 2026 年做新的 Java AI 接口，不该再从 Chat Completions 开始](/articles/openai-responses-api-for-java-beginners)
 - [Spring AI 持久化会话记忆入门：别让你的聊天接口一重启就“失忆”](/articles/spring-ai-persistent-chat-memory-for-beginners)
