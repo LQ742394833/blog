@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'OpenAI File Search 入门', link: '/articles/openai-file-search-for-java-beginners' },
               { text: 'OpenAI Background mode 入门', link: '/articles/openai-background-mode-for-java-beginners' },
               { text: 'OpenAI Batch API 入门', link: '/articles/openai-batch-api-for-java-beginners' },
               { text: 'OpenAI Responses API 入门', link: '/articles/openai-responses-api-for-java-beginners' },
