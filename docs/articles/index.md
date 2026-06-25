@@ -19,6 +19,7 @@ category: 技术文章
 
 ## 当前收录
 
+- [OpenAI Prompt Caching 入门：别只会堆 Prompt，先把 Java AI 接口的延迟和成本降下来](/articles/openai-prompt-caching-for-java-beginners)
 - [OpenAI File Search 入门：什么时候该用托管检索，而不是一上来就自建 RAG](/articles/openai-file-search-for-java-beginners)
 - [OpenAI Background mode 入门：让 Java AI 长任务不再阻塞接口](/articles/openai-background-mode-for-java-beginners)
 - [OpenAI Batch API 入门：让 Java AI 离线任务更便宜、更稳、更适合批量处理](/articles/openai-batch-api-for-java-beginners)
