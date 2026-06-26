@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'OpenAI Remote MCP 入门', link: '/articles/openai-remote-mcp-for-java-beginners' },
               { text: 'OpenAI Prompt Caching 入门', link: '/articles/openai-prompt-caching-for-java-beginners' },
               { text: 'OpenAI File Search 入门', link: '/articles/openai-file-search-for-java-beginners' },
               { text: 'OpenAI Background mode 入门', link: '/articles/openai-background-mode-for-java-beginners' },
