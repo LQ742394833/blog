@@ -19,6 +19,7 @@ category: 技术文章
 
 ## 当前收录
 
+- [OpenAI Evals 过渡期入门：在平台弃用时间线下，怎样给 Java AI 应用做好回归评测](/articles/openai-evals-transition-for-java-beginners)
 - [OpenAI Remote MCP 入门：让 Java AI 应用通过 Responses API 安全接入外部工具](/articles/openai-remote-mcp-for-java-beginners)
 - [OpenAI Prompt Caching 入门：别只会堆 Prompt，先把 Java AI 接口的延迟和成本降下来](/articles/openai-prompt-caching-for-java-beginners)
 - [OpenAI File Search 入门：什么时候该用托管检索，而不是一上来就自建 RAG](/articles/openai-file-search-for-java-beginners)
