@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'Spring AI 动态工具发现入门', link: '/articles/spring-ai-dynamic-tool-discovery-for-beginners' },
               { text: 'OpenAI Realtime API 入门', link: '/articles/openai-realtime-api-for-java-beginners' },
               { text: 'OpenAI Web Search 入门', link: '/articles/openai-web-search-for-java-beginners' },
               { text: 'OpenAI Evals 过渡期入门', link: '/articles/openai-evals-transition-for-java-beginners' },

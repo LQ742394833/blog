@@ -19,6 +19,7 @@ category: 技术文章
 
 ## 当前收录
 
+- [Spring AI 动态工具发现入门：别让 50 个工具先把上下文塞满](/articles/spring-ai-dynamic-tool-discovery-for-beginners)
 - [OpenAI Realtime API 入门：让 Java / Spring Boot 应用做出低延迟 AI 实时会话](/articles/openai-realtime-api-for-java-beginners)
 - [OpenAI Web Search 入门：让 Java AI 应用在需要最新信息时再联网](/articles/openai-web-search-for-java-beginners)
 - [OpenAI Evals 过渡期入门：在平台弃用时间线下，怎样给 Java AI 应用做好回归评测](/articles/openai-evals-transition-for-java-beginners)
