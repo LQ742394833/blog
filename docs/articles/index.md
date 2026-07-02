@@ -19,6 +19,7 @@ category: 技术文章
 
 ## 当前收录
 
+- [Spring AI Recursive Advisor 入门：为什么 AI 工具调用不能只靠模型自己循环](/articles/spring-ai-recursive-advisors-for-beginners)
 - [Spring AI ETL 文档摄入管道入门：先把知识喂对，再谈 RAG 回答质量](/articles/spring-ai-etl-pipeline-for-beginners)
 - [Spring AI 动态工具发现入门：别让 50 个工具先把上下文塞满](/articles/spring-ai-dynamic-tool-discovery-for-beginners)
 - [OpenAI Realtime API 入门：让 Java / Spring Boot 应用做出低延迟 AI 实时会话](/articles/openai-realtime-api-for-java-beginners)

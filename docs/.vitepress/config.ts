@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'Spring AI Recursive Advisor 入门', link: '/articles/spring-ai-recursive-advisors-for-beginners' },
               { text: 'Spring AI ETL 文档摄入管道入门', link: '/articles/spring-ai-etl-pipeline-for-beginners' },
               { text: 'Spring AI 动态工具发现入门', link: '/articles/spring-ai-dynamic-tool-discovery-for-beginners' },
               { text: 'OpenAI Realtime API 入门', link: '/articles/openai-realtime-api-for-java-beginners' },
