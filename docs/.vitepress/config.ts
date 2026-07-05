@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'Spring AI Provider-Native Structured Output 入门', link: '/articles/spring-ai-provider-native-structured-output-for-beginners' },
               { text: 'Spring AI RAG 重排入门', link: '/articles/spring-ai-rag-reranking-for-beginners' },
               { text: 'Spring AI 内容审核入门', link: '/articles/spring-ai-moderation-for-beginners' },
               { text: 'Spring AI Recursive Advisor 入门', link: '/articles/spring-ai-recursive-advisors-for-beginners' },
