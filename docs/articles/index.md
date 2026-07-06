@@ -19,6 +19,7 @@ category: 技术文章
 
 ## 当前收录
 
+- [Spring AI Metadata Filter 入门：RAG 不是只做相似度检索，还要先把范围查对](/articles/spring-ai-metadata-filtering-for-beginners)
 - [Spring AI Provider-Native Structured Output 入门：别再只靠提示词赌 JSON 结果](/articles/spring-ai-provider-native-structured-output-for-beginners)
 - [Spring AI RAG 重排入门：检索命中了，为什么答案还是不靠谱](/articles/spring-ai-rag-reranking-for-beginners)
 - [Spring AI 内容审核入门：别把“不安全输出”全丢给模型自己判断](/articles/spring-ai-moderation-for-beginners)
