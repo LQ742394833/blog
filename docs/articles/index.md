@@ -19,6 +19,7 @@ category: 技术文章
 
 ## 当前收录
 
+- [Spring AI 音频转写入门：让 Java / Spring Boot 应用先听懂语音，再谈语音助手](/articles/spring-ai-audio-transcription-for-beginners)
 - [Spring AI 文本切分入门：别让 RAG 在第一步就把文档切坏](/articles/spring-ai-text-splitting-for-beginners)
 - [Spring AI Metadata Filter 入门：RAG 不是只做相似度检索，还要先把范围查对](/articles/spring-ai-metadata-filtering-for-beginners)
 - [Spring AI Provider-Native Structured Output 入门：别再只靠提示词赌 JSON 结果](/articles/spring-ai-provider-native-structured-output-for-beginners)
