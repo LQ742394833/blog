@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'Spring AI 图像生成入门', link: '/articles/spring-ai-image-generation-for-beginners' },
               { text: 'Spring AI 音频转写入门', link: '/articles/spring-ai-audio-transcription-for-beginners' },
               { text: 'Spring AI 文本切分入门', link: '/articles/spring-ai-text-splitting-for-beginners' },
               { text: 'Spring AI Metadata Filter 入门', link: '/articles/spring-ai-metadata-filtering-for-beginners' },
