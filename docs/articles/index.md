@@ -19,6 +19,7 @@ category: 技术文章
 
 ## 当前收录
 
+- [Spring AI 对接 OpenAI 兼容模型服务入门：先统一接口，再谈换模型](/articles/spring-ai-openai-compatible-services-for-beginners)
 - [Spring AI 图像生成入门：让 Java / Spring Boot 应用先稳定出图，再谈多模态工作流](/articles/spring-ai-image-generation-for-beginners)
 - [Spring AI 音频转写入门：让 Java / Spring Boot 应用先听懂语音，再谈语音助手](/articles/spring-ai-audio-transcription-for-beginners)
 - [Spring AI 文本切分入门：别让 RAG 在第一步就把文档切坏](/articles/spring-ai-text-splitting-for-beginners)
