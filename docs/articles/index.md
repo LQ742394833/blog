@@ -19,6 +19,7 @@ category: 技术文章
 
 ## 当前收录
 
+- [OpenAI Conversation State 入门：别再手动拼整段聊天历史，先搞清 previous_response_id、Conversations API 和 Spring AI ChatMemory 的边界](/articles/openai-conversation-state-for-java-beginners)
 - [Spring AI 对接 OpenAI 兼容模型服务入门：先统一接口，再谈换模型](/articles/spring-ai-openai-compatible-services-for-beginners)
 - [Spring AI 图像生成入门：让 Java / Spring Boot 应用先稳定出图，再谈多模态工作流](/articles/spring-ai-image-generation-for-beginners)
 - [Spring AI 音频转写入门：让 Java / Spring Boot 应用先听懂语音，再谈语音助手](/articles/spring-ai-audio-transcription-for-beginners)
