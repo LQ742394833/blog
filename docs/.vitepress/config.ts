@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'Spring AI 语音合成入门', link: '/articles/spring-ai-text-to-speech-for-beginners' },
               { text: 'OpenAI Conversation State 入门', link: '/articles/openai-conversation-state-for-java-beginners' },
               { text: 'Spring AI 对接 OpenAI 兼容模型服务入门', link: '/articles/spring-ai-openai-compatible-services-for-beginners' },
               { text: 'Spring AI 图像生成入门', link: '/articles/spring-ai-image-generation-for-beginners' },
