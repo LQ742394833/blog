@@ -19,6 +19,7 @@ category: 技术文章
 
 ## 当前收录
 
+- [Spring AI MCP 安全入门：别把文件系统和数据库工具直接裸露给模型](/articles/spring-ai-mcp-security-for-beginners)
 - [Spring AI 2.0 升级入门：从 1.x 迁到 2.0.x 前，先把 Boot 版本、Starter 改名和 OpenAI 边界看清楚](/articles/spring-ai-2-upgrade-for-beginners)
 - [Spring AI 语音合成入门：让 Java / Spring Boot 应用先把文本稳定说出来，再谈语音助手](/articles/spring-ai-text-to-speech-for-beginners)
 - [OpenAI Conversation State 入门：别再手动拼整段聊天历史，先搞清 previous_response_id、Conversations API 和 Spring AI ChatMemory 的边界](/articles/openai-conversation-state-for-java-beginners)
