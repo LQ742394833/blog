@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'OpenAI Flex Processing 入门', link: '/articles/openai-flex-processing-for-java-beginners' },
               { text: 'Spring AI MCP 安全入门', link: '/articles/spring-ai-mcp-security-for-beginners' },
               { text: 'Spring AI 2.0 升级入门', link: '/articles/spring-ai-2-upgrade-for-beginners' },
               { text: 'Spring AI 语音合成入门', link: '/articles/spring-ai-text-to-speech-for-beginners' },
