@@ -19,6 +19,7 @@ category: 技术文章
 
 ## 当前收录
 
+- [OpenAI Code Interpreter 入门：让 Java / Spring Boot 应用真正会跑 Python 处理文件](/articles/openai-code-interpreter-for-java-beginners)
 - [OpenAI Flex Processing 入门：让 Java / Spring Boot 的低优先级 AI 任务更省钱](/articles/openai-flex-processing-for-java-beginners)
 - [Spring AI MCP 安全入门：别把文件系统和数据库工具直接裸露给模型](/articles/spring-ai-mcp-security-for-beginners)
 - [Spring AI 2.0 升级入门：从 1.x 迁到 2.0.x 前，先把 Boot 版本、Starter 改名和 OpenAI 边界看清楚](/articles/spring-ai-2-upgrade-for-beginners)
