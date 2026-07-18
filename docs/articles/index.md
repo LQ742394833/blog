@@ -19,6 +19,7 @@ category: 技术文章
 
 ## 当前收录
 
+- [OpenAI 推理模型入门：Java / Spring Boot 应用何时该用 reasoning，何时不该用](/articles/openai-reasoning-models-for-java-beginners)
 - [OpenAI Code Interpreter 入门：让 Java / Spring Boot 应用真正会跑 Python 处理文件](/articles/openai-code-interpreter-for-java-beginners)
 - [OpenAI Flex Processing 入门：让 Java / Spring Boot 的低优先级 AI 任务更省钱](/articles/openai-flex-processing-for-java-beginners)
 - [Spring AI MCP 安全入门：别把文件系统和数据库工具直接裸露给模型](/articles/spring-ai-mcp-security-for-beginners)
