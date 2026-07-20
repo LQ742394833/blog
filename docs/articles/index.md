@@ -19,6 +19,8 @@ category: 技术文章
 
 ## 当前收录
 
+- [Spring AI 工具审批入门：别让 AI 直接执行高风险写操作](/articles/spring-ai-tool-approval-for-beginners)
+
 - [OpenAI 推理模型入门：Java / Spring Boot 应用何时该用 reasoning，何时不该用](/articles/openai-reasoning-models-for-java-beginners)
 - [OpenAI Code Interpreter 入门：让 Java / Spring Boot 应用真正会跑 Python 处理文件](/articles/openai-code-interpreter-for-java-beginners)
 - [OpenAI Flex Processing 入门：让 Java / Spring Boot 的低优先级 AI 任务更省钱](/articles/openai-flex-processing-for-java-beginners)

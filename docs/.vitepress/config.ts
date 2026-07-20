@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'Spring AI 工具审批入门', link: '/articles/spring-ai-tool-approval-for-beginners' },
               { text: 'OpenAI 推理模型入门', link: '/articles/openai-reasoning-models-for-java-beginners' },
               { text: 'OpenAI Code Interpreter 入门', link: '/articles/openai-code-interpreter-for-java-beginners' },
               { text: 'OpenAI Flex Processing 入门', link: '/articles/openai-flex-processing-for-java-beginners' },
