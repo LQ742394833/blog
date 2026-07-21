@@ -19,6 +19,8 @@ category: 技术文章
 
 ## 当前收录
 
+- [Spring AI 混合检索入门：别再只做向量召回，企业知识库还需要关键词命中](/articles/spring-ai-hybrid-search-for-beginners)
+
 - [Spring AI 工具审批入门：别让 AI 直接执行高风险写操作](/articles/spring-ai-tool-approval-for-beginners)
 
 - [OpenAI 推理模型入门：Java / Spring Boot 应用何时该用 reasoning，何时不该用](/articles/openai-reasoning-models-for-java-beginners)
