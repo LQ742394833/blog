@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'Spring AI 查询改写与多查询扩展入门', link: '/articles/spring-ai-query-rewrite-and-expansion-for-beginners' },
               { text: 'Spring AI 混合检索入门', link: '/articles/spring-ai-hybrid-search-for-beginners' },
               { text: 'Spring AI 工具审批入门', link: '/articles/spring-ai-tool-approval-for-beginners' },
               { text: 'OpenAI 推理模型入门', link: '/articles/openai-reasoning-models-for-java-beginners' },

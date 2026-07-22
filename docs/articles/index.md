@@ -19,6 +19,8 @@ category: 技术文章
 
 ## 当前收录
 
+- [Spring AI 查询改写与多查询扩展入门：别让用户一换说法，RAG 就开始答偏](/articles/spring-ai-query-rewrite-and-expansion-for-beginners)
+
 - [Spring AI 混合检索入门：别再只做向量召回，企业知识库还需要关键词命中](/articles/spring-ai-hybrid-search-for-beginners)
 
 - [Spring AI 工具审批入门：别让 AI 直接执行高风险写操作](/articles/spring-ai-tool-approval-for-beginners)
