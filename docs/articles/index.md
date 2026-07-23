@@ -19,6 +19,8 @@ category: 技术文章
 
 ## 当前收录
 
+- [Spring AI 结构化输出、Tool Calling 与 MCP 选型入门：别把三件事混成一件事](/articles/spring-ai-structured-output-vs-tool-calling-vs-mcp-for-beginners)
+
 - [Spring AI 查询改写与多查询扩展入门：别让用户一换说法，RAG 就开始答偏](/articles/spring-ai-query-rewrite-and-expansion-for-beginners)
 
 - [Spring AI 混合检索入门：别再只做向量召回，企业知识库还需要关键词命中](/articles/spring-ai-hybrid-search-for-beginners)
