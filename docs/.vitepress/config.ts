@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'Spring AI 缓存分层入门', link: '/articles/spring-ai-cache-layering-for-beginners' },
               { text: 'Spring AI 结构化输出、Tool Calling 与 MCP 选型入门', link: '/articles/spring-ai-structured-output-vs-tool-calling-vs-mcp-for-beginners' },
               { text: 'Spring AI 查询改写与多查询扩展入门', link: '/articles/spring-ai-query-rewrite-and-expansion-for-beginners' },
               { text: 'Spring AI 混合检索入门', link: '/articles/spring-ai-hybrid-search-for-beginners' },

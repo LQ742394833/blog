@@ -19,6 +19,8 @@ category: 技术文章
 
 ## 当前收录
 
+- [Spring AI 缓存分层入门：别把 Prompt Caching、语义缓存和业务结果缓存混成一层](/articles/spring-ai-cache-layering-for-beginners)
+
 - [Spring AI 结构化输出、Tool Calling 与 MCP 选型入门：别把三件事混成一件事](/articles/spring-ai-structured-output-vs-tool-calling-vs-mcp-for-beginners)
 
 - [Spring AI 查询改写与多查询扩展入门：别让用户一换说法，RAG 就开始答偏](/articles/spring-ai-query-rewrite-and-expansion-for-beginners)
