@@ -19,6 +19,8 @@ category: 技术文章
 
 ## 当前收录
 
+- [Spring AI + Docker Model Runner 入门：用 OpenAI 兼容接口运行本地大模型](/articles/spring-ai-docker-model-runner-for-beginners)
+
 - [Spring AI RAG 引用溯源入门：让答案告诉用户依据来自哪里](/articles/spring-ai-rag-citations-for-beginners)
 
 - [Spring AI RAG 增量更新入门：知识库变更后，如何避免新旧向量一起回答](/articles/spring-ai-rag-incremental-indexing-for-beginners)
