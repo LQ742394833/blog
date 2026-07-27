@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'Spring AI RAG 引用溯源入门', link: '/articles/spring-ai-rag-citations-for-beginners' },
               { text: 'Spring AI RAG 增量更新入门', link: '/articles/spring-ai-rag-incremental-indexing-for-beginners' },
               { text: 'Spring AI 缓存分层入门', link: '/articles/spring-ai-cache-layering-for-beginners' },
               { text: 'Spring AI 结构化输出、Tool Calling 与 MCP 选型入门', link: '/articles/spring-ai-structured-output-vs-tool-calling-vs-mcp-for-beginners' },

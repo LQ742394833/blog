@@ -19,6 +19,8 @@ category: 技术文章
 
 ## 当前收录
 
+- [Spring AI RAG 引用溯源入门：让答案告诉用户依据来自哪里](/articles/spring-ai-rag-citations-for-beginners)
+
 - [Spring AI RAG 增量更新入门：知识库变更后，如何避免新旧向量一起回答](/articles/spring-ai-rag-incremental-indexing-for-beginners)
 
 - [Spring AI 缓存分层入门：别把 Prompt Caching、语义缓存和业务结果缓存混成一层](/articles/spring-ai-cache-layering-for-beginners)
