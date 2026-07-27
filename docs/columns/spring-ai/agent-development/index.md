@@ -14,6 +14,10 @@ Agent 不是一个更长的 Prompt，而是一种任务执行架构。普通聊�
 
 它位于菜鸟教程之后，适合在掌握 ChatClient、Prompt、Function Calling 和 RAG 之后学习。
 
+## 专题文章
+
+- [AI Agent 可恢复执行入门：用状态机、检查点和幂等键避免任务重跑](/articles/ai-agent-durable-execution-for-java-beginners)
+
 ## 和菜鸟教程的关系
 
 - 菜鸟教程：先掌握模型调用、工具调用和知识库问答这些 Agent 的基础能力。
