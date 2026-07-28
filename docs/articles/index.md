@@ -19,6 +19,8 @@ category: 技术文章
 
 ## 当前收录
 
+- [Spring AI 流式响应工程化入门：SSE 背压、心跳与断线重连](/articles/spring-ai-sse-backpressure-reconnect-for-java-beginners)
+
 - [AI Agent 可恢复执行入门：用状态机、检查点和幂等键避免任务重跑](/articles/ai-agent-durable-execution-for-java-beginners)
 
 - [Spring AI + Docker Model Runner 入门：用 OpenAI 兼容接口运行本地大模型](/articles/spring-ai-docker-model-runner-for-beginners)

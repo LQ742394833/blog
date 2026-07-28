@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'Spring AI 流式响应工程化入门', link: '/articles/spring-ai-sse-backpressure-reconnect-for-java-beginners' },
               { text: 'AI Agent 可恢复执行入门', link: '/articles/ai-agent-durable-execution-for-java-beginners' },
               { text: 'Spring AI + Docker Model Runner 入门', link: '/articles/spring-ai-docker-model-runner-for-beginners' },
               { text: 'Spring AI RAG 引用溯源入门', link: '/articles/spring-ai-rag-citations-for-beginners' },
