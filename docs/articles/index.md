@@ -19,6 +19,8 @@ category: 技术文章
 
 ## 当前收录
 
+- [Spring AI Agent 工具参数校验入门：别把 JSON Schema 当成业务规则](/articles/spring-ai-agent-tool-input-validation-for-beginners)
+
 - [Spring AI ToolContext 入门：别让模型决定租户、用户与权限边界](/articles/spring-ai-tool-context-for-beginners)
 
 - [AI Agent 超时与取消入门：给每次运行设置截止时间和资源边界](/articles/ai-agent-timeout-cancellation-for-java-beginners)
