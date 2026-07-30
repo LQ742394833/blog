@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'Spring AI 记忆投毒防护入门', link: '/articles/spring-ai-memory-poisoning-defense-for-beginners' },
               { text: 'Spring AI Agent 工具参数校验入门', link: '/articles/spring-ai-agent-tool-input-validation-for-beginners' },
               { text: 'Spring AI ToolContext 入门', link: '/articles/spring-ai-tool-context-for-beginners' },
               { text: 'AI Agent 超时与取消入门', link: '/articles/ai-agent-timeout-cancellation-for-java-beginners' },
