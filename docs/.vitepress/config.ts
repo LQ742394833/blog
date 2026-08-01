@@ -44,6 +44,7 @@ export default defineConfig({
             items: [
               { text: '归档说明', link: '/articles/' },
               { text: 'AI Agent 无进展循环检测入门', link: '/articles/ai-agent-no-progress-loop-detection-for-java-beginners' },
+              { text: 'Spring AI MCP Elicitation 入门', link: '/articles/spring-ai-mcp-elicitation-for-beginners' },
               { text: 'Spring AI Agent 工具输出治理入门', link: '/articles/spring-ai-tool-output-governance-for-beginners' },
               { text: 'Spring AI Agent 工具错误协议入门', link: '/articles/spring-ai-agent-tool-error-protocol-for-beginners' },
               { text: 'Spring AI 记忆投毒防护入门', link: '/articles/spring-ai-memory-poisoning-defense-for-beginners' },

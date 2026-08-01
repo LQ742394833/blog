@@ -21,6 +21,8 @@ category: 技术文章
 
 - [AI Agent 无进展循环检测入门：别只靠最大轮次阻止工具空转](/articles/ai-agent-no-progress-loop-detection-for-java-beginners)
 
+- [Spring AI MCP Elicitation 入门：让服务端通过客户端向用户补充提问](/articles/spring-ai-mcp-elicitation-for-beginners)
+
 - [Spring AI Agent 工具输出治理入门：别让一份大 JSON 撑爆上下文](/articles/spring-ai-tool-output-governance-for-beginners)
 
 - [Spring AI Agent 工具错误协议入门：别让模型遇到失败只会盲目重试](/articles/spring-ai-agent-tool-error-protocol-for-beginners)
