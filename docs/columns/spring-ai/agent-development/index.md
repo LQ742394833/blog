@@ -16,6 +16,8 @@ Agent 不是一个更长的 Prompt，而是一种任务执行架构。普通聊�
 
 ## 专题文章
 
+- [AI Agent 无进展循环检测入门：别只靠最大轮次阻止工具空转](/articles/ai-agent-no-progress-loop-detection-for-java-beginners)
+
 - [Spring AI Agent 工具错误协议入门：别让模型遇到失败只会盲目重试](/articles/spring-ai-agent-tool-error-protocol-for-beginners)
 
 - [Spring AI Agent 工具参数校验入门：别把 JSON Schema 当成业务规则](/articles/spring-ai-agent-tool-input-validation-for-beginners)
