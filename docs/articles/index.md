@@ -19,6 +19,8 @@ category: 技术文章
 
 ## 当前收录
 
+- [AI Agent 计划校验入门：别让模型生成的步骤直接进入执行器](/articles/ai-agent-plan-validation-for-java-beginners)
+
 - [AI Agent 无进展循环检测入门：别只靠最大轮次阻止工具空转](/articles/ai-agent-no-progress-loop-detection-for-java-beginners)
 
 - [Spring AI MCP Elicitation 入门：让服务端通过客户端向用户补充提问](/articles/spring-ai-mcp-elicitation-for-beginners)

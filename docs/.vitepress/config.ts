@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'AI Agent 计划校验入门', link: '/articles/ai-agent-plan-validation-for-java-beginners' },
               { text: 'AI Agent 无进展循环检测入门', link: '/articles/ai-agent-no-progress-loop-detection-for-java-beginners' },
               { text: 'Spring AI MCP Elicitation 入门', link: '/articles/spring-ai-mcp-elicitation-for-beginners' },
               { text: 'Spring AI Agent 工具输出治理入门', link: '/articles/spring-ai-tool-output-governance-for-beginners' },
