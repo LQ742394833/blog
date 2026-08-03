@@ -19,6 +19,8 @@ category: 技术文章
 
 ## 当前收录
 
+- [Spring AI RAG 权限隔离入门：别让向量相似度绕过文档访问控制](/articles/spring-ai-rag-authorization-isolation-for-beginners)
+
 - [Spring AI MCP Sampling 入门：让服务端借用客户端模型，而不是自己保存模型密钥](/articles/spring-ai-mcp-sampling-for-beginners)
 
 - [AI Agent 计划校验入门：别让模型生成的步骤直接进入执行器](/articles/ai-agent-plan-validation-for-java-beginners)
