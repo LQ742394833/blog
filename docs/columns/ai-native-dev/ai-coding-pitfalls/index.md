@@ -42,3 +42,5 @@ category: AI 原生开发专栏
 ## 当前文章
 
 - [AI Coding 避坑：别让防御性代码和一次性辅助方法毁掉主流程](/columns/ai-native-dev/ai-coding-pitfalls/avoid-defensive-overdesign-in-ai-coding)
+- [AI Coding 避坑：如何判断 AI 生成代码是否过度设计](/columns/ai-native-dev/ai-coding-pitfalls/how-to-review-ai-code-for-overengineering)
+- [AI Coding 避坑：兜底方案不是默认答案，什么时候该用，什么时候不要用](/columns/ai-native-dev/ai-coding-pitfalls/fallback-boundary-in-ai-coding)

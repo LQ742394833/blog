@@ -27,9 +27,11 @@ category: AI 原生开发专栏
 1. [Cursor 入门：从安装到第一次改项目](/columns/ai-native-dev/ai-coding-tools-guide/cursor-quick-start)
 2. [Claude Code 入门：如何在真实代码库里协作开发](/columns/ai-native-dev/ai-coding-tools-guide/claude-code-quick-start)
 3. [Codex 入门：如何把需求变成可执行的开发任务](/columns/ai-native-dev/ai-coding-tools-guide/codex-quick-start)
-4. [AI Coding 工具怎么给项目喂上下文](/columns/ai-native-dev/ai-coding-tools-guide/context-for-ai-coding)
-5. [多工具协作工作流：把 IDE、CLI 和 Agent 组合起来](/columns/ai-native-dev/ai-coding-tools-guide/multi-tool-workflow)
-6. [团队协作与规范接入：让 AI Coding 不只停留在个人习惯](/columns/ai-native-dev/ai-coding-tools-guide/team-standards-integration)
+4. [AI Coding 工具教程：Plan 模式怎么用，为什么复杂任务建议先规划](/columns/ai-native-dev/ai-coding-tools-guide/plan-mode-for-ai-coding)
+5. [AI Coding 工具教程：主代理和多子代理协同怎么用](/columns/ai-native-dev/ai-coding-tools-guide/main-agent-and-subagents-workflow)
+6. [AI Coding 工具怎么给项目喂上下文](/columns/ai-native-dev/ai-coding-tools-guide/context-for-ai-coding)
+7. [多工具协作工作流：把 IDE、CLI 和 Agent 组合起来](/columns/ai-native-dev/ai-coding-tools-guide/multi-tool-workflow)
+8. [团队协作与规范接入：让 AI Coding 不只停留在个人习惯](/columns/ai-native-dev/ai-coding-tools-guide/team-standards-integration)
 
 ## 统一写作模板
 
