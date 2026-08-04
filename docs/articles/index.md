@@ -19,6 +19,8 @@ category: 技术文章
 
 ## 当前收录
 
+- [Spring AI Agent 并发工具调用治理入门：并行不是越多越快](/articles/spring-ai-agent-parallel-tool-governance-for-beginners)
+
 - [AI Agent 上下文交接入门：多 Agent 协作别把整段会话层层转发](/articles/ai-agent-handoff-context-contract-for-java-beginners)
 
 - [Spring AI RAG 权限隔离入门：别让向量相似度绕过文档访问控制](/articles/spring-ai-rag-authorization-isolation-for-beginners)

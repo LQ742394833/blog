@@ -1,4 +1,4 @@
-﻿import { defineConfig } from 'vitepress'
+import { defineConfig } from 'vitepress'
 
 export default defineConfig({
   title: 'LLCoding博客',
@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'Spring AI Agent 并发工具调用治理入门', link: '/articles/spring-ai-agent-parallel-tool-governance-for-beginners' },
               { text: 'AI Agent 上下文交接入门', link: '/articles/ai-agent-handoff-context-contract-for-java-beginners' },
               { text: 'Spring AI RAG 权限隔离入门', link: '/articles/spring-ai-rag-authorization-isolation-for-beginners' },
               { text: 'Spring AI MCP Sampling 入门', link: '/articles/spring-ai-mcp-sampling-for-beginners' },
