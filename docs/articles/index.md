@@ -19,6 +19,8 @@ category: 技术文章
 
 ## 当前收录
 
+- [AI Agent 审计日志入门：别把链路追踪当成业务证据](/articles/ai-agent-audit-trail-for-java-beginners)
+
 - [AI Agent 过期事实防护入门：别让旧工具结果驱动新写操作](/articles/ai-agent-stale-observation-protection-for-java-beginners)
 
 - [Spring AI Agent 并发工具调用治理入门：并行不是越多越快](/articles/spring-ai-agent-parallel-tool-governance-for-beginners)
