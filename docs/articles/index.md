@@ -19,6 +19,8 @@ category: 技术文章
 
 ## 当前收录
 
+- [AI Agent 工具幂等键入门：重试和断线重放时如何避免重复写入](/articles/ai-agent-tool-idempotency-for-java-beginners)
+
 - [Spring AI Prompt 版本治理入门：像发布代码一样灰度、评测与回滚提示词](/articles/spring-ai-prompt-versioning-and-canary-release-for-beginners)
 
 - [AI Agent 补偿事务入门：多步工具调用部分成功后，别假装一次回滚就够了](/articles/ai-agent-compensating-actions-for-java-beginners)
