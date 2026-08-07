@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'Spring AI Prompt 版本治理入门', link: '/articles/spring-ai-prompt-versioning-and-canary-release-for-beginners' },
               { text: 'AI Agent 补偿事务入门', link: '/articles/ai-agent-compensating-actions-for-java-beginners' },
               { text: 'AI Agent 审计日志入门', link: '/articles/ai-agent-audit-trail-for-java-beginners' },
               { text: 'AI Agent 过期事实防护入门', link: '/articles/ai-agent-stale-observation-protection-for-java-beginners' },

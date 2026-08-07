@@ -19,6 +19,8 @@ category: 技术文章
 
 ## 当前收录
 
+- [Spring AI Prompt 版本治理入门：像发布代码一样灰度、评测与回滚提示词](/articles/spring-ai-prompt-versioning-and-canary-release-for-beginners)
+
 - [AI Agent 补偿事务入门：多步工具调用部分成功后，别假装一次回滚就够了](/articles/ai-agent-compensating-actions-for-java-beginners)
 
 - [AI Agent 审计日志入门：别把链路追踪当成业务证据](/articles/ai-agent-audit-trail-for-java-beginners)
