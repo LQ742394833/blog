@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'AI Agent 运行时能力授权入门', link: '/articles/ai-agent-runtime-capability-authorization-for-java-beginners' },
               { text: 'Spring AI RAG 删除一致性入门', link: '/articles/spring-ai-rag-deletion-consistency-for-beginners' },
               { text: 'Spring AI Embedding 模型迁移入门', link: '/articles/spring-ai-embedding-model-migration-for-beginners' },
               { text: 'AI Agent 轨迹评估入门', link: '/articles/ai-agent-trajectory-evaluation-for-java-beginners' },

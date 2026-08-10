@@ -19,6 +19,8 @@ category: 技术文章
 
 ## 当前收录
 
+- [AI Agent 运行时能力授权入门：别让一次登录换来整场任务的全权限](/articles/ai-agent-runtime-capability-authorization-for-java-beginners)
+
 - [Spring AI RAG 删除一致性入门：文档下架后，别让向量库继续回答](/articles/spring-ai-rag-deletion-consistency-for-beginners)
 
 - [Spring AI Embedding 模型迁移入门：用双索引切换避免知识库停机与召回错乱](/articles/spring-ai-embedding-model-migration-for-beginners)
