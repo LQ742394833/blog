@@ -19,6 +19,8 @@ category: 技术文章
 
 ## 当前收录
 
+- [AI Agent 轨迹评估入门：别只看最终答案，要检查每一步工具调用](/articles/ai-agent-trajectory-evaluation-for-java-beginners)
+
 - [AI Agent 工具幂等键入门：重试和断线重放时如何避免重复写入](/articles/ai-agent-tool-idempotency-for-java-beginners)
 
 - [Spring AI Prompt 版本治理入门：像发布代码一样灰度、评测与回滚提示词](/articles/spring-ai-prompt-versioning-and-canary-release-for-beginners)
