@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'Spring AI Embedding 模型迁移入门', link: '/articles/spring-ai-embedding-model-migration-for-beginners' },
               { text: 'AI Agent 轨迹评估入门', link: '/articles/ai-agent-trajectory-evaluation-for-java-beginners' },
               { text: 'AI Agent 工具幂等键入门', link: '/articles/ai-agent-tool-idempotency-for-java-beginners' },
               { text: 'Spring AI Prompt 版本治理入门', link: '/articles/spring-ai-prompt-versioning-and-canary-release-for-beginners' },

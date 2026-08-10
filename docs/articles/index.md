@@ -19,6 +19,8 @@ category: 技术文章
 
 ## 当前收录
 
+- [Spring AI Embedding 模型迁移入门：用双索引切换避免知识库停机与召回错乱](/articles/spring-ai-embedding-model-migration-for-beginners)
+
 - [AI Agent 轨迹评估入门：别只看最终答案，要检查每一步工具调用](/articles/ai-agent-trajectory-evaluation-for-java-beginners)
 
 - [AI Agent 工具幂等键入门：重试和断线重放时如何避免重复写入](/articles/ai-agent-tool-idempotency-for-java-beginners)
