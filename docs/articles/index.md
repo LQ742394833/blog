@@ -19,6 +19,8 @@ category: 技术文章
 
 ## 当前收录
 
+- [Spring AI RAG 删除一致性入门：文档下架后，别让向量库继续回答](/articles/spring-ai-rag-deletion-consistency-for-beginners)
+
 - [Spring AI Embedding 模型迁移入门：用双索引切换避免知识库停机与召回错乱](/articles/spring-ai-embedding-model-migration-for-beginners)
 
 - [AI Agent 轨迹评估入门：别只看最终答案，要检查每一步工具调用](/articles/ai-agent-trajectory-evaluation-for-java-beginners)
