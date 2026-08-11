@@ -19,6 +19,8 @@ category: 技术文章
 
 ## 当前收录
 
+- [AI Agent 死信队列入门：别让确定性失败任务无限重试](/articles/ai-agent-dead-letter-queue-for-java-beginners)
+
 - [Spring AI 敏感数据最小化入门：别把整份用户资料都发给模型](/articles/spring-ai-sensitive-data-minimization-for-beginners)
 
 - [AI Agent 运行时能力授权入门：别让一次登录换来整场任务的全权限](/articles/ai-agent-runtime-capability-authorization-for-java-beginners)
