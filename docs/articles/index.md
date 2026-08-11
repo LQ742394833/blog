@@ -19,6 +19,8 @@ category: 技术文章
 
 ## 当前收录
 
+- [Spring AI 敏感数据最小化入门：别把整份用户资料都发给模型](/articles/spring-ai-sensitive-data-minimization-for-beginners)
+
 - [AI Agent 运行时能力授权入门：别让一次登录换来整场任务的全权限](/articles/ai-agent-runtime-capability-authorization-for-java-beginners)
 
 - [Spring AI RAG 删除一致性入门：文档下架后，别让向量库继续回答](/articles/spring-ai-rag-deletion-consistency-for-beginners)
