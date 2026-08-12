@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'Spring AI RAG 文档摄入隔离入门', link: '/articles/spring-ai-rag-ingestion-quarantine-for-beginners' },
               { text: 'AI Agent 死信队列入门', link: '/articles/ai-agent-dead-letter-queue-for-java-beginners' },
               { text: 'Spring AI 敏感数据最小化入门', link: '/articles/spring-ai-sensitive-data-minimization-for-beginners' },
               { text: 'AI Agent 运行时能力授权入门', link: '/articles/ai-agent-runtime-capability-authorization-for-java-beginners' },
