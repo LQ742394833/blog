@@ -19,6 +19,8 @@ category: 技术文章
 
 ## 当前收录
 
+- [AI Agent 工具结果溯源入门：别让一次查询变成未经验证的事实](/articles/ai-agent-tool-provenance-for-java-beginners)
+
 - [Spring AI RAG 文档摄入隔离入门：别让刚上传的文件直接进入生产知识库](/articles/spring-ai-rag-ingestion-quarantine-for-beginners)
 
 - [AI Agent 死信队列入门：别让确定性失败任务无限重试](/articles/ai-agent-dead-letter-queue-for-java-beginners)
