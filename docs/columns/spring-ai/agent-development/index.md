@@ -16,6 +16,8 @@ Agent 不是一个更长的 Prompt，而是一种任务执行架构。普通聊�
 
 ## 专题文章
 
+- [AI Agent 工具熔断入门：下游持续故障时，别让模型反复调用放大事故](/articles/ai-agent-tool-circuit-breaker-for-java-beginners)
+
 - [AI Agent 死信队列入门：别让确定性失败任务无限重试](/articles/ai-agent-dead-letter-queue-for-java-beginners)
 
 - [AI Agent 运行时能力授权入门：别让一次登录换来整场任务的全权限](/articles/ai-agent-runtime-capability-authorization-for-java-beginners)

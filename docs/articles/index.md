@@ -19,6 +19,8 @@ category: 技术文章
 
 ## 当前收录
 
+- [AI Agent 工具熔断入门：下游持续故障时，别让模型反复调用放大事故](/articles/ai-agent-tool-circuit-breaker-for-java-beginners)
+
 - [Spring AI 结构化输出 Schema 演进入门：DTO 改字段时别让新旧任务一起崩](/articles/spring-ai-structured-output-schema-evolution-for-beginners)
 
 - [AI Agent 工具结果溯源入门：别让一次查询变成未经验证的事实](/articles/ai-agent-tool-provenance-for-java-beginners)
