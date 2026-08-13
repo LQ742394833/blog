@@ -19,6 +19,8 @@ category: 技术文章
 
 ## 当前收录
 
+- [Spring AI 结构化输出 Schema 演进入门：DTO 改字段时别让新旧任务一起崩](/articles/spring-ai-structured-output-schema-evolution-for-beginners)
+
 - [AI Agent 工具结果溯源入门：别让一次查询变成未经验证的事实](/articles/ai-agent-tool-provenance-for-java-beginners)
 
 - [Spring AI RAG 文档摄入隔离入门：别让刚上传的文件直接进入生产知识库](/articles/spring-ai-rag-ingestion-quarantine-for-beginners)
