@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'AI Agent 完成条件验证入门', link: '/articles/ai-agent-completion-verification-for-java-beginners' },
               { text: 'Spring AI 工具契约版本治理入门', link: '/articles/spring-ai-tool-contract-versioning-for-beginners' },
               { text: 'AI Agent 工具熔断入门', link: '/articles/ai-agent-tool-circuit-breaker-for-java-beginners' },
               { text: 'Spring AI 结构化输出 Schema 演进入门', link: '/articles/spring-ai-structured-output-schema-evolution-for-beginners' },
