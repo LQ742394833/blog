@@ -19,6 +19,8 @@ category: 技术文章
 
 ## 当前收录
 
+- [Spring AI 工具契约版本治理入门：参数改名时，别让旧任务调用新接口](/articles/spring-ai-tool-contract-versioning-for-beginners)
+
 - [AI Agent 工具熔断入门：下游持续故障时，别让模型反复调用放大事故](/articles/ai-agent-tool-circuit-breaker-for-java-beginners)
 
 - [Spring AI 结构化输出 Schema 演进入门：DTO 改字段时别让新旧任务一起崩](/articles/spring-ai-structured-output-schema-evolution-for-beginners)
