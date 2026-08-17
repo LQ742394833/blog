@@ -19,6 +19,8 @@ category: 技术文章
 
 ## 当前收录
 
+- [AI Agent 事件驱动等待入门：审批和异步任务没完成时，别让模型持续轮询](/articles/ai-agent-event-driven-waiting-for-java-beginners)
+
 - [AI Agent 完成条件验证入门：别让模型一句“已完成”替代业务验收](/articles/ai-agent-completion-verification-for-java-beginners)
 
 - [Spring AI 工具契约版本治理入门：参数改名时，别让旧任务调用新接口](/articles/spring-ai-tool-contract-versioning-for-beginners)
