@@ -19,6 +19,8 @@ category: 技术文章
 
 ## 当前收录
 
+- [AI Agent 执行租约与围栏令牌入门：别让旧执行器继续写业务](/articles/ai-agent-execution-lease-fencing-token-for-java-beginners)
+
 - [AI Agent 事件驱动等待入门：审批和异步任务没完成时，别让模型持续轮询](/articles/ai-agent-event-driven-waiting-for-java-beginners)
 
 - [AI Agent 完成条件验证入门：别让模型一句“已完成”替代业务验收](/articles/ai-agent-completion-verification-for-java-beginners)

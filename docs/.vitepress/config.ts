@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'AI Agent 执行租约与围栏令牌入门', link: '/articles/ai-agent-execution-lease-fencing-token-for-java-beginners' },
               { text: 'AI Agent 事件驱动等待入门', link: '/articles/ai-agent-event-driven-waiting-for-java-beginners' },
               { text: 'AI Agent 完成条件验证入门', link: '/articles/ai-agent-completion-verification-for-java-beginners' },
               { text: 'Spring AI 工具契约版本治理入门', link: '/articles/spring-ai-tool-contract-versioning-for-beginners' },
