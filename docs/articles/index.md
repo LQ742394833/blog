@@ -19,6 +19,8 @@ category: 技术文章
 
 ## 当前收录
 
+- [AI Agent 运行时预算治理入门：别让最后一次调用耗尽整条任务](/articles/ai-agent-runtime-budget-governance-for-java-beginners)
+
 - [AI Agent 执行租约与围栏令牌入门：别让旧执行器继续写业务](/articles/ai-agent-execution-lease-fencing-token-for-java-beginners)
 
 - [AI Agent 事件驱动等待入门：审批和异步任务没完成时，别让模型持续轮询](/articles/ai-agent-event-driven-waiting-for-java-beginners)
