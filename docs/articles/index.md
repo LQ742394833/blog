@@ -19,6 +19,8 @@ category: 技术文章
 
 ## 当前收录
 
+- [AI Agent 工具依赖门禁入门：别让模型在前置条件未满足时乱序调用](/articles/ai-agent-tool-dependency-gating-for-java-beginners)
+
 - [Spring AI RAG 拒答与证据门禁入门：检索不到可靠资料时，别让模型硬答](/articles/spring-ai-rag-abstention-evidence-gate-for-beginners)
 
 - [AI Agent 运行时预算治理入门：别让最后一次调用耗尽整条任务](/articles/ai-agent-runtime-budget-governance-for-java-beginners)
