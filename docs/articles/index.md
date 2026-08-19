@@ -19,6 +19,8 @@ category: 技术文章
 
 ## 当前收录
 
+- [Spring AI RAG 拒答与证据门禁入门：检索不到可靠资料时，别让模型硬答](/articles/spring-ai-rag-abstention-evidence-gate-for-beginners)
+
 - [AI Agent 运行时预算治理入门：别让最后一次调用耗尽整条任务](/articles/ai-agent-runtime-budget-governance-for-java-beginners)
 
 - [AI Agent 执行租约与围栏令牌入门：别让旧执行器继续写业务](/articles/ai-agent-execution-lease-fencing-token-for-java-beginners)
