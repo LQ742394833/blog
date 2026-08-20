@@ -19,6 +19,8 @@ category: 技术文章
 
 ## 当前收录
 
+- [Spring AI MCP Resources 入门：把业务资料交给模型，而不是做成可执行工具](/articles/spring-ai-mcp-resources-for-java-beginners)
+
 - [AI Agent 工具依赖门禁入门：别让模型在前置条件未满足时乱序调用](/articles/ai-agent-tool-dependency-gating-for-java-beginners)
 
 - [Spring AI RAG 拒答与证据门禁入门：检索不到可靠资料时，别让模型硬答](/articles/spring-ai-rag-abstention-evidence-gate-for-beginners)
