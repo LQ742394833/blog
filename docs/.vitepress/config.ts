@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'Spring AI MCP Prompts 入门', link: '/articles/spring-ai-mcp-prompts-for-java-beginners' },
               { text: 'Spring AI MCP Resources 入门', link: '/articles/spring-ai-mcp-resources-for-java-beginners' },
               { text: 'AI Agent 工具依赖门禁入门', link: '/articles/ai-agent-tool-dependency-gating-for-java-beginners' },
               { text: 'Spring AI RAG 拒答与证据门禁入门', link: '/articles/spring-ai-rag-abstention-evidence-gate-for-beginners' },
