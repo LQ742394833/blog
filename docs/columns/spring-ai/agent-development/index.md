@@ -200,3 +200,6 @@ Planner 生成计划
 - Agent 如何选择工具。
 - Agent 记忆机制和任务状态管理。
 - Planner / Executor / Reviewer 模式。
+
+- [Spring AI Agent 工具边界入门](/articles/spring-ai-agent-tool-boundary-and-execution-for-beginners)
+

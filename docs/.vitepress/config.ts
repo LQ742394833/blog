@@ -45,6 +45,7 @@ export default defineConfig({
               { text: '归档说明', link: '/articles/' },
               { text: 'Spring AI MCP Roots 入门', link: '/articles/spring-ai-mcp-roots-for-beginners' },
               { text: 'AI Agent 运行去重入门', link: '/articles/ai-agent-run-deduplication-for-java-beginners' },
+              { text: 'Spring AI Agent 工具边界入门', link: '/articles/spring-ai-agent-tool-boundary-and-execution-for-beginners' },
               { text: 'Spring AI MCP Prompts 入门', link: '/articles/spring-ai-mcp-prompts-for-java-beginners' },
               { text: 'Spring AI MCP Resources 入门', link: '/articles/spring-ai-mcp-resources-for-java-beginners' },
               { text: 'AI Agent 工具依赖门禁入门', link: '/articles/ai-agent-tool-dependency-gating-for-java-beginners' },
@@ -281,3 +282,4 @@ export default defineConfig({
     langMenuLabel: '语言'
   }
 })
+

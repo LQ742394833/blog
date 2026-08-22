@@ -171,3 +171,6 @@ category: 技术文章
 ## 写作模板
 
 - [文章模板](/articles/article-template)
+
+- [Spring AI Agent 工具边界入门：模型想调用，不等于后端应该执行](/articles/spring-ai-agent-tool-boundary-and-execution-for-beginners)
+
