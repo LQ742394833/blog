@@ -19,6 +19,10 @@ category: 技术文章
 
 ## 当前收录
 
+- [Spring AI MCP Roots 入门：用客户端根目录约束文件访问边界](/articles/spring-ai-mcp-roots-for-beginners)
+
+- [AI Agent 运行去重入门：别让一次用户请求启动两条任务](/articles/ai-agent-run-deduplication-for-java-beginners)
+
 - [Spring AI MCP Prompts 入门：把可复用提示模板交给客户端管理](/articles/spring-ai-mcp-prompts-for-java-beginners)
 
 - [Spring AI MCP Resources 入门：把业务资料交给模型，而不是做成可执行工具](/articles/spring-ai-mcp-resources-for-java-beginners)
