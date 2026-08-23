@@ -19,6 +19,8 @@ category: 技术文章
 
 ## 当前收录
 
+- [AI Agent 分布式追踪入门：用 OpenTelemetry 串起模型、工具与异步任务](/articles/ai-agent-distributed-tracing-for-java-beginners)
+
 - [Spring AI 多租户模型路由与配额隔离入门：别让一个租户拖垮所有 AI 请求](/articles/spring-ai-multi-tenant-model-routing-quota-for-beginners)
 
 - [Spring AI MCP Roots 入门：用客户端根目录约束文件访问边界](/articles/spring-ai-mcp-roots-for-beginners)
