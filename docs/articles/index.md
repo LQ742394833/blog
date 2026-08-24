@@ -19,6 +19,8 @@ category: 技术文章
 
 ## 当前收录
 
+- [Spring AI MCP Tasks 入门：把长时间 AI 任务变成可查询的状态](/articles/spring-ai-mcp-tasks-for-java-beginners)
+
 - [AI Agent 分布式追踪入门：用 OpenTelemetry 串起模型、工具与异步任务](/articles/ai-agent-distributed-tracing-for-java-beginners)
 
 - [Spring AI 多租户模型路由与配额隔离入门：别让一个租户拖垮所有 AI 请求](/articles/spring-ai-multi-tenant-model-routing-quota-for-beginners)

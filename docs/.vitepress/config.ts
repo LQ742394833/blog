@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'Spring AI MCP Tasks 入门', link: '/articles/spring-ai-mcp-tasks-for-java-beginners' },
               { text: 'AI Agent 分布式追踪入门', link: '/articles/ai-agent-distributed-tracing-for-java-beginners' },
               { text: 'Spring AI 多租户模型路由与配额隔离入门', link: '/articles/spring-ai-multi-tenant-model-routing-quota-for-beginners' },
               { text: 'Spring AI MCP Roots 入门', link: '/articles/spring-ai-mcp-roots-for-beginners' },
