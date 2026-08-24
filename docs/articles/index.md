@@ -19,6 +19,8 @@ category: 技术文章
 
 ## 当前收录
 
+- [AI Agent 生产发布门禁入门：别让一次模型或工具变更直接冲击全量用户](/articles/ai-agent-production-release-gates-for-java-beginners)
+
 - [Spring AI MCP Tasks 入门：把长时间 AI 任务变成可查询的状态](/articles/spring-ai-mcp-tasks-for-java-beginners)
 
 - [AI Agent 分布式追踪入门：用 OpenTelemetry 串起模型、工具与异步任务](/articles/ai-agent-distributed-tracing-for-java-beginners)
