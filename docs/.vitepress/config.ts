@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'Spring AI 会话并发控制入门', link: '/articles/spring-ai-conversation-concurrency-control-for-beginners' },
               { text: 'AI Agent 生产发布门禁入门', link: '/articles/ai-agent-production-release-gates-for-java-beginners' },
               { text: 'Spring AI MCP Tasks 入门', link: '/articles/spring-ai-mcp-tasks-for-java-beginners' },
               { text: 'AI Agent 分布式追踪入门', link: '/articles/ai-agent-distributed-tracing-for-java-beginners' },
