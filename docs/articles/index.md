@@ -19,6 +19,8 @@ category: 技术文章
 
 ## 当前收录
 
+- [AI Agent 出站网络工具安全入门：别让模型把任意 URL 变成内网探测器](/articles/ai-agent-outbound-network-tool-security-for-java-beginners)
+
 - [Spring AI 会话并发控制入门：别让同一会话的两次提问串乱记忆](/articles/spring-ai-conversation-concurrency-control-for-beginners)
 
 - [AI Agent 生产发布门禁入门：别让一次模型或工具变更直接冲击全量用户](/articles/ai-agent-production-release-gates-for-java-beginners)
