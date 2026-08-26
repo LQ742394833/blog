@@ -19,6 +19,8 @@ category: 技术文章
 
 ## 当前收录
 
+- [AI Agent 任务优先级与公平调度入门：别让低优任务占满模型和工具](/articles/ai-agent-priority-fair-scheduling-for-java-beginners)
+
 - [Spring AI 工具选择策略入门：让模型该调用时调用，不该调用时停下](/articles/spring-ai-tool-choice-strategy-for-beginners)
 
 - [AI Agent 出站网络工具安全入门：别让模型把任意 URL 变成内网探测器](/articles/ai-agent-outbound-network-tool-security-for-java-beginners)
