@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'AI Agent 多 Agent 结果仲裁入门', link: '/articles/ai-agent-multi-agent-result-arbitration-for-java-beginners' },
               { text: 'Spring AI RAG 检索评测入门', link: '/articles/spring-ai-rag-retrieval-evaluation-for-beginners' },
               { text: 'AI Agent 任务优先级与公平调度入门', link: '/articles/ai-agent-priority-fair-scheduling-for-java-beginners' },
               { text: 'Spring AI 工具选择策略入门', link: '/articles/spring-ai-tool-choice-strategy-for-beginners' },

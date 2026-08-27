@@ -19,6 +19,8 @@ category: 技术文章
 
 ## 当前收录
 
+- [AI Agent 多 Agent 结果仲裁入门：别让并行结论互相打架](/articles/ai-agent-multi-agent-result-arbitration-for-java-beginners)
+
 - [Spring AI RAG 检索评测入门：用 Recall@K、MRR 和 nDCG 告别“感觉搜得还行”](/articles/spring-ai-rag-retrieval-evaluation-for-beginners)
 
 - [AI Agent 任务优先级与公平调度入门：别让低优任务占满模型和工具](/articles/ai-agent-priority-fair-scheduling-for-java-beginners)
