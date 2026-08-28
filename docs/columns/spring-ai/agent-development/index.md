@@ -16,6 +16,8 @@ Agent 不是一个更长的 Prompt，而是一种任务执行架构。普通聊�
 
 ## 专题文章
 
+- [AI Agent 故障注入测试入门：上线前主动演练超时、重复调用与结果未知](/articles/ai-agent-fault-injection-testing-for-java-beginners)
+
 - [AI Agent 多 Agent 结果仲裁入门：别让并行结论互相打架](/articles/ai-agent-multi-agent-result-arbitration-for-java-beginners)
 
 - [AI Agent 出站网络工具安全入门：别让模型把任意 URL 变成内网探测器](/articles/ai-agent-outbound-network-tool-security-for-java-beginners)
