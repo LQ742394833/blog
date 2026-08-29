@@ -19,6 +19,8 @@ category: 技术文章
 
 ## 当前收录
 
+- [AI Agent 工具输出隔离入门：别让外部数据伪装成下一条指令](/articles/ai-agent-untrusted-tool-output-isolation-for-java-beginners)
+
 - [AI Agent 上下文压缩入门：摘要不是删日志](/articles/ai-agent-context-compaction-for-java-beginners)
 
 - [AI Agent 故障注入测试入门：上线前主动演练超时、重复调用与结果未知](/articles/ai-agent-fault-injection-testing-for-java-beginners)
