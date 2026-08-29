@@ -19,6 +19,8 @@ category: 技术文章
 
 ## 当前收录
 
+- [AI Agent 上下文压缩入门：摘要不是删日志](/articles/ai-agent-context-compaction-for-java-beginners)
+
 - [AI Agent 故障注入测试入门：上线前主动演练超时、重复调用与结果未知](/articles/ai-agent-fault-injection-testing-for-java-beginners)
 
 - [Spring AI Embedding 批量生成与缓存入门：知识库重建时别重复计算相同向量](/articles/spring-ai-embedding-batch-cache-for-beginners)
