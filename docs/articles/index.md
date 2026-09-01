@@ -19,6 +19,8 @@ category: 技术文章
 
 ## 当前收录
 
+- [Spring AI 评测集版本治理入门：别让测试样本边改边测](/articles/spring-ai-evaluation-dataset-versioning-for-beginners)
+
 - [AI Agent 工具输出隔离入门：别让外部数据伪装成下一条指令](/articles/ai-agent-untrusted-tool-output-isolation-for-java-beginners)
 
 - [AI Agent 上下文压缩入门：摘要不是删日志](/articles/ai-agent-context-compaction-for-java-beginners)

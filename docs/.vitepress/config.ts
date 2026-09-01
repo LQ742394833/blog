@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'Spring AI 评测集版本治理入门', link: '/articles/spring-ai-evaluation-dataset-versioning-for-beginners' },
               { text: 'AI Agent 工具输出隔离入门', link: '/articles/ai-agent-untrusted-tool-output-isolation-for-java-beginners' },
               { text: 'AI Agent 上下文压缩入门', link: '/articles/ai-agent-context-compaction-for-java-beginners' },
               { text: 'AI Agent 故障注入测试入门', link: '/articles/ai-agent-fault-injection-testing-for-java-beginners' },
