@@ -43,7 +43,10 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'Spring AI MCP Streamable HTTP 入门', link: '/articles/spring-ai-mcp-streamable-http-transport-for-beginners' },
+              { text: 'AI Agent 审批有效期入门', link: '/articles/ai-agent-approval-expiration-binding-for-java-beginners' },
               { text: 'Spring AI 评测集版本治理入门', link: '/articles/spring-ai-evaluation-dataset-versioning-for-beginners' },
+              { text: 'AI Agent 运行回放测试入门', link: '/articles/ai-agent-run-replay-testing-for-java-beginners' },
               { text: 'AI Agent 工具输出隔离入门', link: '/articles/ai-agent-untrusted-tool-output-isolation-for-java-beginners' },
               { text: 'AI Agent 上下文压缩入门', link: '/articles/ai-agent-context-compaction-for-java-beginners' },
               { text: 'AI Agent 故障注入测试入门', link: '/articles/ai-agent-fault-injection-testing-for-java-beginners' },

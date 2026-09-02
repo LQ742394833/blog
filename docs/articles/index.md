@@ -19,7 +19,13 @@ category: 技术文章
 
 ## 当前收录
 
+- [Spring AI MCP Streamable HTTP 入门：从 SSE 迁移到可持续的远程传输](/articles/spring-ai-mcp-streamable-http-transport-for-beginners)
+
+- [AI Agent 审批有效期入门：别让一次同意永久授权后续工具调用](/articles/ai-agent-approval-expiration-binding-for-java-beginners)
+
 - [Spring AI 评测集版本治理入门：别让测试样本边改边测](/articles/spring-ai-evaluation-dataset-versioning-for-beginners)
+
+- [AI Agent 运行回放测试入门：线上异常别靠重跑真实工具来复现](/articles/ai-agent-run-replay-testing-for-java-beginners)
 
 - [AI Agent 工具输出隔离入门：别让外部数据伪装成下一条指令](/articles/ai-agent-untrusted-tool-output-isolation-for-java-beginners)
 
