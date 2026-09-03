@@ -19,6 +19,8 @@ category: 技术文章
 
 ## 当前收录
 
+- [AI Agent 可复现运行入门：给模型、提示词和工具绑定一份配置快照](/articles/ai-agent-run-reproducibility-snapshot-for-java-beginners)
+
 - [Spring AI MCP Progress 入门：让长时间工具调用可见、可控](/articles/spring-ai-mcp-progress-notifications-for-beginners)
 
 - [AI Agent 暂停与恢复入门：把人工接管变成显式状态](/articles/ai-agent-pause-resume-human-handoff-for-java-beginners)
