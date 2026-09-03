@@ -19,6 +19,8 @@ category: 技术文章
 
 ## 当前收录
 
+- [Spring AI MCP Progress 入门：让长时间工具调用可见、可控](/articles/spring-ai-mcp-progress-notifications-for-beginners)
+
 - [AI Agent 暂停与恢复入门：把人工接管变成显式状态](/articles/ai-agent-pause-resume-human-handoff-for-java-beginners)
 
 - [Spring AI MCP Streamable HTTP 入门：从 SSE 迁移到可持续的远程传输](/articles/spring-ai-mcp-streamable-http-transport-for-beginners)

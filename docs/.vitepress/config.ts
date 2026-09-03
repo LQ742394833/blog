@@ -44,6 +44,7 @@ export default defineConfig({
             items: [
               { text: '归档说明', link: '/articles/' },
               { text: 'AI Agent 暂停与恢复入门', link: '/articles/ai-agent-pause-resume-human-handoff-for-java-beginners' },
+              { text: 'Spring AI MCP Progress 入门', link: '/articles/spring-ai-mcp-progress-notifications-for-beginners' },
               { text: 'Spring AI MCP Streamable HTTP 入门', link: '/articles/spring-ai-mcp-streamable-http-transport-for-beginners' },
               { text: 'AI Agent 审批有效期入门', link: '/articles/ai-agent-approval-expiration-binding-for-java-beginners' },
               { text: 'Spring AI 评测集版本治理入门', link: '/articles/spring-ai-evaluation-dataset-versioning-for-beginners' },
