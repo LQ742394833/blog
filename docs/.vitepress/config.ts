@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'Spring AI MCP 注解入门', link: '/articles/spring-ai-mcp-annotations-for-beginners' },
               { text: 'AI Agent 可复现运行入门', link: '/articles/ai-agent-run-reproducibility-snapshot-for-java-beginners' },
               { text: 'AI Agent 暂停与恢复入门', link: '/articles/ai-agent-pause-resume-human-handoff-for-java-beginners' },
               { text: 'Spring AI MCP Progress 入门', link: '/articles/spring-ai-mcp-progress-notifications-for-beginners' },

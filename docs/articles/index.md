@@ -19,6 +19,8 @@ category: 技术文章
 
 ## 当前收录
 
+- [Spring AI MCP 注解入门：用 @McpTool 把 Spring 方法暴露成工具](/articles/spring-ai-mcp-annotations-for-beginners)
+
 - [AI Agent 可复现运行入门：给模型、提示词和工具绑定一份配置快照](/articles/ai-agent-run-reproducibility-snapshot-for-java-beginners)
 
 - [Spring AI MCP Progress 入门：让长时间工具调用可见、可控](/articles/spring-ai-mcp-progress-notifications-for-beginners)
