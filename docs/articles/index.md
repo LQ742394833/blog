@@ -19,6 +19,8 @@ category: 技术文章
 
 ## 当前收录
 
+- [AI Agent 事务边界入门：别把模型循环包进一个长事务](/articles/ai-agent-transaction-boundary-for-java-beginners)
+
 - [Spring AI + Testcontainers 向量检索集成测试入门：别让 Mock 掩盖 PGvector 差异](/articles/spring-ai-pgvector-testcontainers-integration-testing-for-beginners)
 
 - [Spring AI Guardrails 入门：在模型调用前后建立可测试的安全护栏](/articles/spring-ai-guardrails-for-beginners)
