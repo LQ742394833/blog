@@ -19,6 +19,12 @@ category: 技术文章
 
 ## 当前收录
 
+- [Spring AI + Testcontainers 向量检索集成测试入门：别让 Mock 掩盖 PGvector 差异](/articles/spring-ai-pgvector-testcontainers-integration-testing-for-beginners)
+
+- [Spring AI Guardrails 入门：在模型调用前后建立可测试的安全护栏](/articles/spring-ai-guardrails-for-beginners)
+
+- [MCP 2026 日志迁移入门：从协议内日志转向 SLF4J 与 OpenTelemetry](/articles/mcp-2026-logging-migration-for-java-beginners)
+
 - [Spring AI MCP 注解入门：用 @McpTool 把 Spring 方法暴露成工具](/articles/spring-ai-mcp-annotations-for-beginners)
 
 - [AI Agent 可复现运行入门：给模型、提示词和工具绑定一份配置快照](/articles/ai-agent-run-reproducibility-snapshot-for-java-beginners)
