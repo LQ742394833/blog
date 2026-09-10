@@ -19,6 +19,8 @@ category: 技术文章
 
 ## 当前收录
 
+- [Spring AI RAG 检索结果去重入门：别让同一份文档的相邻切片挤满 Top-K](/articles/spring-ai-rag-result-deduplication-diversity-for-beginners)
+
 - [AI Agent 事务边界入门：别把模型循环包进一个长事务](/articles/ai-agent-transaction-boundary-for-java-beginners)
 
 - [Spring AI + Testcontainers 向量检索集成测试入门：别让 Mock 掩盖 PGvector 差异](/articles/spring-ai-pgvector-testcontainers-integration-testing-for-beginners)
