@@ -16,6 +16,8 @@ Agent 不是一个更长的 Prompt，而是一种任务执行架构。普通聊�
 
 ## 专题文章
 
+- [AI Agent 代码执行工具沙箱入门：别让模型生成的脚本直接跑在应用服务器](/articles/ai-agent-code-execution-sandbox-for-java-beginners)
+
 - [AI Agent 事务边界入门：别把模型循环包进一个长事务](/articles/ai-agent-transaction-boundary-for-java-beginners)
 
 - [AI Agent 审批有效期入门：别让一次同意永久授权后续工具调用](/articles/ai-agent-approval-expiration-binding-for-java-beginners)
@@ -57,6 +59,8 @@ Agent 不是一个更长的 Prompt，而是一种任务执行架构。普通聊�
 - [Spring AI Agent 工具参数校验入门：别把 JSON Schema 当成业务规则](/articles/spring-ai-agent-tool-input-validation-for-beginners)
 
 - [AI Agent 可恢复执行入门：用状态机、检查点和幂等键避免任务重跑](/articles/ai-agent-durable-execution-for-java-beginners)
+
+- [AI Agent 非确定性断言入门：模型输出每次都不一样，你拿什么做自动化回归？](/articles/ai-agent-non-deterministic-assertion-for-java-beginners)
 
 ## 和菜鸟教程的关系
 
