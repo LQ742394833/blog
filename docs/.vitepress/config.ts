@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'AI Agent 代码执行工具沙箱入门', link: '/articles/ai-agent-code-execution-sandbox-for-java-beginners' },
               { text: 'Spring AI RAG 检索结果去重入门', link: '/articles/spring-ai-rag-result-deduplication-diversity-for-beginners' },
               { text: 'Spring AI + Testcontainers 向量检索集成测试入门', link: '/articles/spring-ai-pgvector-testcontainers-integration-testing-for-beginners' },
               { text: 'MCP 2026 日志迁移入门', link: '/articles/mcp-2026-logging-migration-for-java-beginners' },
@@ -308,4 +309,5 @@ export default defineConfig({
     langMenuLabel: '语言'
   }
 })
+
 

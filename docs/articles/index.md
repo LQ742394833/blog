@@ -19,6 +19,8 @@ category: 技术文章
 
 ## 当前收录
 
+- [AI Agent 代码执行工具沙箱入门：别让模型生成的脚本直接跑在应用服务器](/articles/ai-agent-code-execution-sandbox-for-java-beginners)
+
 - [Spring AI RAG 检索结果去重入门：别让同一份文档的相邻切片挤满 Top-K](/articles/spring-ai-rag-result-deduplication-diversity-for-beginners)
 
 - [AI Agent 事务边界入门：别把模型循环包进一个长事务](/articles/ai-agent-transaction-boundary-for-java-beginners)
@@ -227,4 +229,5 @@ category: 技术文章
 - [文章模板](/articles/article-template)
 
 - [Spring AI Agent 工具边界入门：模型想调用，不等于后端应该执行](/articles/spring-ai-agent-tool-boundary-and-execution-for-beginners)
+
 
