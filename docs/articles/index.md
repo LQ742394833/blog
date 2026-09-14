@@ -19,6 +19,8 @@ category: 技术文章
 
 ## 当前收录
 
+- [Spring AI RAG 生成质量评测入门：相关不等于有依据，别用一个分数判断整条链路](/articles/spring-ai-rag-generation-evaluation-for-beginners)
+
 - [AI Agent 非确定性断言入门：模型输出每次都不一样，你拿什么做自动化回归？](/articles/ai-agent-non-deterministic-assertion-for-java-beginners)
 
 - [AI Agent 代码执行工具沙箱入门：别让模型生成的脚本直接跑在应用服务器](/articles/ai-agent-code-execution-sandbox-for-java-beginners)
