@@ -16,6 +16,8 @@ Agent 不是一个更长的 Prompt，而是一种任务执行架构。普通聊�
 
 ## 专题文章
 
+- [AI Agent 分页工具遍历入门：别让模型只看第一页就下结论](/articles/ai-agent-cursor-pagination-for-java-beginners)
+
 - [AI Agent 代码执行工具沙箱入门：别让模型生成的脚本直接跑在应用服务器](/articles/ai-agent-code-execution-sandbox-for-java-beginners)
 
 - [AI Agent 事务边界入门：别把模型循环包进一个长事务](/articles/ai-agent-transaction-boundary-for-java-beginners)

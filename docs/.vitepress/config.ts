@@ -44,6 +44,7 @@ export default defineConfig({
             items: [
               { text: '归档说明', link: '/articles/' },
               { text: 'Spring AI RAG 生成质量评测入门', link: '/articles/spring-ai-rag-generation-evaluation-for-beginners' },
+              { text: 'AI Agent 分页工具遍历入门', link: '/articles/ai-agent-cursor-pagination-for-java-beginners' },
               { text: 'AI Agent 非确定性断言入门', link: '/articles/ai-agent-non-deterministic-assertion-for-java-beginners' },
                 { text: 'AI Agent 代码执行工具沙箱入门', link: '/articles/ai-agent-code-execution-sandbox-for-java-beginners' },
               { text: 'Spring AI RAG 检索结果去重入门', link: '/articles/spring-ai-rag-result-deduplication-diversity-for-beginners' },
