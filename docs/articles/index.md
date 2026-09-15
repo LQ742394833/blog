@@ -18,6 +18,7 @@ category: 技术文章
 - [技术专栏](/columns/)
 
 ## 当前收录
+- [Spring AI Advisor 顺序与 Tool Calling 循环入门：让每一次模型调用都可预测](/articles/spring-ai-advisor-order-tool-loop-for-beginners)
 
 - [Spring AI RAG 生成质量评测入门：相关不等于有依据，别用一个分数判断整条链路](/articles/spring-ai-rag-generation-evaluation-for-beginners)
 
