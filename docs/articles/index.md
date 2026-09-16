@@ -18,6 +18,8 @@ category: 技术文章
 - [技术专栏](/columns/)
 
 ## 当前收录
+- [AI Agent 反思循环入门：别让模型第一次输出就直接上线](/articles/ai-agent-reflection-loop-for-java-beginners)
+
 - [MCP 授权入门：用 OAuth 2.1 把远程 MCP 服务器的调用管起来](/articles/mcp-oauth2-authorization-for-java-beginners)
 
 - [Spring AI Advisor 顺序与 Tool Calling 循环入门：让每一次模型调用都可预测](/articles/spring-ai-advisor-order-tool-loop-for-beginners)
