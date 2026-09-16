@@ -18,6 +18,8 @@ category: 技术文章
 - [技术专栏](/columns/)
 
 ## 当前收录
+- [MCP 授权入门：用 OAuth 2.1 把远程 MCP 服务器的调用管起来](/articles/mcp-oauth2-authorization-for-java-beginners)
+
 - [Spring AI Advisor 顺序与 Tool Calling 循环入门：让每一次模型调用都可预测](/articles/spring-ai-advisor-order-tool-loop-for-beginners)
 
 - [Spring AI RAG 生成质量评测入门：相关不等于有依据，别用一个分数判断整条链路](/articles/spring-ai-rag-generation-evaluation-for-beginners)

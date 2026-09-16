@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'MCP 授权入门', link: '/articles/mcp-oauth2-authorization-for-java-beginners' },
               { text: 'Spring AI RAG 生成质量评测入门', link: '/articles/spring-ai-rag-generation-evaluation-for-beginners' },
               { text: 'AI Agent 分页工具遍历入门', link: '/articles/ai-agent-cursor-pagination-for-java-beginners' },
               { text: 'AI Agent 非确定性断言入门', link: '/articles/ai-agent-non-deterministic-assertion-for-java-beginners' },
