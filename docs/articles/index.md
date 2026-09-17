@@ -18,6 +18,8 @@ category: 技术文章
 - [技术专栏](/columns/)
 
 ## 当前收录
+- [Spring AI 语义缓存入门：问题只换个说法，为什么还要再付一次模型费](/articles/spring-ai-semantic-cache-for-beginners)
+
 - [AI Agent 反思循环入门：别让模型第一次输出就直接上线](/articles/ai-agent-reflection-loop-for-java-beginners)
 
 - [MCP 授权入门：用 OAuth 2.1 把远程 MCP 服务器的调用管起来](/articles/mcp-oauth2-authorization-for-java-beginners)

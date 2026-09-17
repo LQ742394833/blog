@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'Spring AI 语义缓存入门', link: '/articles/spring-ai-semantic-cache-for-beginners' },
               { text: 'AI Agent 反思循环入门', link: '/articles/ai-agent-reflection-loop-for-java-beginners' },
               { text: 'MCP 授权入门', link: '/articles/mcp-oauth2-authorization-for-java-beginners' },
               { text: 'Spring AI RAG 生成质量评测入门', link: '/articles/spring-ai-rag-generation-evaluation-for-beginners' },
