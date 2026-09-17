@@ -18,6 +18,8 @@ category: 技术文章
 - [技术专栏](/columns/)
 
 ## 当前收录
+- [AI Agent 主管编排入门：别让多 Agent 协作退化成没有指挥的群聊](/articles/ai-agent-supervisor-orchestration-for-java-beginners)
+
 - [Spring AI 语义缓存入门：问题只换个说法，为什么还要再付一次模型费](/articles/spring-ai-semantic-cache-for-beginners)
 
 - [AI Agent 反思循环入门：别让模型第一次输出就直接上线](/articles/ai-agent-reflection-loop-for-java-beginners)
