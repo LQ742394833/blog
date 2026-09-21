@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'AI Agent 长期记忆入门', link: '/articles/ai-agent-long-term-memory-for-java-beginners' },
               { text: 'AI Agent 主管编排入门', link: '/articles/ai-agent-supervisor-orchestration-for-java-beginners' },
               { text: 'Spring AI 语义缓存入门', link: '/articles/spring-ai-semantic-cache-for-beginners' },
               { text: 'AI Agent 反思循环入门', link: '/articles/ai-agent-reflection-loop-for-java-beginners' },

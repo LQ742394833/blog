@@ -18,6 +18,8 @@ category: 技术文章
 - [技术专栏](/columns/)
 
 ## 当前收录
+- [AI Agent 长期记忆入门：会话结束后，什么值得记住](/articles/ai-agent-long-term-memory-for-java-beginners)
+
 - [AI Agent 主管编排入门：别让多 Agent 协作退化成没有指挥的群聊](/articles/ai-agent-supervisor-orchestration-for-java-beginners)
 
 - [Spring AI 语义缓存入门：问题只换个说法，为什么还要再付一次模型费](/articles/spring-ai-semantic-cache-for-beginners)
