@@ -18,6 +18,8 @@ category: 技术文章
 - [技术专栏](/columns/)
 
 ## 当前收录
+- [AI Agent 身份与委托入门：Agent 调下游接口时，它到底是谁](/articles/ai-agent-identity-delegation-for-java-beginners)
+
 - [AI Agent 工具描述工程入门：模型选错工具，先别急着怪模型](/articles/ai-agent-tool-description-engineering-for-java-beginners)
 
 - [AI Agent 长期记忆入门：会话结束后，什么值得记住](/articles/ai-agent-long-term-memory-for-java-beginners)
