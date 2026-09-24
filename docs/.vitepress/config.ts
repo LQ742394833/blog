@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'AI Agent 反馈闭环入门', link: '/articles/ai-agent-feedback-loop-for-java-beginners' },
               { text: 'AI Agent 身份与委托入门', link: '/articles/ai-agent-identity-delegation-for-java-beginners' },
               { text: 'AI Agent 工具描述工程入门', link: '/articles/ai-agent-tool-description-engineering-for-java-beginners' },
               { text: 'AI Agent 长期记忆入门', link: '/articles/ai-agent-long-term-memory-for-java-beginners' },
