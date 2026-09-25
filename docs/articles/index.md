@@ -18,6 +18,8 @@ category: 技术文章
 - [技术专栏](/columns/)
 
 ## 当前收录
+- [AI Agent ReAct 模式入门：模型怎样边想边做](/articles/ai-agent-react-pattern-for-java-beginners)
+
 - [AI Agent 反馈闭环入门：别让线上差评只躺在评论区](/articles/ai-agent-feedback-loop-for-java-beginners)
 
 - [AI Agent 身份与委托入门：Agent 调下游接口时，它到底是谁](/articles/ai-agent-identity-delegation-for-java-beginners)
