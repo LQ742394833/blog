@@ -18,6 +18,8 @@ category: 技术文章
 - [技术专栏](/columns/)
 
 ## 当前收录
+- [AI Agent 输入预算入门：别让用户的一次粘贴拖垮整次会话](/articles/ai-agent-input-budget-for-java-beginners)
+
 - [AI Agent 模型裁判入门：让模型给模型打分前，先把它校准](/articles/ai-agent-llm-as-judge-calibration-for-java-beginners)
 
 - [AI Agent ReAct 模式入门：模型怎样边想边做](/articles/ai-agent-react-pattern-for-java-beginners)
