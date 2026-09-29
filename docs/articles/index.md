@@ -18,6 +18,8 @@ category: 技术文章
 - [技术专栏](/columns/)
 
 ## 当前收录
+- [AI Agent 模型降级链入门：主模型挂了，你的 Agent 怎么办](/articles/ai-agent-model-fallback-chain-for-java-beginners)
+
 - [AI Agent 输入预算入门：别让用户的一次粘贴拖垮整次会话](/articles/ai-agent-input-budget-for-java-beginners)
 
 - [AI Agent 模型裁判入门：让模型给模型打分前，先把它校准](/articles/ai-agent-llm-as-judge-calibration-for-java-beginners)
