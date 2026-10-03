@@ -18,6 +18,8 @@ category: 技术文章
 - [技术专栏](/columns/)
 
 ## 当前收录
+- [AI Agent 数据库工具入门：模型想查数，不等于能连生产库](/articles/ai-agent-database-read-tool-for-java-beginners)
+
 - [AI Agent 模型降级链入门：主模型挂了，你的 Agent 怎么办](/articles/ai-agent-model-fallback-chain-for-java-beginners)
 
 - [AI Agent 输入预算入门：别让用户的一次粘贴拖垮整次会话](/articles/ai-agent-input-budget-for-java-beginners)

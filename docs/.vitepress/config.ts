@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'AI Agent 数据库工具入门', link: '/articles/ai-agent-database-read-tool-for-java-beginners' },
               { text: 'AI Agent 模型降级链入门', link: '/articles/ai-agent-model-fallback-chain-for-java-beginners' },
               { text: 'AI Agent 输入预算入门', link: '/articles/ai-agent-input-budget-for-java-beginners' },
               { text: 'AI Agent 模型裁判入门', link: '/articles/ai-agent-llm-as-judge-calibration-for-java-beginners' },
