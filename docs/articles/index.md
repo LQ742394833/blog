@@ -18,6 +18,8 @@ category: 技术文章
 - [技术专栏](/columns/)
 
 ## 当前收录
+- [OpenAI Agents SDK 入门：Java 开发者能从它身上借鉴什么](/articles/ai-agent-openai-agents-sdk-for-java-beginners)
+
 - [AI Agent 数据保留与删除入门：用户说"删掉我的数据"之后](/articles/ai-agent-data-retention-deletion-for-java-beginners)
 
 - [AI Agent 数据库工具入门：模型想查数，不等于能连生产库](/articles/ai-agent-database-read-tool-for-java-beginners)
