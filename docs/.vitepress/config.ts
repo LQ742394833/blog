@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'AI 网关入门', link: '/articles/ai-agent-model-gateway-for-java-beginners' },
               { text: 'OpenAI Agents SDK 入门', link: '/articles/ai-agent-openai-agents-sdk-for-java-beginners' },
               { text: 'AI Agent 数据保留与删除入门', link: '/articles/ai-agent-data-retention-deletion-for-java-beginners' },
               { text: 'AI Agent 数据库工具入门', link: '/articles/ai-agent-database-read-tool-for-java-beginners' },

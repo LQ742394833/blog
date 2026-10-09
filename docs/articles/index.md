@@ -18,6 +18,8 @@ category: 技术文章
 - [技术专栏](/columns/)
 
 ## 当前收录
+- [AI 网关入门：模型调用该不该收口成一层](/articles/ai-agent-model-gateway-for-java-beginners)
+
 - [OpenAI Agents SDK 入门：Java 开发者能从它身上借鉴什么](/articles/ai-agent-openai-agents-sdk-for-java-beginners)
 
 - [AI Agent 数据保留与删除入门：用户说"删掉我的数据"之后](/articles/ai-agent-data-retention-deletion-for-java-beginners)
