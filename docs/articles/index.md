@@ -18,6 +18,8 @@ category: 技术文章
 - [技术专栏](/columns/)
 
 ## 当前收录
+- [Spring AI Agentic RAG 入门：把检索变成工具，让模型自己决定查不查、查什么](/articles/spring-ai-agentic-rag-for-beginners)
+
 - [AI Agent 文件工具入门：用户上传的附件，别让它变成攻击载荷](/articles/ai-agent-file-tool-security-for-java-beginners)
 
 - [AI Agent 高风险工具预演入门：审批前先看清真实影响](/articles/ai-agent-dry-run-confirmation-for-java-beginners)
