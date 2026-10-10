@@ -18,6 +18,10 @@ category: 技术文章
 - [技术专栏](/columns/)
 
 ## 当前收录
+- [AI Agent 文件工具入门：用户上传的附件，别让它变成攻击载荷](/articles/ai-agent-file-tool-security-for-java-beginners)
+
+- [AI Agent 高风险工具预演入门：审批前先看清真实影响](/articles/ai-agent-dry-run-confirmation-for-java-beginners)
+
 - [AI Agent SLO 与错误预算入门：别只盯 200，让模型服务可衡量、可发布](/articles/ai-agent-slo-error-budget-for-java-beginners)
 
 - [AI 网关入门：模型调用该不该收口成一层](/articles/ai-agent-model-gateway-for-java-beginners)

@@ -43,6 +43,8 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'AI Agent 文件工具入门', link: '/articles/ai-agent-file-tool-security-for-java-beginners' },
+              { text: 'AI Agent 高风险工具预演入门', link: '/articles/ai-agent-dry-run-confirmation-for-java-beginners' },
               { text: 'AI Agent SLO 与错误预算入门', link: '/articles/ai-agent-slo-error-budget-for-java-beginners' },
               { text: 'AI 网关入门', link: '/articles/ai-agent-model-gateway-for-java-beginners' },
               { text: 'OpenAI Agents SDK 入门', link: '/articles/ai-agent-openai-agents-sdk-for-java-beginners' },
