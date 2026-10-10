@@ -18,6 +18,8 @@ category: 技术文章
 - [技术专栏](/columns/)
 
 ## 当前收录
+- [AI Agent SLO 与错误预算入门：别只盯 200，让模型服务可衡量、可发布](/articles/ai-agent-slo-error-budget-for-java-beginners)
+
 - [AI 网关入门：模型调用该不该收口成一层](/articles/ai-agent-model-gateway-for-java-beginners)
 
 - [OpenAI Agents SDK 入门：Java 开发者能从它身上借鉴什么](/articles/ai-agent-openai-agents-sdk-for-java-beginners)
