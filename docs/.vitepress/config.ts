@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'AI Agent 水平扩展入门', link: '/articles/ai-agent-horizontal-scaling-for-java-beginners' },
               { text: 'Spring AI Agentic RAG 入门', link: '/articles/spring-ai-agentic-rag-for-beginners' },
               { text: 'AI Agent 文件工具入门', link: '/articles/ai-agent-file-tool-security-for-java-beginners' },
               { text: 'AI Agent 高风险工具预演入门', link: '/articles/ai-agent-dry-run-confirmation-for-java-beginners' },
