@@ -18,6 +18,8 @@ category: 技术文章
 - [技术专栏](/columns/)
 
 ## 当前收录
+- [Spring AI Embedding 量化降本入门：1536 维浮点向量，真的需要 6KB 吗](/articles/spring-ai-embedding-quantization-for-beginners)
+
 - [AI Agent 水平扩展入门：从单机 Demo 到多实例部署](/articles/ai-agent-horizontal-scaling-for-java-beginners)
 
 - [Spring AI Agentic RAG 入门：把检索变成工具，让模型自己决定查不查、查什么](/articles/spring-ai-agentic-rag-for-beginners)
