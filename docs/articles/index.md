@@ -18,6 +18,8 @@ category: 技术文章
 - [技术专栏](/columns/)
 
 ## 当前收录
+- [Spring AI 多模态 RAG 入门：让知识库看懂截图、图表和表格图片](/articles/spring-ai-multimodal-rag-for-beginners)
+
 - [OpenAI Webhook + Spring Boot 入门：异步任务完成后，怎样安全地接住回调](/articles/openai-webhooks-spring-boot-for-beginners)
 
 - [Spring AI Embedding 量化降本入门：1536 维浮点向量，真的需要 6KB 吗](/articles/spring-ai-embedding-quantization-for-beginners)
