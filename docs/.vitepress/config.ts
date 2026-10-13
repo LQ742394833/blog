@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'AI Agent 评测统计入门', link: '/articles/ai-agent-eval-statistics-for-java-beginners' },
               { text: 'Spring AI 长上下文选型入门', link: '/articles/spring-ai-long-context-vs-rag-for-beginners' },
               { text: 'AI Agent 单元测试入门', link: '/articles/ai-agent-unit-testing-strategy-for-java-beginners' },
               { text: 'Spring AI 多模态 RAG 入门', link: '/articles/spring-ai-multimodal-rag-for-beginners' },
