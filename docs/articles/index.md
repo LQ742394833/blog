@@ -18,6 +18,8 @@ category: 技术文章
 - [技术专栏](/columns/)
 
 ## 当前收录
+- [Spring AI 长上下文选型入门：上下文窗口都这么大了吗，还要不要 RAG](/articles/spring-ai-long-context-vs-rag-for-beginners)
+
 - [AI Agent 单元测试入门：把模型从测试里拿掉](/articles/ai-agent-unit-testing-strategy-for-java-beginners)
 
 - [Spring AI 多模态 RAG 入门：让知识库看懂截图、图表和表格图片](/articles/spring-ai-multimodal-rag-for-beginners)
