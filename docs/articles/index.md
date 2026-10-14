@@ -18,6 +18,8 @@ category: 技术文章
 - [技术专栏](/columns/)
 
 ## 当前收录
+- [AI Agent 代码组织入门：别把整个 Agent 写成一个 Service 类](/articles/ai-agent-code-organization-for-java-beginners)
+
 - [Spring AI 工具调用上限与错误边界入门：别让 Agent 在失败里无限循环](/articles/spring-ai-tool-call-limits-error-boundary-for-beginners)
 
 - [AI Agent 评测统计入门：20 条样本跑出的 87 分，别急着当真](/articles/ai-agent-eval-statistics-for-java-beginners)
