@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'Spring AI Evaluator 入门', link: '/articles/spring-ai-evaluator-ci-quality-gate-for-beginners' },
               { text: 'AI Agent 长报告生成入门', link: '/articles/ai-agent-long-form-generation-for-java-beginners' },
               { text: 'AI Agent 代码组织入门', link: '/articles/ai-agent-code-organization-for-java-beginners' },
               { text: 'Spring AI 工具调用上限与错误边界入门', link: '/articles/spring-ai-tool-call-limits-error-boundary-for-beginners' },
@@ -56,6 +57,7 @@ export default defineConfig({
               { text: 'Spring AI Agentic RAG 入门', link: '/articles/spring-ai-agentic-rag-for-beginners' },
               { text: 'AI Agent 文件工具入门', link: '/articles/ai-agent-file-tool-security-for-java-beginners' },
               { text: 'AI Agent 高风险工具预演入门', link: '/articles/ai-agent-dry-run-confirmation-for-java-beginners' },
+            { text: 'Spring AI MCP 能力协商入门', link: '/articles/spring-ai-mcp-capability-negotiation-for-beginners' },
               { text: 'AI Agent SLO 与错误预算入门', link: '/articles/ai-agent-slo-error-budget-for-java-beginners' },
               { text: 'AI 网关入门', link: '/articles/ai-agent-model-gateway-for-java-beginners' },
               { text: 'OpenAI Agents SDK 入门', link: '/articles/ai-agent-openai-agents-sdk-for-java-beginners' },

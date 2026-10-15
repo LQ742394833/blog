@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [Spring AI MCP 能力协商入门：别让 Agent 把“能连上”误当成“能安全调用”](/articles/spring-ai-mcp-capability-negotiation-for-beginners)
+
 这里用于放置独立技术文章、站点维护记录和写作模板。
 
 如果文章需要长期归档、多级分类或形成学习路径，优先放入：
@@ -18,6 +20,8 @@ category: 技术文章
 - [技术专栏](/columns/)
 
 ## 当前收录
+- [Spring AI Evaluator 入门：把 RAG 质量门禁接进 CI](/articles/spring-ai-evaluator-ci-quality-gate-for-beginners)
+
 - [AI Agent 长报告生成入门：大纲先行、分段撰写、逐段过关](/articles/ai-agent-long-form-generation-for-java-beginners)
 
 - [AI Agent 代码组织入门：别把整个 Agent 写成一个 Service 类](/articles/ai-agent-code-organization-for-java-beginners)
