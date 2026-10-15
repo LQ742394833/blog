@@ -18,6 +18,8 @@ category: 技术文章
 - [技术专栏](/columns/)
 
 ## 当前收录
+- [AI Agent 长报告生成入门：大纲先行、分段撰写、逐段过关](/articles/ai-agent-long-form-generation-for-java-beginners)
+
 - [AI Agent 代码组织入门：别把整个 Agent 写成一个 Service 类](/articles/ai-agent-code-organization-for-java-beginners)
 
 - [Spring AI 工具调用上限与错误边界入门：别让 Agent 在失败里无限循环](/articles/spring-ai-tool-call-limits-error-boundary-for-beginners)

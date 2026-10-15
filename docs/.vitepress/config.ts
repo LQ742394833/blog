@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'AI Agent 长报告生成入门', link: '/articles/ai-agent-long-form-generation-for-java-beginners' },
               { text: 'AI Agent 代码组织入门', link: '/articles/ai-agent-code-organization-for-java-beginners' },
               { text: 'Spring AI 工具调用上限与错误边界入门', link: '/articles/spring-ai-tool-call-limits-error-boundary-for-beginners' },
               { text: 'AI Agent 评测统计入门', link: '/articles/ai-agent-eval-statistics-for-java-beginners' },
