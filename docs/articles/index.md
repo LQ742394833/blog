@@ -20,6 +20,8 @@ category: 技术文章
 - [技术专栏](/columns/)
 
 ## 当前收录
+- [OpenAI Computer Use 入门：Spring Boot 如何安全执行模型的鼠标键盘动作](/articles/openai-computer-use-spring-boot-for-beginners)
+
 - [Spring AI Evaluator 入门：把 RAG 质量门禁接进 CI](/articles/spring-ai-evaluator-ci-quality-gate-for-beginners)
 
 - [AI Agent 长报告生成入门：大纲先行、分段撰写、逐段过关](/articles/ai-agent-long-form-generation-for-java-beginners)
