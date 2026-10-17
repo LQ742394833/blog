@@ -228,4 +228,5 @@ Planner 生成计划
 - Planner / Executor / Reviewer 模式。
 
 - [Spring AI Agent 工具边界入门](/articles/spring-ai-agent-tool-boundary-and-execution-for-beginners)
+- [AI Agent 工具目录缓存入门：工具变了，别让旧能力描述继续驱动调用](/articles/ai-agent-tool-catalog-cache-drift-for-java-beginners)
 

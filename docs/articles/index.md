@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [AI Agent 工具目录缓存入门：工具变了，别让旧能力描述继续驱动调用](/articles/ai-agent-tool-catalog-cache-drift-for-java-beginners)
+
 - [Spring AI Tool Calling 结果契约入门：别把内部异常原样喂给模型](/articles/spring-ai-tool-result-contract-for-beginners)
 
 - [Spring AI MCP 能力协商入门：别让 Agent 把“能连上”误当成“能安全调用”](/articles/spring-ai-mcp-capability-negotiation-for-beginners)
