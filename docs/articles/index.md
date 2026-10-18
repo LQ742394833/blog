@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [AI Agent 异步上下文传播入门：别让 traceId、租户和取消信号在 CompletableFuture 里丢失](/articles/ai-agent-async-context-propagation-for-java-beginners)
+
 - [AI Agent 工具目录缓存入门：工具变了，别让旧能力描述继续驱动调用](/articles/ai-agent-tool-catalog-cache-drift-for-java-beginners)
 
 - [Spring AI Tool Calling 结果契约入门：别把内部异常原样喂给模型](/articles/spring-ai-tool-result-contract-for-beginners)

@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'AI Agent 异步上下文传播入门', link: '/articles/ai-agent-async-context-propagation-for-java-beginners' },
               { text: 'Spring AI Tool Calling 结果契约入门', link: '/articles/spring-ai-tool-result-contract-for-beginners' },
               { text: 'Spring AI Evaluator 入门', link: '/articles/spring-ai-evaluator-ci-quality-gate-for-beginners' },
               { text: 'AI Agent 长报告生成入门', link: '/articles/ai-agent-long-form-generation-for-java-beginners' },
