@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [AI Agent 并行工具结果合并入门：别让返回先后顺序改变最终结论](/articles/ai-agent-deterministic-parallel-tool-merge-for-java-beginners)
+
 - [AI Agent 异步上下文传播入门：别让 traceId、租户和取消信号在 CompletableFuture 里丢失](/articles/ai-agent-async-context-propagation-for-java-beginners)
 
 - [AI Agent 工具目录缓存入门：工具变了，别让旧能力描述继续驱动调用](/articles/ai-agent-tool-catalog-cache-drift-for-java-beginners)
