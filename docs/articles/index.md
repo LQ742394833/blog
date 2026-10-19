@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [Spring AI 查询路由入门：先判断问题，再决定是否检索](/articles/spring-ai-query-routing-for-beginners)
+
 - [AI Agent 并行工具结果合并入门：别让返回先后顺序改变最终结论](/articles/ai-agent-deterministic-parallel-tool-merge-for-java-beginners)
 
 - [AI Agent 异步上下文传播入门：别让 traceId、租户和取消信号在 CompletableFuture 里丢失](/articles/ai-agent-async-context-propagation-for-java-beginners)
