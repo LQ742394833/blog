@@ -44,6 +44,8 @@ export default defineConfig({
             items: [
               { text: '归档说明', link: '/articles/' },
               { text: 'Spring AI 查询路由入门', link: '/articles/spring-ai-query-routing-for-beginners' },
+            { text: 'AI Agent 事件流契约入门', link: '/articles/ai-agent-event-stream-contract-for-java-beginners' },
+            { text: 'Spring AI 父子分块检索入门', link: '/articles/spring-ai-parent-child-retrieval-for-beginners' },
               { text: 'AI Agent 并行工具结果合并入门', link: '/articles/ai-agent-deterministic-parallel-tool-merge-for-java-beginners' },
               { text: 'AI Agent 异步上下文传播入门', link: '/articles/ai-agent-async-context-propagation-for-java-beginners' },
               { text: 'Spring AI Tool Calling 结果契约入门', link: '/articles/spring-ai-tool-result-contract-for-beginners' },

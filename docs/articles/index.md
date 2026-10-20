@@ -10,6 +10,10 @@ category: 技术文章
 
 # 技术文章归档
 
+- [Spring AI 父子分块检索入门：小块负责命中，大块负责回答](/articles/spring-ai-parent-child-retrieval-for-beginners)
+
+- [AI Agent 事件流契约入门：别让前端把模型流片段当成业务状态](/articles/ai-agent-event-stream-contract-for-java-beginners)
+
 - [Spring AI 查询路由入门：先判断问题，再决定是否检索](/articles/spring-ai-query-routing-for-beginners)
 
 - [AI Agent 并行工具结果合并入门：别让返回先后顺序改变最终结论](/articles/ai-agent-deterministic-parallel-tool-merge-for-java-beginners)
