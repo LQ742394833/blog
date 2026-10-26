@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [MCP 2026 无会话架构入门：Spring Boot 服务如何告别 initialize 与 Mcp-Session-Id](/articles/mcp-2026-stateless-architecture-for-java-beginners)
+
 - [Spring AI 父子分块检索入门：小块负责命中，大块负责回答](/articles/spring-ai-parent-child-retrieval-for-beginners)
 
 - [AI Agent 事件流契约入门：别让前端把模型流片段当成业务状态](/articles/ai-agent-event-stream-contract-for-java-beginners)
