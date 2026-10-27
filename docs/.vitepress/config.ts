@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'Spring AI 结构化输出自纠错入门', link: '/articles/spring-ai-structured-output-validation-self-correction-for-beginners' },
               { text: 'MCP 2026 无会话架构入门', link: '/articles/mcp-2026-stateless-architecture-for-java-beginners' },
               { text: 'Spring AI 查询路由入门', link: '/articles/spring-ai-query-routing-for-beginners' },
             { text: 'AI Agent 事件流契约入门', link: '/articles/ai-agent-event-stream-contract-for-java-beginners' },

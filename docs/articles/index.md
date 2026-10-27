@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [Spring AI 结构化输出自纠错入门：JSON 不合格时，让模型带着错误重试](/articles/spring-ai-structured-output-validation-self-correction-for-beginners)
+
 - [MCP 2026 无会话架构入门：Spring Boot 服务如何告别 initialize 与 Mcp-Session-Id](/articles/mcp-2026-stateless-architecture-for-java-beginners)
 
 - [Spring AI 父子分块检索入门：小块负责命中，大块负责回答](/articles/spring-ai-parent-child-retrieval-for-beginners)
