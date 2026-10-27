@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [AI Agent 运行状态版本迁移入门：新版本发布后，旧任务还能安全恢复吗](/articles/ai-agent-state-schema-migration-for-java-beginners)
+
 - [Spring AI 结构化输出自纠错入门：JSON 不合格时，让模型带着错误重试](/articles/spring-ai-structured-output-validation-self-correction-for-beginners)
 
 - [MCP 2026 无会话架构入门：Spring Boot 服务如何告别 initialize 与 Mcp-Session-Id](/articles/mcp-2026-stateless-architecture-for-java-beginners)
