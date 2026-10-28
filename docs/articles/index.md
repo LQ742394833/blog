@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [Spring AI 2.1 会话压缩入门：按完整轮次和 Token 预算裁剪，别截断工具调用链](/articles/spring-ai-session-memory-token-compaction-for-beginners)
+
 - [AI Agent 运行状态版本迁移入门：新版本发布后，旧任务还能安全恢复吗](/articles/ai-agent-state-schema-migration-for-java-beginners)
 
 - [Spring AI 结构化输出自纠错入门：JSON 不合格时，让模型带着错误重试](/articles/spring-ai-structured-output-validation-self-correction-for-beginners)
