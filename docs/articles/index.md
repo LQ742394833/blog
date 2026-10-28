@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [AI Agent 时间语义入门：别让模型猜“现在”、时区和业务日](/articles/ai-agent-time-semantics-for-java-beginners)
+
 - [Spring AI 2.1 会话压缩入门：按完整轮次和 Token 预算裁剪，别截断工具调用链](/articles/spring-ai-session-memory-token-compaction-for-beginners)
 
 - [AI Agent 运行状态版本迁移入门：新版本发布后，旧任务还能安全恢复吗](/articles/ai-agent-state-schema-migration-for-java-beginners)
