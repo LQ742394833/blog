@@ -10,6 +10,8 @@ category: SpringAI 知识技术专栏/专题深化/Agent 开发
 
 # Agent 开发
 
+- [AI Agent ʱ���������ţ�����ģ�Ͳ¡����ڡ���ʱ����ҵ����](/articles/ai-agent-time-semantics-for-java-beginners)
+
 - [AI Agent 运行状态版本迁移入门：新版本发布后，旧任务还能安全恢复吗](/articles/ai-agent-state-schema-migration-for-java-beginners)
 
 Agent 不是一个更长的 Prompt，而是一种任务执行架构。普通聊天通常是“一问一答”，Agent 则会围绕一个目标多次规划、调用工具、观察结果、继续执行，直到任务完成或触发终止条件。
