@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'Spring AI 多步调用成本计量入门', link: '/articles/spring-ai-cumulative-usage-for-tool-calling-for-beginners' },
               { text: 'AI Agent ʱ����������', link: '/articles/ai-agent-time-semantics-for-java-beginners' },
               { text: 'Spring AI 2.1 会话压缩入门', link: '/articles/spring-ai-session-memory-token-compaction-for-beginners' },
               { text: 'AI Agent 运行状态版本迁移入门', link: '/articles/ai-agent-state-schema-migration-for-java-beginners' },
