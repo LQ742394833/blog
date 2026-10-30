@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'AI Agent 工具风险分级入门', link: '/articles/ai-agent-tool-risk-classification-for-java-beginners' },
               { text: 'Spring AI 2.1 Message Parts 入门', link: '/articles/spring-ai-message-parts-for-beginners' },
               { text: 'Spring AI 多步调用成本计量入门', link: '/articles/spring-ai-cumulative-usage-for-tool-calling-for-beginners' },
               { text: 'AI Agent ʱ����������', link: '/articles/ai-agent-time-semantics-for-java-beginners' },

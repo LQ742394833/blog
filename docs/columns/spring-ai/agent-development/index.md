@@ -10,6 +10,8 @@ category: SpringAI 知识技术专栏/专题深化/Agent 开发
 
 # Agent 开发
 
+- [AI Agent 工具风险分级入门：别让并行、重试和审批规则散落在 Prompt 中](/articles/ai-agent-tool-risk-classification-for-java-beginners)
+
 - [AI Agent ʱ���������ţ�����ģ�Ͳ¡����ڡ���ʱ����ҵ����](/articles/ai-agent-time-semantics-for-java-beginners)
 
 - [AI Agent 运行状态版本迁移入门：新版本发布后，旧任务还能安全恢复吗](/articles/ai-agent-state-schema-migration-for-java-beginners)

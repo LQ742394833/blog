@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [AI Agent 工具风险分级入门：别让并行、重试和审批规则散落在 Prompt 中](/articles/ai-agent-tool-risk-classification-for-java-beginners)
+
 - [Spring AI 2.1 Message Parts 入门：别把推理、工具调用和多模态内容压成一个字符串](/articles/spring-ai-message-parts-for-beginners)
 
 - [Spring AI 多步调用成本计量入门：别只记录 Agent 最后一次模型请求](/articles/spring-ai-cumulative-usage-for-tool-calling-for-beginners)
