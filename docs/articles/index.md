@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [Spring AI 2.1 Message Parts 入门：别把推理、工具调用和多模态内容压成一个字符串](/articles/spring-ai-message-parts-for-beginners)
+
 - [Spring AI 多步调用成本计量入门：别只记录 Agent 最后一次模型请求](/articles/spring-ai-cumulative-usage-for-tool-calling-for-beginners)
 
 - [AI Agent 时间语义入门：别让模型猜“现在”、时区和业务日](/articles/ai-agent-time-semantics-for-java-beginners)
