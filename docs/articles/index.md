@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [AI Agent 工具凭据隔离入门：别把 API Key 交给模型保管](/articles/ai-agent-tool-credential-isolation-for-java-beginners)
+
 - [AI Agent 工具风险分级入门：别让并行、重试和审批规则散落在 Prompt 中](/articles/ai-agent-tool-risk-classification-for-java-beginners)
 
 - [AI Agent 工具舱壁隔离入门：别让一个慢工具占满整个应用线程](/articles/ai-agent-tool-bulkhead-isolation-for-java-beginners)

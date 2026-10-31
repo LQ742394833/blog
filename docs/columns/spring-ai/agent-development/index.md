@@ -22,6 +22,8 @@ Agent 不是一个更长的 Prompt，而是一种任务执行架构。普通聊�
 
 ## 专题文章
 
+- [AI Agent 工具凭据隔离入门：别把 API Key 交给模型保管](/articles/ai-agent-tool-credential-isolation-for-java-beginners)
+
 - [AI Agent 并行工具结果合并入门：别让返回先后顺序改变最终结论](/articles/ai-agent-deterministic-parallel-tool-merge-for-java-beginners)
 
 - [Spring AI MCP 能力协商入门：别让 Agent 把“能连上”误当成“能安全调用”](/articles/spring-ai-mcp-capability-negotiation-for-beginners)

@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'AI Agent 工具凭据隔离入门', link: '/articles/ai-agent-tool-credential-isolation-for-java-beginners' },
               { text: 'AI Agent 工具风险分级入门', link: '/articles/ai-agent-tool-risk-classification-for-java-beginners' },
               { text: 'AI Agent 工具舱壁隔离入门', link: '/articles/ai-agent-tool-bulkhead-isolation-for-java-beginners' },
               { text: 'Spring AI 2.1 Message Parts 入门', link: '/articles/spring-ai-message-parts-for-beginners' },
