@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [Spring AI RAG 索引版本治理入门：文档更新后，别让新旧内容一起被召回](/articles/spring-ai-rag-index-versioning-for-beginners)
+
 - [AI Agent 工具凭据隔离入门：别把 API Key 交给模型保管](/articles/ai-agent-tool-credential-isolation-for-java-beginners)
 
 - [AI Agent 工具风险分级入门：别让并行、重试和审批规则散落在 Prompt 中](/articles/ai-agent-tool-risk-classification-for-java-beginners)
