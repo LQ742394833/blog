@@ -10,6 +10,8 @@ category: SpringAI 知识技术专栏/专题深化/Agent 开发
 
 # Agent 开发
 
+- [AI Agent 目标完整性入门：别让工具结果偷偷改写任务范围](/articles/ai-agent-goal-integrity-for-java-beginners)
+
 - [AI Agent 工具风险分级入门：别让并行、重试和审批规则散落在 Prompt 中](/articles/ai-agent-tool-risk-classification-for-java-beginners)
 
 - [AI Agent ʱ���������ţ�����ģ�Ͳ¡����ڡ���ʱ����ҵ����](/articles/ai-agent-time-semantics-for-java-beginners)

@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [AI Agent 目标完整性入门：别让工具结果偷偷改写任务范围](/articles/ai-agent-goal-integrity-for-java-beginners)
+
 - [Spring AI RAG 索引版本治理入门：文档更新后，别让新旧内容一起被召回](/articles/spring-ai-rag-index-versioning-for-beginners)
 
 - [AI Agent 工具凭据隔离入门：别把 API Key 交给模型保管](/articles/ai-agent-tool-credential-isolation-for-java-beginners)
