@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'Spring AI HyDE 检索入门', link: '/articles/spring-ai-hyde-retrieval-for-beginners' },
               { text: 'AI Agent 目标完整性入门', link: '/articles/ai-agent-goal-integrity-for-java-beginners' },
               { text: 'Spring AI RAG 索引版本治理入门', link: '/articles/spring-ai-rag-index-versioning-for-beginners' },
               { text: 'AI Agent 工具凭据隔离入门', link: '/articles/ai-agent-tool-credential-isolation-for-java-beginners' },

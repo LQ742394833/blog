@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [Spring AI HyDE 检索入门：先生成一份“假文档”，再去真实知识库找答案](/articles/spring-ai-hyde-retrieval-for-beginners)
+
 - [AI Agent 目标完整性入门：别让工具结果偷偷改写任务范围](/articles/ai-agent-goal-integrity-for-java-beginners)
 
 - [Spring AI RAG 索引版本治理入门：文档更新后，别让新旧内容一起被召回](/articles/spring-ai-rag-index-versioning-for-beginners)
