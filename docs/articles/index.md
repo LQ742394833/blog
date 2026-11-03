@@ -10,7 +10,9 @@ category: 技术文章
 
 # 技术文章归档
 
-- [Spring AI HyDE 检索入门：先生成一份“假文档”，再去真实知识库找答案](/articles/spring-ai-hyde-retrieval-for-beginners)
+- [Spring AI GraphRAG 入门：向量检索连不起来的那类问题，用知识图谱补上](/articles/spring-ai-graphrag-for-beginners)
+
+- [Spring AI HyDE 检索入门：先生成一份”假文档”，再去真实知识库找答案](/articles/spring-ai-hyde-retrieval-for-beginners)
 
 - [AI Agent 目标完整性入门：别让工具结果偷偷改写任务范围](/articles/ai-agent-goal-integrity-for-java-beginners)
 
@@ -18,9 +20,9 @@ category: 技术文章
 
 - [AI Agent 工具凭据隔离入门：别把 API Key 交给模型保管](/articles/ai-agent-tool-credential-isolation-for-java-beginners)
 
-- [AI Agent 工具风险分级入门：别让并行、重试和审批规则散落在 Prompt 中](/articles/ai-agent-tool-risk-classification-for-java-beginners)
-
 - [AI Agent 工具舱壁隔离入门：别让一个慢工具占满整个应用线程](/articles/ai-agent-tool-bulkhead-isolation-for-java-beginners)
+
+- [AI Agent 工具风险分级入门：别让并行、重试和审批规则散落在 Prompt 中](/articles/ai-agent-tool-risk-classification-for-java-beginners)
 
 - [Spring AI 2.1 Message Parts 入门：别把推理、工具调用和多模态内容压成一个字符串](/articles/spring-ai-message-parts-for-beginners)
 
