@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'AI Agent MCP 集成入门', link: '/articles/ai-agent-mcp-multi-server-integration-for-java-beginners' },
               { text: 'Spring AI GraphRAG 入门', link: '/articles/spring-ai-graphrag-for-beginners' },
               { text: 'Spring AI HyDE 检索入门', link: '/articles/spring-ai-hyde-retrieval-for-beginners' },
               { text: 'AI Agent 目标完整性入门', link: '/articles/ai-agent-goal-integrity-for-java-beginners' },

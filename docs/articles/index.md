@@ -62,6 +62,8 @@ category: 技术文章
 - [技术专栏](/columns/)
 
 ## 当前收录
+- [AI Agent MCP 集成入门：把多个 MCP 服务器接进一个 Spring Boot 应用](/articles/ai-agent-mcp-multi-server-integration-for-java-beginners)
+
 - [OpenAI Computer Use 入门：Spring Boot 如何安全执行模型的鼠标键盘动作](/articles/openai-computer-use-spring-boot-for-beginners)
 
 - [Spring AI Evaluator 入门：把 RAG 质量门禁接进 CI](/articles/spring-ai-evaluator-ci-quality-gate-for-beginners)
