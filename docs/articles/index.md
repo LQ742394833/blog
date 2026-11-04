@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [A2A 协议入门：让你的 Java Agent 和别人的 Agent 说同一种语言](/articles/ai-agent-a2a-protocol-for-java-beginners)
+
 - [Spring AI GraphRAG 入门：向量检索连不起来的那类问题，用知识图谱补上](/articles/spring-ai-graphrag-for-beginners)
 
 - [Spring AI HyDE 检索入门：先生成一份”假文档”，再去真实知识库找答案](/articles/spring-ai-hyde-retrieval-for-beginners)
