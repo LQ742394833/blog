@@ -10,6 +10,8 @@ category: SpringAI 知识技术专栏/专题深化/Agent 开发
 
 # Agent 开发
 
+- [AI Agent 职责分离入门：别让同一个人发起、审批并执行高风险操作](/articles/ai-agent-separation-of-duties-for-java-beginners)
+
 - [AI Agent 运行准入控制入门：第一次模型调用前，先判断系统接不接得住](/articles/ai-agent-run-admission-control-for-java-beginners)
 
 - [AI Agent 目标完整性入门：别让工具结果偷偷改写任务范围](/articles/ai-agent-goal-integrity-for-java-beginners)
