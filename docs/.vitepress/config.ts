@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'Spring AI RAG 上下文压缩入门', link: '/articles/spring-ai-rag-contextual-compression-for-beginners' },
               { text: 'AI Agent 运行准入控制入门', link: '/articles/ai-agent-run-admission-control-for-java-beginners' },
               { text: 'Spring AI RRF 检索融合入门', link: '/articles/spring-ai-rrf-retrieval-fusion-for-beginners' },
               { text: 'AI Agent 模型漂移监控入门', link: '/articles/ai-agent-model-drift-monitoring-for-java-beginners' },

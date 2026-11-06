@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [Spring AI RAG 上下文压缩入门：召回 20 段，不等于全都塞给模型](/articles/spring-ai-rag-contextual-compression-for-beginners)
+
 - [AI Agent 运行准入控制入门：第一次模型调用前，先判断系统接不接得住](/articles/ai-agent-run-admission-control-for-java-beginners)
 
 - [Spring AI RRF 检索融合入门：不用比较两路分数，也能合并关键词与向量排序](/articles/spring-ai-rrf-retrieval-fusion-for-beginners)
