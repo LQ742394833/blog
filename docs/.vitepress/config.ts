@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'AI Agent 工具调用结果未知入门', link: '/articles/ai-agent-unknown-tool-outcome-reconciliation-for-java-beginners' },
               { text: 'AI Agent 职责分离入门', link: '/articles/ai-agent-separation-of-duties-for-java-beginners' },
               { text: 'Spring AI RAG 上下文压缩入门', link: '/articles/spring-ai-rag-contextual-compression-for-beginners' },
               { text: 'AI Agent 运行准入控制入门', link: '/articles/ai-agent-run-admission-control-for-java-beginners' },

@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [AI Agent 工具调用结果未知入门：超时后别立刻重试，先查清操作到底有没有成功](/articles/ai-agent-unknown-tool-outcome-reconciliation-for-java-beginners)
+
 - [AI Agent 职责分离入门：别让同一个人发起、审批并执行高风险操作](/articles/ai-agent-separation-of-duties-for-java-beginners)
 
 - [Spring AI RAG 上下文压缩入门：召回 20 段，不等于全都塞给模型](/articles/spring-ai-rag-contextual-compression-for-beginners)
