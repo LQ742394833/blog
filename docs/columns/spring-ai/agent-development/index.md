@@ -10,6 +10,8 @@ category: SpringAI 知识技术专栏/专题深化/Agent 开发
 
 # Agent 开发
 
+- [AI Agent 防篡改审计入门：日志写下来了，怎么证明后来没被改过](/articles/ai-agent-tamper-evident-audit-log-for-java-beginners)
+
 - [AI Agent 职责分离入门：别让同一个人发起、审批并执行高风险操作](/articles/ai-agent-separation-of-duties-for-java-beginners)
 
 - [AI Agent 运行准入控制入门：第一次模型调用前，先判断系统接不接得住](/articles/ai-agent-run-admission-control-for-java-beginners)

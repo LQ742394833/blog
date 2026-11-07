@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [AI Agent 防篡改审计入门：日志写下来了，怎么证明后来没被改过](/articles/ai-agent-tamper-evident-audit-log-for-java-beginners)
+
 - [AI Agent 工具调用结果未知入门：超时后别立刻重试，先查清操作到底有没有成功](/articles/ai-agent-unknown-tool-outcome-reconciliation-for-java-beginners)
 
 - [AI Agent 职责分离入门：别让同一个人发起、审批并执行高风险操作](/articles/ai-agent-separation-of-duties-for-java-beginners)
