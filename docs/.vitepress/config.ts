@@ -44,6 +44,7 @@ export default defineConfig({
             items: [
               { text: '归档说明', link: '/articles/' },
               { text: 'Spring AI RAG 相似度阈值校准入门', link: '/articles/spring-ai-rag-similarity-threshold-calibration-for-beginners' },
+              { text: 'AI Agent 授权撤销与紧急停止入门', link: '/articles/ai-agent-authorization-revocation-kill-switch-for-java-beginners' },
               { text: 'AI Agent 防篡改审计入门', link: '/articles/ai-agent-tamper-evident-audit-log-for-java-beginners' },
               { text: 'AI Agent 工具调用结果未知入门', link: '/articles/ai-agent-unknown-tool-outcome-reconciliation-for-java-beginners' },
               { text: 'AI Agent 职责分离入门', link: '/articles/ai-agent-separation-of-duties-for-java-beginners' },

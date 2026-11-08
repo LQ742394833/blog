@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [AI Agent 授权撤销与紧急停止入门：任务已经获批，出事后怎样立刻踩刹车](/articles/ai-agent-authorization-revocation-kill-switch-for-java-beginners)
+
 - [Spring AI RAG 相似度阈值校准入门：别把示例里的 0.8 当成通用答案](/articles/spring-ai-rag-similarity-threshold-calibration-for-beginners)
 
 - [AI Agent 防篡改审计入门：日志写下来了，怎么证明后来没被改过](/articles/ai-agent-tamper-evident-audit-log-for-java-beginners)
