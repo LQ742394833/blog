@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [Spring AI RAG 相似度阈值校准入门：别把示例里的 0.8 当成通用答案](/articles/spring-ai-rag-similarity-threshold-calibration-for-beginners)
+
 - [AI Agent 防篡改审计入门：日志写下来了，怎么证明后来没被改过](/articles/ai-agent-tamper-evident-audit-log-for-java-beginners)
 
 - [AI Agent 工具调用结果未知入门：超时后别立刻重试，先查清操作到底有没有成功](/articles/ai-agent-unknown-tool-outcome-reconciliation-for-java-beginners)
