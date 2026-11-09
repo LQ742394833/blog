@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [Spring AI RAG 查询分解入门：复杂问题别只做一次向量检索](/articles/spring-ai-rag-query-decomposition-for-beginners)
+
 - [AI Agent 授权撤销与紧急停止入门：任务已经获批，出事后怎样立刻踩刹车](/articles/ai-agent-authorization-revocation-kill-switch-for-java-beginners)
 
 - [Spring AI RAG 相似度阈值校准入门：别把示例里的 0.8 当成通用答案](/articles/spring-ai-rag-similarity-threshold-calibration-for-beginners)

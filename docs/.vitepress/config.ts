@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'Spring AI RAG 查询分解入门', link: '/articles/spring-ai-rag-query-decomposition-for-beginners' },
               { text: 'Spring AI RAG 相似度阈值校准入门', link: '/articles/spring-ai-rag-similarity-threshold-calibration-for-beginners' },
               { text: 'AI Agent 授权撤销与紧急停止入门', link: '/articles/ai-agent-authorization-revocation-kill-switch-for-java-beginners' },
               { text: 'AI Agent 防篡改审计入门', link: '/articles/ai-agent-tamper-evident-audit-log-for-java-beginners' },
