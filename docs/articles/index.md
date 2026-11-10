@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [Spring AI RAG 元数据增强入门：给切片补上关键词和上下文，再决定它怎样参与检索](/articles/spring-ai-rag-metadata-enrichment-for-beginners)
+
 - [AI Agent 检查点敏感数据保护入门：任务能恢复，也别把秘密永久写进状态库](/articles/ai-agent-checkpoint-sensitive-data-protection-for-java-beginners)
 
 - [Spring AI RAG 查询分解入门：复杂问题别只做一次向量检索](/articles/spring-ai-rag-query-decomposition-for-beginners)
