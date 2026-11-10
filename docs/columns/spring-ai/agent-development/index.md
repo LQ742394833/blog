@@ -9,6 +9,8 @@ category: SpringAI 知识技术专栏/专题深化/Agent 开发
 ---
 
 # Agent 开发
+- [AI Agent 会话越权防护入门：conversationId 不是授权凭据](/articles/ai-agent-conversation-ownership-authorization-for-java-beginners)
+
 - [AI Agent 检查点敏感数据保护入门：任务能恢复，也别把秘密永久写进状态库](/articles/ai-agent-checkpoint-sensitive-data-protection-for-java-beginners)
 
 - [AI Agent 授权撤销与紧急停止入门：任务已经获批，出事后怎样立刻踩刹车](/articles/ai-agent-authorization-revocation-kill-switch-for-java-beginners)

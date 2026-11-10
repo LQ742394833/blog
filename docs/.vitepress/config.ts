@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'AI Agent 会话越权防护入门', link: '/articles/ai-agent-conversation-ownership-authorization-for-java-beginners' },
               { text: 'Spring AI RAG 元数据增强入门', link: '/articles/spring-ai-rag-metadata-enrichment-for-beginners' },
               { text: 'AI Agent 检查点敏感数据保护入门', link: '/articles/ai-agent-checkpoint-sensitive-data-protection-for-java-beginners' },
               { text: 'Spring AI RAG 查询分解入门', link: '/articles/spring-ai-rag-query-decomposition-for-beginners' },
