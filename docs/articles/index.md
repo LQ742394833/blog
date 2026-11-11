@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [Spring AI RAG 检索延迟预算入门：向量库变慢时，别让模型绕过证据作答](/articles/spring-ai-rag-retrieval-latency-budget-for-beginners)
+
 - [AI Agent 会话越权防护入门：conversationId 不是授权凭据](/articles/ai-agent-conversation-ownership-authorization-for-java-beginners)
 
 - [Spring AI RAG 元数据增强入门：给切片补上关键词和上下文，再决定它怎样参与检索](/articles/spring-ai-rag-metadata-enrichment-for-beginners)
