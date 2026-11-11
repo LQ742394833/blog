@@ -9,6 +9,9 @@ category: SpringAI 知识技术专栏/专题深化/Agent 开发
 ---
 
 # Agent 开发
+
+- [AI Agent 轨迹采样入门：为什么只保留 10% 请求会漏掉最重要的失败](/articles/ai-agent-trace-tail-sampling-for-java-beginners)
+
 - [AI Agent 会话越权防护入门：conversationId 不是授权凭据](/articles/ai-agent-conversation-ownership-authorization-for-java-beginners)
 
 - [AI Agent 检查点敏感数据保护入门：任务能恢复，也别把秘密永久写进状态库](/articles/ai-agent-checkpoint-sensitive-data-protection-for-java-beginners)

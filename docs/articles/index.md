@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [AI Agent 轨迹采样入门：为什么只保留 10% 请求会漏掉最重要的失败](/articles/ai-agent-trace-tail-sampling-for-java-beginners)
+
 - [Spring AI RAG 检索延迟预算入门：向量库变慢时，别让模型绕过证据作答](/articles/spring-ai-rag-retrieval-latency-budget-for-beginners)
 
 - [AI Agent 会话越权防护入门：conversationId 不是授权凭据](/articles/ai-agent-conversation-ownership-authorization-for-java-beginners)
