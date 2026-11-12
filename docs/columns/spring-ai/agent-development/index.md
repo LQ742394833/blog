@@ -10,6 +10,8 @@ category: SpringAI 知识技术专栏/专题深化/Agent 开发
 
 # Agent 开发
 
+- [AI Agent 优雅停机入门：发布重启时，别把运行中的任务直接截断](/articles/ai-agent-graceful-shutdown-draining-for-java-beginners)
+
 - [AI Agent 轨迹采样入门：为什么只保留 10% 请求会漏掉最重要的失败](/articles/ai-agent-trace-tail-sampling-for-java-beginners)
 
 - [AI Agent 会话越权防护入门：conversationId 不是授权凭据](/articles/ai-agent-conversation-ownership-authorization-for-java-beginners)
