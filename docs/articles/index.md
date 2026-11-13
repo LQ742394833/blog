@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [AI Agent 大结果制品化入门：别把报表、图片和大 JSON 全塞回模型上下文](/articles/ai-agent-large-result-artifact-management-for-java-beginners)
+
 - [AI 模型请求对冲入门：P99 变慢时，别一开始就同时发两份请求](/articles/ai-model-hedged-requests-tail-latency-for-java-beginners)
 
 - [AI Agent 优雅停机入门：发布重启时，别把运行中的任务直接截断](/articles/ai-agent-graceful-shutdown-draining-for-java-beginners)
