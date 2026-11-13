@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'AI 模型请求对冲入门', link: '/articles/ai-model-hedged-requests-tail-latency-for-java-beginners' },
               { text: 'AI Agent 优雅停机入门', link: '/articles/ai-agent-graceful-shutdown-draining-for-java-beginners' },
               { text: 'AI Agent Baggage 上下文传播入门', link: '/articles/ai-agent-baggage-context-propagation-for-java-beginners' },
               { text: 'AI Agent 轨迹采样入门', link: '/articles/ai-agent-trace-tail-sampling-for-java-beginners' },

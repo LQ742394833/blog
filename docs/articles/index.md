@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [AI 模型请求对冲入门：P99 变慢时，别一开始就同时发两份请求](/articles/ai-model-hedged-requests-tail-latency-for-java-beginners)
+
 - [AI Agent 优雅停机入门：发布重启时，别把运行中的任务直接截断](/articles/ai-agent-graceful-shutdown-draining-for-java-beginners)
 
 - [AI Agent Baggage 上下文传播入门：跨服务传递运行信息，别把秘密塞进请求头](/articles/ai-agent-baggage-context-propagation-for-java-beginners)
