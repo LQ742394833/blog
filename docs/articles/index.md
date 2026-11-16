@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [AI Agent 策略即代码入门：别把工具授权规则散落在 Prompt 和 if-else 中](/articles/ai-agent-policy-as-code-for-java-beginners)
+
 - [AI 模型 Markdown 渲染安全入门：别把模型输出直接交给 v-html](/articles/ai-model-markdown-rendering-security-for-java-beginners)
 
 - [AI Agent 大结果制品化入门：别把报表、图片和大 JSON 全塞回模型上下文](/articles/ai-agent-large-result-artifact-management-for-java-beginners)
