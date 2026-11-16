@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'AI Agent 工具参数语义校验入门', link: '/articles/ai-agent-tool-argument-semantic-validation-for-java-beginners' },
               { text: 'AI Agent 策略即代码入门', link: '/articles/ai-agent-policy-as-code-for-java-beginners' },
               { text: 'AI 模型 Markdown 渲染安全入门', link: '/articles/ai-model-markdown-rendering-security-for-java-beginners' },
               { text: 'AI Agent 大结果制品化入门', link: '/articles/ai-agent-large-result-artifact-management-for-java-beginners' },
