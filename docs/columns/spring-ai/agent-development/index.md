@@ -10,6 +10,8 @@ category: SpringAI 知识技术专栏/专题深化/Agent 开发
 
 # Agent 开发
 
+- [AI Agent 证据链入门：有引用不等于结论有依据](/articles/ai-agent-evidence-citation-integrity-for-java-beginners)
+
 - [AI Agent 策略即代码入门：别把工具授权规则散落在 Prompt 和 if-else 中](/articles/ai-agent-policy-as-code-for-java-beginners)
 
 - [AI Agent 大结果制品化入门：别把报表、图片和大 JSON 全塞回模型上下文](/articles/ai-agent-large-result-artifact-management-for-java-beginners)

@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [AI Agent 证据链入门：有引用不等于结论有依据](/articles/ai-agent-evidence-citation-integrity-for-java-beginners)
+
 - [AI Agent 工具参数语义校验入门：JSON Schema 通过了，也不代表业务请求可以执行](/articles/ai-agent-tool-argument-semantic-validation-for-java-beginners)
 
 - [AI Agent 策略即代码入门：别把工具授权规则散落在 Prompt 和 if-else 中](/articles/ai-agent-policy-as-code-for-java-beginners)
