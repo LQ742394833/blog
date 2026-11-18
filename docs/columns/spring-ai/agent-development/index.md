@@ -10,6 +10,8 @@ category: SpringAI 知识技术专栏/专题深化/Agent 开发
 
 # Agent 开发
 
+- [AI Agent 记忆召回授权入门：长期记忆能检索到，不等于当前任务有权看到](/articles/ai-agent-memory-retrieval-authorization-for-java-beginners)
+
 - [AI Agent 证据链入门：有引用不等于结论有依据](/articles/ai-agent-evidence-citation-integrity-for-java-beginners)
 
 - [AI Agent 策略即代码入门：别把工具授权规则散落在 Prompt 和 if-else 中](/articles/ai-agent-policy-as-code-for-java-beginners)
