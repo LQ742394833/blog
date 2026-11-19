@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [AI Agent 工具描述投毒入门：工具还没执行，恶意元数据已经影响模型决策](/articles/ai-agent-tool-metadata-poisoning-for-java-beginners)
+
 - [AI Agent 澄清门禁入门：参数填得出来，不等于用户意图已经明确](/articles/ai-agent-clarification-gate-for-java-beginners)
 
 - [Spring AI 2.1 DecisionModel 入门：分类和打分别再绕一圈 ChatClient](/articles/spring-ai-decision-model-for-beginners)
