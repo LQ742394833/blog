@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [Spring AI 2.1 DecisionModel 入门：分类和打分别再绕一圈 ChatClient](/articles/spring-ai-decision-model-for-beginners)
+
 - [AI Agent 记忆召回授权入门：长期记忆能检索到，不等于当前任务有权看到](/articles/ai-agent-memory-retrieval-authorization-for-java-beginners)
 
 - [AI Agent 系统提示词泄露防护入门：System Prompt 不是保险箱，也不是权限系统](/articles/ai-agent-system-prompt-leakage-defense-for-java-beginners)

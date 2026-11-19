@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'Spring AI DecisionModel 入门', link: '/articles/spring-ai-decision-model-for-beginners' },
               { text: 'AI Agent 记忆召回授权入门', link: '/articles/ai-agent-memory-retrieval-authorization-for-java-beginners' },
               { text: 'AI Agent 系统提示词泄露防护入门', link: '/articles/ai-agent-system-prompt-leakage-defense-for-java-beginners' },
               { text: 'AI Agent 证据链入门', link: '/articles/ai-agent-evidence-citation-integrity-for-java-beginners' },
