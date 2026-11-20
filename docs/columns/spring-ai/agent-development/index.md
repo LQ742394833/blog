@@ -10,6 +10,8 @@ category: SpringAI 知识技术专栏/专题深化/Agent 开发
 
 # Agent 开发
 
+- [MCP Elicitation 敏感信息通道入门：补业务字段走表单，密码和 Token 必须离开 Agent](/articles/mcp-elicitation-sensitive-data-channel-for-java-beginners)
+
 - [AI Agent 澄清门禁入门：参数填得出来，不等于用户意图已经明确](/articles/ai-agent-clarification-gate-for-java-beginners)
 
 - [AI Agent 记忆召回授权入门：长期记忆能检索到，不等于当前任务有权看到](/articles/ai-agent-memory-retrieval-authorization-for-java-beginners)
