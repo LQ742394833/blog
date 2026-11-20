@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [Spring AI 2.1 决策式工具检索入门：没有合适工具时，别硬选一个](/articles/spring-ai-decision-tool-index-for-beginners)
+
 - [MCP Elicitation 敏感信息通道入门：补业务字段走表单，密码和 Token 必须离开 Agent](/articles/mcp-elicitation-sensitive-data-channel-for-java-beginners)
 
 - [AI Agent 工具描述投毒入门：工具还没执行，恶意元数据已经影响模型决策](/articles/ai-agent-tool-metadata-poisoning-for-java-beginners)
