@@ -10,6 +10,8 @@ category: SpringAI 知识技术专栏/专题深化/Agent 开发
 
 # Agent 开发
 
+- [AI Agent 运行状态机入门：任务取消后，别让异步回调把它重新跑起来](/articles/ai-agent-run-state-machine-for-java-beginners)
+
 - [MCP Elicitation 敏感信息通道入门：补业务字段走表单，密码和 Token 必须离开 Agent](/articles/mcp-elicitation-sensitive-data-channel-for-java-beginners)
 
 - [AI Agent 澄清门禁入门：参数填得出来，不等于用户意图已经明确](/articles/ai-agent-clarification-gate-for-java-beginners)
