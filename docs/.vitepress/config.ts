@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'AI 模型请求合并入门', link: '/articles/ai-model-singleflight-request-coalescing-for-java-beginners' },
               { text: 'AI Agent 重试放大治理入门', link: '/articles/ai-agent-retry-amplification-control-for-java-beginners' },
               { text: 'Spring AI 多语言 RAG 入门', link: '/articles/spring-ai-multilingual-rag-for-beginners' },
               { text: 'AI Agent 运行状态机入门', link: '/articles/ai-agent-run-state-machine-for-java-beginners' },

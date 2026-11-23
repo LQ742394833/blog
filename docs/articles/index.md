@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [AI 模型请求合并入门：并发请求都一样时，别让每个线程都调用一次模型](/articles/ai-model-singleflight-request-coalescing-for-java-beginners)
+
 - [AI Agent 重试放大治理入门：模型、工作流和工具都重试，故障会被放大多少倍](/articles/ai-agent-retry-amplification-control-for-java-beginners)
 
 - [Spring AI 多语言 RAG 入门：中文知识库遇到英文问题，别先假设向量模型都懂](/articles/spring-ai-multilingual-rag-for-beginners)
