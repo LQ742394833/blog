@@ -12,6 +12,8 @@ category: 技术文章
 
 - [AI Agent 重试放大治理入门：模型、工作流和工具都重试，故障会被放大多少倍](/articles/ai-agent-retry-amplification-control-for-java-beginners)
 
+- [Spring AI 多语言 RAG 入门：中文知识库遇到英文问题，别先假设向量模型都懂](/articles/spring-ai-multilingual-rag-for-beginners)
+
 - [AI Agent 运行状态机入门：任务取消后，别让异步回调把它重新跑起来](/articles/ai-agent-run-state-machine-for-java-beginners)
 
 - [Spring AI 2.1 决策式工具检索入门：没有合适工具时，别硬选一个](/articles/spring-ai-decision-tool-index-for-beginners)
