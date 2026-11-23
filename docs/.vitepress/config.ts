@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'AI Agent 重试放大治理入门', link: '/articles/ai-agent-retry-amplification-control-for-java-beginners' },
               { text: 'AI Agent 运行状态机入门', link: '/articles/ai-agent-run-state-machine-for-java-beginners' },
               { text: 'Spring AI 决策式工具检索入门', link: '/articles/spring-ai-decision-tool-index-for-beginners' },
               { text: 'MCP Elicitation 敏感信息通道入门', link: '/articles/mcp-elicitation-sensitive-data-channel-for-java-beginners' },
