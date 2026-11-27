@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [AI Agent 数据驻留路由入门：模型、工具和记忆别跨错区域](/articles/ai-agent-data-residency-routing-for-java-beginners)
+
 - [AI 模型请求合并入门：并发请求都一样时，别让每个线程都调用一次模型](/articles/ai-model-singleflight-request-coalescing-for-java-beginners)
 
 - [AI Agent 重试放大治理入门：模型、工作流和工具都重试，故障会被放大多少倍](/articles/ai-agent-retry-amplification-control-for-java-beginners)

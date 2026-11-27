@@ -10,6 +10,8 @@ category: SpringAI 知识技术专栏/专题深化/Agent 开发
 
 # Agent 开发
 
+- [AI Agent 数据驻留路由入门：模型、工具和记忆别跨错区域](/articles/ai-agent-data-residency-routing-for-java-beginners)
+
 - [AI Agent 重试放大治理入门：模型、工作流和工具都重试，故障会被放大多少倍](/articles/ai-agent-retry-amplification-control-for-java-beginners)
 
 - [AI Agent 运行状态机入门：任务取消后，别让异步回调把它重新跑起来](/articles/ai-agent-run-state-machine-for-java-beginners)
