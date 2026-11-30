@@ -10,6 +10,8 @@ category: SpringAI 知识技术专栏/专题深化/Agent 开发
 
 # Agent 开发
 
+- [AI Agent 授权决策缓存失效入门：权限已经撤销，旧 ALLOW 为什么还在生效](/articles/ai-agent-authorization-decision-cache-invalidation-for-java-beginners)
+
 - [AI Agent 数据驻留路由入门：模型、工具和记忆别跨错区域](/articles/ai-agent-data-residency-routing-for-java-beginners)
 
 - [AI Agent 重试放大治理入门：模型、工作流和工具都重试，故障会被放大多少倍](/articles/ai-agent-retry-amplification-control-for-java-beginners)
