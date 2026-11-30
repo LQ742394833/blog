@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'Spring AI MCP 工具列表变更入门', link: '/articles/spring-ai-mcp-tool-list-change-for-beginners' },
               { text: 'AI Agent 授权决策缓存失效入门', link: '/articles/ai-agent-authorization-decision-cache-invalidation-for-java-beginners' },
               { text: 'Spring AI MCP HTTP 入口安全入门', link: '/articles/spring-ai-mcp-http-origin-host-security-for-beginners' },
               { text: 'AI Agent 数据驻留路由入门', link: '/articles/ai-agent-data-residency-routing-for-java-beginners' },

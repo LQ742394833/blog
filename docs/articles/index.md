@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [Spring AI MCP 工具列表变更入门：服务器增删工具后，客户端怎样及时重新发现](/articles/spring-ai-mcp-tool-list-change-for-beginners)
+
 - [AI Agent 授权决策缓存失效入门：权限已经撤销，旧 ALLOW 为什么还在生效](/articles/ai-agent-authorization-decision-cache-invalidation-for-java-beginners)
 
 - [Spring AI MCP HTTP 入口安全入门：只绑定 localhost，为什么仍要校验 Origin 和 Host](/articles/spring-ai-mcp-http-origin-host-security-for-java-beginners)
