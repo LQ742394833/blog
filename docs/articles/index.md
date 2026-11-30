@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [Spring AI MCP HTTP 入口安全入门：只绑定 localhost，为什么仍要校验 Origin 和 Host](/articles/spring-ai-mcp-http-origin-host-security-for-java-beginners)
+
 - [AI Agent 数据驻留路由入门：模型、工具和记忆别跨错区域](/articles/ai-agent-data-residency-routing-for-java-beginners)
 
 - [AI 模型请求合并入门：并发请求都一样时，别让每个线程都调用一次模型](/articles/ai-model-singleflight-request-coalescing-for-java-beginners)

@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'Spring AI MCP HTTP 入口安全入门', link: '/articles/spring-ai-mcp-http-origin-host-security-for-beginners' },
               { text: 'AI Agent 数据驻留路由入门', link: '/articles/ai-agent-data-residency-routing-for-java-beginners' },
               { text: 'AI 模型请求合并入门', link: '/articles/ai-model-singleflight-request-coalescing-for-java-beginners' },
               { text: 'AI Agent 重试放大治理入门', link: '/articles/ai-agent-retry-amplification-control-for-java-beginners' },
