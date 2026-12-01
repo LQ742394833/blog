@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [AI Agent 工具实例路由入门：主备下游别让模型选，交给 Java 执行层](/articles/ai-agent-tool-instance-routing-for-java-beginners)
+
 - [Spring AI MCP 工具列表变更入门：服务器增删工具后，客户端怎样及时重新发现](/articles/spring-ai-mcp-tool-list-change-for-beginners)
 
 - [AI Agent 授权决策缓存失效入门：权限已经撤销，旧 ALLOW 为什么还在生效](/articles/ai-agent-authorization-decision-cache-invalidation-for-java-beginners)
