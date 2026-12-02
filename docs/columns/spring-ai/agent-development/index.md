@@ -10,6 +10,8 @@ category: SpringAI 知识技术专栏/专题深化/Agent 开发
 
 # Agent 开发
 
+- [AI Agent 多人审批聚合入门：两个人都同意，才允许高风险工具执行](/articles/ai-agent-quorum-approval-gate-for-java-beginners)
+
 - [AI Agent 工具实例路由入门：主备下游别让模型选，交给 Java 执行层](/articles/ai-agent-tool-instance-routing-for-java-beginners)
 
 - [AI Agent 授权决策缓存失效入门：权限已经撤销，旧 ALLOW 为什么还在生效](/articles/ai-agent-authorization-decision-cache-invalidation-for-java-beginners)

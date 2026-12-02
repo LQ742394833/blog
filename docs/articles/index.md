@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [AI Agent 多人审批聚合入门：两个人都同意，才允许高风险工具执行](/articles/ai-agent-quorum-approval-gate-for-java-beginners)
+
 - [AI Agent 工具实例路由入门：主备下游别让模型选，交给 Java 执行层](/articles/ai-agent-tool-instance-routing-for-java-beginners)
 
 - [Spring AI MCP 工具列表变更入门：服务器增删工具后，客户端怎样及时重新发现](/articles/spring-ai-mcp-tool-list-change-for-beginners)
