@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [Spring AI 2.1 模型结束原因入门：拿到文本不等于生成完整，先识别截断、拒答与工具调用](/articles/spring-ai-finish-reason-governance-for-beginners)
+
 - [AI Agent 物料清单入门：模型、Prompt、MCP 工具和 Java 依赖到底谁变了](/articles/ai-agent-bill-of-materials-for-java-beginners)
 
 - [Spring AI 2.1 自带向量入门：已有 Embedding 时，别再让 VectorStore 重算一遍](/articles/spring-ai-own-embeddings-for-beginners)

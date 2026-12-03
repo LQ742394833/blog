@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'Spring AI 模型结束原因入门', link: '/articles/spring-ai-finish-reason-governance-for-beginners' },
               { text: 'AI Agent 物料清单入门', link: '/articles/ai-agent-bill-of-materials-for-java-beginners' },
               { text: 'Spring AI 2.1 自带向量入门', link: '/articles/spring-ai-own-embeddings-for-beginners' },
               { text: 'AI Agent 多人审批聚合入门', link: '/articles/ai-agent-quorum-approval-gate-for-java-beginners' },
