@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [AI Agent 物料清单入门：模型、Prompt、MCP 工具和 Java 依赖到底谁变了](/articles/ai-agent-bill-of-materials-for-java-beginners)
+
 - [Spring AI 2.1 自带向量入门：已有 Embedding 时，别再让 VectorStore 重算一遍](/articles/spring-ai-own-embeddings-for-beginners)
 
 - [AI Agent 多人审批聚合入门：两个人都同意，才允许高风险工具执行](/articles/ai-agent-quorum-approval-gate-for-java-beginners)
