@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [Spring AI Agent 0.8 入门：用类型安全图编排 Java Agent，实验项目先看清边界](/articles/spring-ai-agent-type-safe-graph-for-beginners)
+
 - [Spring AI 2.1 模型结束原因入门：拿到文本不等于生成完整，先识别截断、拒答与工具调用](/articles/spring-ai-finish-reason-governance-for-beginners)
 
 - [AI Agent 物料清单入门：模型、Prompt、MCP 工具和 Java 依赖到底谁变了](/articles/ai-agent-bill-of-materials-for-java-beginners)
