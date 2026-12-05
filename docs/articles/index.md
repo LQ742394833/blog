@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [AI Agent A2A 卡片信任入门：发现了远端 Agent，不等于可以立刻委托](/articles/ai-agent-a2a-agent-card-trust-for-java-beginners)
+
 - [Spring AI Agent 0.8 入门：用类型安全图编排 Java Agent，实验项目先看清边界](/articles/spring-ai-agent-type-safe-graph-for-beginners)
 
 - [Spring AI 2.1 模型结束原因入门：拿到文本不等于生成完整，先识别截断、拒答与工具调用](/articles/spring-ai-finish-reason-governance-for-beginners)

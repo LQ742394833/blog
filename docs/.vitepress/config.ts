@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'AI Agent A2A 卡片信任入门', link: '/articles/ai-agent-a2a-agent-card-trust-for-java-beginners' },
               { text: 'Spring AI Agent 0.8 入门', link: '/articles/spring-ai-agent-type-safe-graph-for-beginners' },
               { text: 'Spring AI 模型结束原因入门', link: '/articles/spring-ai-finish-reason-governance-for-beginners' },
               { text: 'AI Agent 物料清单入门', link: '/articles/ai-agent-bill-of-materials-for-java-beginners' },

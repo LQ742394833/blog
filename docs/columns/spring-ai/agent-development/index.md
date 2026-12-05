@@ -10,6 +10,8 @@ category: SpringAI 知识技术专栏/专题深化/Agent 开发
 
 # Agent 开发
 
+- [AI Agent A2A 卡片信任入门：发现了远端 Agent，不等于可以立刻委托](/articles/ai-agent-a2a-agent-card-trust-for-java-beginners)
+
 - [AI Agent 物料清单入门：模型、Prompt、MCP 工具和 Java 依赖到底谁变了](/articles/ai-agent-bill-of-materials-for-java-beginners)
 
 - [AI Agent 多人审批聚合入门：两个人都同意，才允许高风险工具执行](/articles/ai-agent-quorum-approval-gate-for-java-beginners)
