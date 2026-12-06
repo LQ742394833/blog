@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'AI Agent 会话污点追踪入门', link: '/articles/ai-agent-session-taint-tracking-for-java-beginners' },
               { text: 'A2A 任务取消入门', link: '/articles/ai-agent-a2a-task-cancellation-for-java-beginners' },
               { text: 'AI Agent A2A 卡片信任入门', link: '/articles/ai-agent-a2a-agent-card-trust-for-java-beginners' },
               { text: 'Spring AI Agent 0.8 入门', link: '/articles/spring-ai-agent-type-safe-graph-for-beginners' },

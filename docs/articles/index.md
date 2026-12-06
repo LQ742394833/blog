@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [AI Agent 会话污点追踪入门：读过不可信内容后，为什么高风险工具要升级审批](/articles/ai-agent-session-taint-tracking-for-java-beginners)
+
 - [A2A 任务取消入门：CancelTask 成功，不等于远端副作用已经回滚](/articles/ai-agent-a2a-task-cancellation-for-java-beginners)
 
 - [AI Agent A2A 卡片信任入门：发现了远端 Agent，不等于可以立刻委托](/articles/ai-agent-a2a-agent-card-trust-for-java-beginners)
