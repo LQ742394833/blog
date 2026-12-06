@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [A2A 推送通知入门：长任务完成后，怎样安全地接住 Agent 回调](/articles/ai-agent-a2a-push-notification-security-for-java-beginners)
+
 - [AI Agent 会话污点追踪入门：读过不可信内容后，为什么高风险工具要升级审批](/articles/ai-agent-session-taint-tracking-for-java-beginners)
 
 - [A2A 任务取消入门：CancelTask 成功，不等于远端副作用已经回滚](/articles/ai-agent-a2a-task-cancellation-for-java-beginners)
