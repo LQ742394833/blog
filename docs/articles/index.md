@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [A2A 任务访问授权入门：拿到 taskId，不等于能查看、取消和订阅任务](/articles/ai-agent-a2a-task-ownership-authorization-for-java-beginners)
+
 - [A2A 推送通知入门：长任务完成后，怎样安全地接住 Agent 回调](/articles/ai-agent-a2a-push-notification-security-for-java-beginners)
 
 - [AI Agent 会话污点追踪入门：读过不可信内容后，为什么高风险工具要升级审批](/articles/ai-agent-session-taint-tracking-for-java-beginners)
