@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'A2A 流式订阅恢复入门', link: '/articles/ai-agent-a2a-stream-resubscription-for-java-beginners' },
               { text: 'A2A 任务访问授权入门', link: '/articles/ai-agent-a2a-task-ownership-authorization-for-java-beginners' },
               { text: 'A2A 推送通知入门', link: '/articles/ai-agent-a2a-push-notification-security-for-java-beginners' },
               { text: 'AI Agent 会话污点追踪入门', link: '/articles/ai-agent-session-taint-tracking-for-java-beginners' },

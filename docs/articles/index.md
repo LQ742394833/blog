@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [A2A 流式订阅恢复入门：SSE 重连成功，不代表断线期间的事件都补回来了](/articles/ai-agent-a2a-stream-resubscription-for-java-beginners)
+
 - [A2A 任务访问授权入门：拿到 taskId，不等于能查看、取消和订阅任务](/articles/ai-agent-a2a-task-ownership-authorization-for-java-beginners)
 
 - [A2A 推送通知入门：长任务完成后，怎样安全地接住 Agent 回调](/articles/ai-agent-a2a-push-notification-security-for-java-beginners)
