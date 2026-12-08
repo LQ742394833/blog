@@ -10,6 +10,8 @@ category: SpringAI 知识技术专栏/专题深化/Agent 开发
 
 # Agent 开发
 
+- [Spring AI MCP 资源订阅一致性入门：收到 updated 通知，不等于已经拿到最新内容](/articles/spring-ai-mcp-resource-subscription-consistency-for-beginners)
+
 - [A2A 任务访问授权入门：拿到 taskId，不等于能查看、取消和订阅任务](/articles/ai-agent-a2a-task-ownership-authorization-for-java-beginners)
 
 - [AI Agent 会话污点追踪入门：读过不可信内容后，为什么高风险工具要升级审批](/articles/ai-agent-session-taint-tracking-for-java-beginners)
