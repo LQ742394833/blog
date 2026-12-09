@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [Spring AI 2.1 会话召回入门：历史消息被压缩后，让模型按关键词自己找回来](/articles/spring-ai-session-recall-for-beginners)
+
 - [A2A 补充输入恢复入门：远端 Agent 追问后，怎样继续原任务而不是误开新任务](/articles/ai-agent-a2a-input-required-resume-for-java-beginners)
 
 - [MCP Resource Links 安全消费入门：工具只返回一个 URI，宿主为什么不能自动追链](/articles/mcp-resource-links-safe-consumption-for-java-beginners)
