@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'A2A 补充输入恢复入门', link: '/articles/ai-agent-a2a-input-required-resume-for-java-beginners' },
               { text: 'MCP Resource Links 安全消费入门', link: '/articles/mcp-resource-links-safe-consumption-for-java-beginners' },
               { text: 'Spring AI MCP 资源订阅一致性入门', link: '/articles/spring-ai-mcp-resource-subscription-consistency-for-beginners' },
               { text: 'A2A 流式订阅恢复入门', link: '/articles/ai-agent-a2a-stream-resubscription-for-java-beginners' },
