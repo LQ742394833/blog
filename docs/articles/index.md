@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [MCP Resource Links 安全消费入门：工具只返回一个 URI，宿主为什么不能自动追链](/articles/mcp-resource-links-safe-consumption-for-java-beginners)
+
 - [Spring AI MCP 资源订阅一致性入门：收到 updated 通知，不等于已经拿到最新内容](/articles/spring-ai-mcp-resource-subscription-consistency-for-beginners)
 
 - [A2A 流式订阅恢复入门：SSE 重连成功，不代表断线期间的事件都补回来了](/articles/ai-agent-a2a-stream-resubscription-for-java-beginners)
