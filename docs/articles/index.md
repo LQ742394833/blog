@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [MCP Sampling 退场迁移入门：从客户端代调用模型，改为 Server 直连模型](/articles/mcp-sampling-retirement-migration-for-java-beginners)
+
 - [Spring AI 2.1 会话召回入门：历史消息被压缩后，让模型按关键词自己找回来](/articles/spring-ai-session-recall-for-beginners)
 
 - [A2A 补充输入恢复入门：远端 Agent 追问后，怎样继续原任务而不是误开新任务](/articles/ai-agent-a2a-input-required-resume-for-java-beginners)

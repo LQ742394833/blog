@@ -10,6 +10,8 @@ category: SpringAI 知识技术专栏/专题深化/Agent 开发
 
 # Agent 开发
 
+- [MCP Sampling 退场迁移入门：从客户端代调用模型，改为 Server 直连模型](/articles/mcp-sampling-retirement-migration-for-java-beginners)
+
 - [A2A 补充输入恢复入门：远端 Agent 追问后，怎样继续原任务而不是误开新任务](/articles/ai-agent-a2a-input-required-resume-for-java-beginners)
 
 - [Spring AI MCP 资源订阅一致性入门：收到 updated 通知，不等于已经拿到最新内容](/articles/spring-ai-mcp-resource-subscription-consistency-for-beginners)
