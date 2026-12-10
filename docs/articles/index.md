@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [A2A Artifact 流式组装入门：收到一段结果，不等于拿到完整交付物](/articles/ai-agent-a2a-artifact-stream-assembly-for-java-beginners)
+
 - [MCP Sampling 退场迁移入门：从客户端代调用模型，改为 Server 直连模型](/articles/mcp-sampling-retirement-migration-for-java-beginners)
 
 - [Spring AI 2.1 会话召回入门：历史消息被压缩后，让模型按关键词自己找回来](/articles/spring-ai-session-recall-for-beginners)
