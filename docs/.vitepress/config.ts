@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'Spring AI Agent Skills 入门', link: '/articles/spring-ai-agent-skills-progressive-disclosure-for-beginners' },
               { text: 'MCP CIMD 客户端注册入门', link: '/articles/mcp-cimd-client-registration-for-java-beginners' },
               { text: 'A2A Artifact 流式组装入门', link: '/articles/ai-agent-a2a-artifact-stream-assembly-for-java-beginners' },
               { text: 'MCP Sampling 退场迁移入门', link: '/articles/mcp-sampling-retirement-migration-for-java-beginners' },

@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [Spring AI Agent Skills 入门：别把所有流程规则塞进 System Prompt，用 SkillsTool 实现按需加载](/articles/spring-ai-agent-skills-progressive-disclosure-for-beginners)
+
 - [MCP CIMD 客户端注册入门：DCR 退场后，用一个 HTTPS URL 连接多个授权服务器](/articles/mcp-cimd-client-registration-for-java-beginners)
 
 - [A2A Artifact 流式组装入门：收到一段结果，不等于拿到完整交付物](/articles/ai-agent-a2a-artifact-stream-assembly-for-java-beginners)
