@@ -10,6 +10,8 @@ category: SpringAI 知识技术专栏/专题深化/Agent 开发
 
 # Agent 开发
 
+- [MCP CIMD 客户端注册入门：DCR 退场后，用一个 HTTPS URL 连接多个授权服务器](/articles/mcp-cimd-client-registration-for-java-beginners)
+
 - [MCP Sampling 退场迁移入门：从客户端代调用模型，改为 Server 直连模型](/articles/mcp-sampling-retirement-migration-for-java-beginners)
 
 - [A2A 补充输入恢复入门：远端 Agent 追问后，怎样继续原任务而不是误开新任务](/articles/ai-agent-a2a-input-required-resume-for-java-beginners)

@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [MCP CIMD 客户端注册入门：DCR 退场后，用一个 HTTPS URL 连接多个授权服务器](/articles/mcp-cimd-client-registration-for-java-beginners)
+
 - [A2A Artifact 流式组装入门：收到一段结果，不等于拿到完整交付物](/articles/ai-agent-a2a-artifact-stream-assembly-for-java-beginners)
 
 - [MCP Sampling 退场迁移入门：从客户端代调用模型，改为 Server 直连模型](/articles/mcp-sampling-retirement-migration-for-java-beginners)
