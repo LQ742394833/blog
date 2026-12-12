@@ -10,6 +10,8 @@ category: SpringAI 知识技术专栏/专题深化/Agent 开发
 
 # Agent 开发
 
+- [LangGraph4j + Spring AI 入门：用有向状态图编排可控的 Java AI Agent](/articles/langgraph4j-spring-ai-state-graph-for-java-beginners)
+
 - [MCP CIMD 客户端注册入门：DCR 退场后，用一个 HTTPS URL 连接多个授权服务器](/articles/mcp-cimd-client-registration-for-java-beginners)
 
 - [MCP Sampling 退场迁移入门：从客户端代调用模型，改为 Server 直连模型](/articles/mcp-sampling-retirement-migration-for-java-beginners)
