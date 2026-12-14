@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'Spring AI + Docling 文档解析入门', link: '/articles/spring-ai-docling-document-parsing-for-beginners' },
               { text: 'AI Agent Plan-and-Execute 入门', link: '/articles/ai-agent-plan-and-execute-for-java-beginners' },
               { text: 'LangGraph4j + Spring AI 入门', link: '/articles/langgraph4j-spring-ai-state-graph-for-java-beginners' },
               { text: 'Spring AI Agent Skills 入门', link: '/articles/spring-ai-agent-skills-progressive-disclosure-for-beginners' },
