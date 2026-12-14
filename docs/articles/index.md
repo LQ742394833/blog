@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [AI Agent Plan-and-Execute 入门：别让每一步推理都背着全量历史，用规划与执行分离控住长任务](/articles/ai-agent-plan-and-execute-for-java-beginners)
+
 - [LangGraph4j + Spring AI 入门：用有向状态图编排可控的 Java AI Agent](/articles/langgraph4j-spring-ai-state-graph-for-java-beginners)
 
 - [Spring AI Agent Skills 入门：别把所有流程规则塞进 System Prompt，用 SkillsTool 实现按需加载](/articles/spring-ai-agent-skills-progressive-disclosure-for-beginners)
@@ -56,7 +58,7 @@ category: 技术文章
 
 - [AI Agent 授权决策缓存失效入门：权限已经撤销，旧 ALLOW 为什么还在生效](/articles/ai-agent-authorization-decision-cache-invalidation-for-java-beginners)
 
-- [Spring AI MCP HTTP 入口安全入门：只绑定 localhost，为什么仍要校验 Origin 和 Host](/articles/spring-ai-mcp-http-origin-host-security-for-java-beginners)
+- [Spring AI MCP HTTP 入口安全入门：只绑定 localhost，为什么仍要校验 Origin 和 Host](/articles/spring-ai-mcp-http-origin-host-security-for-beginners)
 
 - [AI Agent 数据驻留路由入门：模型、工具和记忆别跨错区域](/articles/ai-agent-data-residency-routing-for-java-beginners)
 

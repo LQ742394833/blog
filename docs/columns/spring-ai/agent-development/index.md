@@ -10,6 +10,8 @@ category: SpringAI 知识技术专栏/专题深化/Agent 开发
 
 # Agent 开发
 
+- [AI Agent Plan-and-Execute 入门：别让每一步推理都背着全量历史，用规划与执行分离控住长任务](/articles/ai-agent-plan-and-execute-for-java-beginners)
+
 - [LangGraph4j + Spring AI 入门：用有向状态图编排可控的 Java AI Agent](/articles/langgraph4j-spring-ai-state-graph-for-java-beginners)
 
 - [MCP CIMD 客户端注册入门：DCR 退场后，用一个 HTTPS URL 连接多个授权服务器](/articles/mcp-cimd-client-registration-for-java-beginners)
