@@ -10,6 +10,8 @@ category: SpringAI 知识技术专栏/专题深化/Agent 开发
 
 # Agent 开发
 
+- [Spring AI Subagent 编排入门：用 TaskTool 实现上下文隔离、最小权限与模型分层](/articles/spring-ai-subagent-task-tool-for-java-beginners)
+
 - [AI Agent Plan-and-Execute 入门：别让每一步推理都背着全量历史，用规划与执行分离控住长任务](/articles/ai-agent-plan-and-execute-for-java-beginners)
 
 - [LangGraph4j + Spring AI 入门：用有向状态图编排可控的 Java AI Agent](/articles/langgraph4j-spring-ai-state-graph-for-java-beginners)

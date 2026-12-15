@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [Spring AI Subagent 编排入门：用 TaskTool 实现上下文隔离、最小权限与模型分层](/articles/spring-ai-subagent-task-tool-for-java-beginners)
+
 - [Spring AI + Docling 文档解析入门：别让双栏 PDF 和复杂表格毁掉你的 RAG 知识库](/articles/spring-ai-docling-document-parsing-for-beginners)
 
 - [AI Agent Plan-and-Execute 入门：别让每一步推理都背着全量历史，用规划与执行分离控住长任务](/articles/ai-agent-plan-and-execute-for-java-beginners)
