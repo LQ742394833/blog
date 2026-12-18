@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [Spring AI + AG-UI 协议入门：别再手写五花八门的 SSE 格式，用标准事件流打通 Java Agent 与前端界面](/articles/spring-ai-ag-ui-protocol-for-java-beginners)
+
 - [Google ADK for Java + Spring AI 入门：用确定性工作流 Agent 编排可控的 Java 多智能体](/articles/google-adk-java-spring-ai-workflow-agents-for-beginners)
 
 - [Spring AI Subagent 编排入门：用 TaskTool 实现上下文隔离、最小权限与模型分层](/articles/spring-ai-subagent-task-tool-for-java-beginners)
