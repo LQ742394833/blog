@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [Google ADK for Java + Spring AI 入门：用确定性工作流 Agent 编排可控的 Java 多智能体](/articles/google-adk-java-spring-ai-workflow-agents-for-beginners)
+
 - [Spring AI Subagent 编排入门：用 TaskTool 实现上下文隔离、最小权限与模型分层](/articles/spring-ai-subagent-task-tool-for-java-beginners)
 
 - [Spring AI + Docling 文档解析入门：别让双栏 PDF 和复杂表格毁掉你的 RAG 知识库](/articles/spring-ai-docling-document-parsing-for-beginners)

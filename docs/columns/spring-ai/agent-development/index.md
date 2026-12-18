@@ -10,6 +10,8 @@ category: SpringAI 知识技术专栏/专题深化/Agent 开发
 
 # Agent 开发
 
+- [Google ADK for Java + Spring AI 入门：用确定性工作流 Agent 编排可控的 Java 多智能体](/articles/google-adk-java-spring-ai-workflow-agents-for-beginners)
+
 - [Spring AI Subagent 编排入门：用 TaskTool 实现上下文隔离、最小权限与模型分层](/articles/spring-ai-subagent-task-tool-for-java-beginners)
 
 - [AI Agent Plan-and-Execute 入门：别让每一步推理都背着全量历史，用规划与执行分离控住长任务](/articles/ai-agent-plan-and-execute-for-java-beginners)
@@ -76,7 +78,7 @@ category: SpringAI 知识技术专栏/专题深化/Agent 开发
 
 - [AI Agent 工具风险分级入门：别让并行、重试和审批规则散落在 Prompt 中](/articles/ai-agent-tool-risk-classification-for-java-beginners)
 
-- [AI Agent ʱ���������ţ�����ģ�Ͳ¡����ڡ���ʱ����ҵ����](/articles/ai-agent-time-semantics-for-java-beginners)
+- [AI Agent ʱ���������ţ�����ģ�Ͳ¡����ڡ���ʱ����ҵ����](/articles/ai-agent-time-semantics-for-java-beginners)
 
 - [AI Agent 运行状态版本迁移入门：新版本发布后，旧任务还能安全恢复吗](/articles/ai-agent-state-schema-migration-for-java-beginners)
 

@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'Google ADK for Java + Spring AI 入门', link: '/articles/google-adk-java-spring-ai-workflow-agents-for-beginners' },
               { text: 'Spring AI Subagent 与 TaskTool 入门', link: '/articles/spring-ai-subagent-task-tool-for-java-beginners' },
               { text: 'Spring AI + Docling 文档解析入门', link: '/articles/spring-ai-docling-document-parsing-for-beginners' },
               { text: 'AI Agent Plan-and-Execute 入门', link: '/articles/ai-agent-plan-and-execute-for-java-beginners' },
