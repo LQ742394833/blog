@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'Spring AI + Anthropic 工程化入门', link: '/articles/spring-ai-anthropic-prompt-caching-thinking-citations-for-beginners' },
               { text: 'LangChain4j Agentic + Spring Boot 入门', link: '/articles/langchain4j-agentic-spring-boot-for-java-beginners' },
               { text: 'Spring AI + AG-UI 协议入门', link: '/articles/spring-ai-ag-ui-protocol-for-java-beginners' },
               { text: 'Google ADK for Java + Spring AI 入门', link: '/articles/google-adk-java-spring-ai-workflow-agents-for-beginners' },

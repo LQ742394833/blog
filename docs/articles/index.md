@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [Spring AI + Anthropic Claude 工程化入门：用 Prompt Caching、Adaptive Thinking 与 Citations 控住成本与幻觉](/articles/spring-ai-anthropic-prompt-caching-thinking-citations-for-beginners)
+
 - [LangChain4j Agentic + Spring Boot 入门：用声明式工作流与 AgenticScope 编排可控的 Java 多智能体](/articles/langchain4j-agentic-spring-boot-for-java-beginners)
 
 - [Spring AI + AG-UI 协议入门：别再手写五花八门的 SSE 格式，用标准事件流打通 Java Agent 与前端界面](/articles/spring-ai-ag-ui-protocol-for-java-beginners)
