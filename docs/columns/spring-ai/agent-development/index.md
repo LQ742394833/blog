@@ -10,6 +10,8 @@ category: SpringAI 知识技术专栏/专题深化/Agent 开发
 
 # Agent 开发
 
+- [LangChain4j Agentic + Spring Boot 入门：用声明式工作流与 AgenticScope 编排可控的 Java 多智能体](/articles/langchain4j-agentic-spring-boot-for-java-beginners)
+
 - [Google ADK for Java + Spring AI 入门：用确定性工作流 Agent 编排可控的 Java 多智能体](/articles/google-adk-java-spring-ai-workflow-agents-for-beginners)
 
 - [Spring AI Subagent 编排入门：用 TaskTool 实现上下文隔离、最小权限与模型分层](/articles/spring-ai-subagent-task-tool-for-java-beginners)
