@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'Spring AI + MCP Apps 入门', link: '/articles/spring-ai-mcp-apps-interactive-ui-for-beginners' },
               { text: 'Spring AI + Anthropic 工程化入门', link: '/articles/spring-ai-anthropic-prompt-caching-thinking-citations-for-beginners' },
               { text: 'LangChain4j Agentic + Spring Boot 入门', link: '/articles/langchain4j-agentic-spring-boot-for-java-beginners' },
               { text: 'Spring AI + AG-UI 协议入门', link: '/articles/spring-ai-ag-ui-protocol-for-java-beginners' },

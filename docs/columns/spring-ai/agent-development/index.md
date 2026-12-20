@@ -10,6 +10,8 @@ category: SpringAI 知识技术专栏/专题深化/Agent 开发
 
 # Agent 开发
 
+- [Spring AI + MCP Apps 入门：别让 Agent 只吐纯文本，用 ui:// 资源与 MetaProvider 在聊天窗口里嵌出安全可交互的业务界面](/articles/spring-ai-mcp-apps-interactive-ui-for-beginners)
+
 - [LangChain4j Agentic + Spring Boot 入门：用声明式工作流与 AgenticScope 编排可控的 Java 多智能体](/articles/langchain4j-agentic-spring-boot-for-java-beginners)
 
 - [Google ADK for Java + Spring AI 入门：用确定性工作流 Agent 编排可控的 Java 多智能体](/articles/google-adk-java-spring-ai-workflow-agents-for-beginners)

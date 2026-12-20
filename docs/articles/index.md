@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [Spring AI + MCP Apps 入门：别让 Agent 只吐纯文本，用 ui:// 资源与 MetaProvider 在聊天窗口里嵌出安全可交互的业务界面](/articles/spring-ai-mcp-apps-interactive-ui-for-beginners)
+
 - [Spring AI + Anthropic Claude 工程化入门：用 Prompt Caching、Adaptive Thinking 与 Citations 控住成本与幻觉](/articles/spring-ai-anthropic-prompt-caching-thinking-citations-for-beginners)
 
 - [LangChain4j Agentic + Spring Boot 入门：用声明式工作流与 AgenticScope 编排可控的 Java 多智能体](/articles/langchain4j-agentic-spring-boot-for-java-beginners)
