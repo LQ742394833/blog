@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [Temporal + Spring AI 入门：用官方 io.temporal:spring-ai 让 Java Agent 扛住崩溃、重试与人工审批](/articles/temporal-spring-ai-durable-agent-for-beginners)
+
 - [Spring AI + Google GenAI 工程化入门：用 Context Caching、Thinking 分级与 Google Search Grounding 打造可溯源的 Gemini 应用](/articles/spring-ai-google-genai-gemini-engineering-for-beginners)
 
 - [Spring AI + MCP Apps 入门：别让 Agent 只吐纯文本，用 ui:// 资源与 MetaProvider 在聊天窗口里嵌出安全可交互的业务界面](/articles/spring-ai-mcp-apps-interactive-ui-for-beginners)
