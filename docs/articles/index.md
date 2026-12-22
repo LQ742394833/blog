@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [Spring AI + DeepSeek 工程化入门：用 DeepSeek V4、Thinking 分级与硬盘缓存打造高性价比 Java AI 应用](/articles/spring-ai-deepseek-engineering-for-beginners)
+
 - [Spring AI Alibaba Agent Framework 入门：用 ReactAgent、Hook 与 SequentialAgent 编排可控的 Java 智能体](/articles/spring-ai-alibaba-react-agent-and-workflow-for-java-beginners)
 
 - [Temporal + Spring AI 入门：用官方 io.temporal:spring-ai 让 Java Agent 扛住崩溃、重试与人工审批](/articles/temporal-spring-ai-durable-agent-for-beginners)

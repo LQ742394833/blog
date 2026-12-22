@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'Spring AI + DeepSeek 工程化入门', link: '/articles/spring-ai-deepseek-engineering-for-beginners' },
               { text: 'Spring AI Alibaba Agent Framework 入门', link: '/articles/spring-ai-alibaba-react-agent-and-workflow-for-java-beginners' },
               { text: 'Temporal + Spring AI 入门', link: '/articles/temporal-spring-ai-durable-agent-for-beginners' },
               { text: 'Spring AI + Google GenAI 工程化入门', link: '/articles/spring-ai-google-genai-gemini-engineering-for-beginners' },
