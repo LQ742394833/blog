@@ -10,6 +10,8 @@ category: SpringAI 知识技术专栏/专题深化/Agent 开发
 
 # Agent 开发
 
+- [Spring AI Alibaba Agent Framework 入门：用 ReactAgent、Hook 与 SequentialAgent 编排可控的 Java 智能体](/articles/spring-ai-alibaba-react-agent-and-workflow-for-java-beginners)
+
 - [Temporal + Spring AI 入门：用官方 io.temporal:spring-ai 让 Java Agent 扛住崩溃、重试与人工审批](/articles/temporal-spring-ai-durable-agent-for-beginners)
 
 - [Spring AI + MCP Apps 入门：别让 Agent 只吐纯文本，用 ui:// 资源与 MetaProvider 在聊天窗口里嵌出安全可交互的业务界面](/articles/spring-ai-mcp-apps-interactive-ui-for-beginners)
