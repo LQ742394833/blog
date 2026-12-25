@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [Restate + Spring AI 入门：用 Virtual Object 与 Durable Journal 打造轻量级可恢复 Java Agent](/articles/restate-spring-ai-durable-agent-for-beginners)
+
 - [Spring AI + Langfuse 工程化入门：用 Spring Boot 4 原生 OpenTelemetry 打通 LLM 追踪、提示词内容与线上评测](/articles/spring-ai-langfuse-opentelemetry-observability-for-beginners)
 
 - [Spring AI Agent 交互澄清与运行控制入门：用 AskUserQuestionTool、InterruptAdvisor 与 ToolCallListener 管住正在跑的智能体](/articles/spring-ai-agent-interaction-and-loop-control-for-java-beginners)

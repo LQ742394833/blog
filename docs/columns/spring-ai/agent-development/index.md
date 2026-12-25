@@ -10,6 +10,8 @@ category: SpringAI 知识技术专栏/专题深化/Agent 开发
 
 # Agent 开发
 
+- [Restate + Spring AI 入门：用 Virtual Object 与 Durable Journal 打造轻量级可恢复 Java Agent](/articles/restate-spring-ai-durable-agent-for-beginners)
+
 - [Spring AI Agent 交互澄清与运行控制入门：用 AskUserQuestionTool、InterruptAdvisor 与 ToolCallListener 管住正在跑的智能体](/articles/spring-ai-agent-interaction-and-loop-control-for-java-beginners)
 
 - [Spring AI Alibaba Agent Framework 入门：用 ReactAgent、Hook 与 SequentialAgent 编排可控的 Java 智能体](/articles/spring-ai-alibaba-react-agent-and-workflow-for-java-beginners)
