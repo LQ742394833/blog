@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [Agentgateway + Spring AI MCP 网关入门：用协议级聚合与 CEL 权限控制管住企业工具调用](/articles/agentgateway-spring-ai-mcp-gateway-for-beginners)
+
 - [Restate + Spring AI 入门：用 Virtual Object 与 Durable Journal 打造轻量级可恢复 Java Agent](/articles/restate-spring-ai-durable-agent-for-beginners)
 
 - [Spring AI + Langfuse 工程化入门：用 Spring Boot 4 原生 OpenTelemetry 打通 LLM 追踪、提示词内容与线上评测](/articles/spring-ai-langfuse-opentelemetry-observability-for-beginners)
