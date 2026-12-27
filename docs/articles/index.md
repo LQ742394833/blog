@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [Agent Bench + Agent Judge 入门：用分级裁判与声明式基准评测 Java Coding Agent](/articles/agent-bench-and-agent-judge-for-java-beginners)
+
 - [Agent Sandbox + Spring AI 入门：用统一 Sandbox 接口打通本地、Docker 与 E2B MicroVM 隔离执行](/articles/agent-sandbox-spring-ai-code-execution-for-beginners)
 
 - [Agentgateway + Spring AI MCP 网关入门：用协议级聚合与 CEL 权限控制管住企业工具调用](/articles/agentgateway-spring-ai-mcp-gateway-for-beginners)
