@@ -10,6 +10,8 @@ category: SpringAI 知识技术专栏/专题深化/Agent 开发
 
 # Agent 开发
 
+- [Agent Sandbox + Spring AI 入门：用统一 Sandbox 接口打通本地、Docker 与 E2B MicroVM 隔离执行](/articles/agent-sandbox-spring-ai-code-execution-for-beginners)
+
 - [Restate + Spring AI 入门：用 Virtual Object 与 Durable Journal 打造轻量级可恢复 Java Agent](/articles/restate-spring-ai-durable-agent-for-beginners)
 
 - [Spring AI Agent 交互澄清与运行控制入门：用 AskUserQuestionTool、InterruptAdvisor 与 ToolCallListener 管住正在跑的智能体](/articles/spring-ai-agent-interaction-and-loop-control-for-java-beginners)

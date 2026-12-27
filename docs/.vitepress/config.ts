@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'Agent Sandbox + Spring AI 入门', link: '/articles/agent-sandbox-spring-ai-code-execution-for-beginners' },
               { text: 'Agentgateway + Spring AI MCP 网关入门', link: '/articles/agentgateway-spring-ai-mcp-gateway-for-beginners' },
               { text: 'Restate + Spring AI 入门', link: '/articles/restate-spring-ai-durable-agent-for-beginners' },
               { text: 'Spring AI + Langfuse 工程化入门', link: '/articles/spring-ai-langfuse-opentelemetry-observability-for-beginners' },
