@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'JetBrains Koog + Spring AI 入门', link: '/articles/jetbrains-koog-spring-ai-agent-for-java-beginners' },
               { text: 'Agent Bench + Agent Judge 入门', link: '/articles/agent-bench-and-agent-judge-for-java-beginners' },
               { text: 'Agent Sandbox + Spring AI 入门', link: '/articles/agent-sandbox-spring-ai-code-execution-for-beginners' },
               { text: 'Agentgateway + Spring AI MCP 网关入门', link: '/articles/agentgateway-spring-ai-mcp-gateway-for-beginners' },

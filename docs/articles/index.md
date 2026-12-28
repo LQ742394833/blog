@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [JetBrains Koog + Spring AI 入门：用 JVM 原生图编排、Checkpoints 与 Spring AI 适配器构建可控 Java Agent](/articles/jetbrains-koog-spring-ai-agent-for-java-beginners)
+
 - [Agent Bench + Agent Judge 入门：用分级裁判与声明式基准评测 Java Coding Agent](/articles/agent-bench-and-agent-judge-for-java-beginners)
 
 - [Agent Sandbox + Spring AI 入门：用统一 Sandbox 接口打通本地、Docker 与 E2B MicroVM 隔离执行](/articles/agent-sandbox-spring-ai-code-execution-for-beginners)
@@ -216,6 +218,8 @@ category: 技术文章
 - [技术专栏](/columns/)
 
 ## 当前收录
+- [JetBrains Koog + Spring AI 入门：用 JVM 原生图编排、Checkpoints 与 Spring AI 适配器构建可控 Java Agent](/articles/jetbrains-koog-spring-ai-agent-for-java-beginners)
+
 - [AI Agent 模型漂移监控入门：供应商悄悄升级了模型，你怎么第一个知道](/articles/ai-agent-model-drift-monitoring-for-java-beginners)
 
 - [AI Agent MCP 集成入门：把多个 MCP 服务器接进一个 Spring Boot 应用](/articles/ai-agent-mcp-multi-server-integration-for-java-beginners)

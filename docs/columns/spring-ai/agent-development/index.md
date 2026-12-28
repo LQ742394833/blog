@@ -10,6 +10,8 @@ category: SpringAI 知识技术专栏/专题深化/Agent 开发
 
 # Agent 开发
 
+- [JetBrains Koog + Spring AI 入门：用 JVM 原生图编排、Checkpoints 与 Spring AI 适配器构建可控 Java Agent](/articles/jetbrains-koog-spring-ai-agent-for-java-beginners)
+
 - [Agent Sandbox + Spring AI 入门：用统一 Sandbox 接口打通本地、Docker 与 E2B MicroVM 隔离执行](/articles/agent-sandbox-spring-ai-code-execution-for-beginners)
 
 - [Restate + Spring AI 入门：用 Virtual Object 与 Durable Journal 打造轻量级可恢复 Java Agent](/articles/restate-spring-ai-durable-agent-for-beginners)
