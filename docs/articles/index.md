@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [Gemini Interactions API + Spring Boot 入门：用服务端状态、后台长任务与 Deep Research 构建新一代 Java AI 接口](/articles/gemini-interactions-api-spring-boot-for-java-beginners)
+
 - [JetBrains Koog + Spring AI 入门：用 JVM 原生图编排、Checkpoints 与 Spring AI 适配器构建可控 Java Agent](/articles/jetbrains-koog-spring-ai-agent-for-java-beginners)
 
 - [Agent Bench + Agent Judge 入门：用分级裁判与声明式基准评测 Java Coding Agent](/articles/agent-bench-and-agent-judge-for-java-beginners)
@@ -218,6 +220,8 @@ category: 技术文章
 - [技术专栏](/columns/)
 
 ## 当前收录
+- [Gemini Interactions API + Spring Boot 入门：用服务端状态、后台长任务与 Deep Research 构建新一代 Java AI 接口](/articles/gemini-interactions-api-spring-boot-for-java-beginners)
+
 - [JetBrains Koog + Spring AI 入门：用 JVM 原生图编排、Checkpoints 与 Spring AI 适配器构建可控 Java Agent](/articles/jetbrains-koog-spring-ai-agent-for-java-beginners)
 
 - [AI Agent 模型漂移监控入门：供应商悄悄升级了模型，你怎么第一个知道](/articles/ai-agent-model-drift-monitoring-for-java-beginners)
