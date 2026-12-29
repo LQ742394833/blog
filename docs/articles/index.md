@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [Spring AI 2.1 人工确认入门：用 requiresConfirmation、ToolCallConfirmationPolicy 与 Session 持久化让工具审批扛住服务重启](/articles/spring-ai-2-1-tool-call-confirmation-hitl-for-java-beginners)
+
 - [Gemini Interactions API + Spring Boot 入门：用服务端状态、后台长任务与 Deep Research 构建新一代 Java AI 接口](/articles/gemini-interactions-api-spring-boot-for-java-beginners)
 
 - [JetBrains Koog + Spring AI 入门：用 JVM 原生图编排、Checkpoints 与 Spring AI 适配器构建可控 Java Agent](/articles/jetbrains-koog-spring-ai-agent-for-java-beginners)
@@ -220,6 +222,8 @@ category: 技术文章
 - [技术专栏](/columns/)
 
 ## 当前收录
+- [Spring AI 2.1 人工确认入门：用 requiresConfirmation、ToolCallConfirmationPolicy 与 Session 持久化让工具审批扛住服务重启](/articles/spring-ai-2-1-tool-call-confirmation-hitl-for-java-beginners)
+
 - [Gemini Interactions API + Spring Boot 入门：用服务端状态、后台长任务与 Deep Research 构建新一代 Java AI 接口](/articles/gemini-interactions-api-spring-boot-for-java-beginners)
 
 - [JetBrains Koog + Spring AI 入门：用 JVM 原生图编排、Checkpoints 与 Spring AI 适配器构建可控 Java Agent](/articles/jetbrains-koog-spring-ai-agent-for-java-beginners)
