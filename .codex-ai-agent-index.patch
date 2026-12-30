@@ -1,0 +1,29 @@
+diff --git a/docs/.vitepress/config.ts b/docs/.vitepress/config.ts
+--- a/docs/.vitepress/config.ts
++++ b/docs/.vitepress/config.ts
+@@ -42,5 +42,6 @@ export default defineConfig({
+             text: '技术文章归档',
+             items: [
+               { text: '归档说明', link: '/articles/' },
++              { text: 'AI Agent 恢复前工具契约复核入门', link: '/articles/ai-agent-resume-tool-contract-revalidation-for-java-beginners' },
+               { text: 'Spring AI 模型结束原因入门', link: '/articles/spring-ai-finish-reason-governance-for-beginners' },
+diff --git a/docs/articles/index.md b/docs/articles/index.md
+--- a/docs/articles/index.md
++++ b/docs/articles/index.md
+@@ -10,5 +10,7 @@ category: 技术文章
+ 
+ # 技术文章归档
+ 
++- [AI Agent 恢复前工具契约复核入门：检查点还在，旧计划还能继续执行吗](/articles/ai-agent-resume-tool-contract-revalidation-for-java-beginners)
++
+ - [Spring AI 2.1 模型结束原因入门：拿到文本不等于生成完整，先识别截断、拒答与工具调用](/articles/spring-ai-finish-reason-governance-for-beginners)
+diff --git a/docs/columns/spring-ai/agent-development/index.md b/docs/columns/spring-ai/agent-development/index.md
+--- a/docs/columns/spring-ai/agent-development/index.md
++++ b/docs/columns/spring-ai/agent-development/index.md
+@@ -10,5 +10,7 @@ category: SpringAI 知识技术专栏/专题深化/Agent 开发
+ 
+ # Agent 开发
+ 
++- [AI Agent 恢复前工具契约复核入门：检查点还在，旧计划还能继续执行吗](/articles/ai-agent-resume-tool-contract-revalidation-for-java-beginners)
++
+ - [AI Agent 物料清单入门：模型、Prompt、MCP 工具和 Java 依赖到底谁变了](/articles/ai-agent-bill-of-materials-for-java-beginners)
