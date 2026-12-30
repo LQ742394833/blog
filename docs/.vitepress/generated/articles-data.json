@@ -1,11 +1,11 @@
 {
-  "total": 277,
+  "total": 278,
   "domains": [
     {
       "id": "spring-ai-core",
       "label": "Spring AI 核心与模型集成",
       "desc": "ChatClient、Advisor、结构化输出、多模态、流式与主流模型接入",
-      "count": 33
+      "count": 34
     },
     {
       "id": "rag-retrieval",
@@ -55,7 +55,7 @@
     },
     {
       "id": "L3-进阶",
-      "count": 102
+      "count": 103
     }
   ],
   "articleTypes": [
@@ -77,10 +77,32 @@
     {
       "id": "comparison",
       "label": "选型对比",
-      "count": 3
+      "count": 4
     }
   ],
   "articles": [
+    {
+      "slug": "spring-ai-vs-langchain4j-architecture-comparison",
+      "link": "/articles/spring-ai-vs-langchain4j-architecture-comparison",
+      "title": "Spring AI vs LangChain4j 架构选型对比",
+      "mainTitle": "Spring AI vs LangChain4j 架构选型对比",
+      "subTitle": "",
+      "shortTitle": "Spring AI vs LangChain4j",
+      "description": "面向已有 Spring Boot 生产经验的架构师与工程师，从运行时耦合、调用链抽象、会话记忆、RAG 流水线、工具审批与可观测性六个维度深度对比 Spring AI 2.1 与 LangChain4j 1.x，给出可执行选型决策树与迁移成本评估。",
+      "date": "2026-12-31",
+      "domain": "spring-ai-core",
+      "domainLabel": "Spring AI 核心与模型集成",
+      "level": "L3-进阶",
+      "articleType": "comparison",
+      "articleTypeLabel": "选型对比",
+      "tags": [
+        "Spring AI",
+        "LangChain4j",
+        "AI 工程化",
+        "AI Agent",
+        "架构选型"
+      ]
+    },
     {
       "slug": "spring-ai-2-1-tool-call-confirmation-hitl-for-java-beginners",
       "link": "/articles/spring-ai-2-1-tool-call-confirmation-hitl-for-java-beginners",

@@ -150,7 +150,7 @@ double score = cosineSimilarity(left, right);
 
 <!-- AUTO-ARTICLES:START -->
 
-## 专栏收录文章（共 33 篇）
+## 专栏收录文章（共 34 篇）
 
 > 本清单由 `npm run docs:sync` 根据文章 Frontmatter 自动按深度分级生成，无需手工维护。
 
@@ -192,8 +192,9 @@ double score = cosineSimilarity(left, right);
 - [Spring AI Recursive Advisor 入门](/articles/spring-ai-recursive-advisors-for-beginners) `工程实战` · 2026-07-02
 - [Spring AI 多模型路由入门](/articles/spring-ai-model-routing-for-beginners) `工程实战` · 2026-06-09
 
-### L3-进阶（1 篇）
+### L3-进阶（2 篇）
 
+- [Spring AI vs LangChain4j 架构选型对比](/articles/spring-ai-vs-langchain4j-architecture-comparison) `选型对比` · 2026-12-31
 - [Spring AI 结构化输出 Schema 演进入门](/articles/spring-ai-structured-output-schema-evolution-for-beginners) `进阶治理` · 2026-08-13
 
 <!-- AUTO-ARTICLES:END -->

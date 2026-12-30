@@ -6,7 +6,7 @@ export const articlesSidebar: DefaultTheme.SidebarItem[] = [
     "text": "文章库",
     "items": [
       {
-        "text": "全部文章索引（277 篇）",
+        "text": "全部文章索引（278 篇）",
         "link": "/articles/"
       },
       {
@@ -16,9 +16,13 @@ export const articlesSidebar: DefaultTheme.SidebarItem[] = [
     ]
   },
   {
-    "text": "Spring AI 核心与模型集成（33）",
+    "text": "Spring AI 核心与模型集成（34）",
     "collapsed": true,
     "items": [
+      {
+        "text": "Spring AI vs LangChain4j",
+        "link": "/articles/spring-ai-vs-langchain4j-architecture-comparison"
+      },
       {
         "text": "Gemini Interactions API",
         "link": "/articles/gemini-interactions-api-spring-boot-for-java-beginners"
