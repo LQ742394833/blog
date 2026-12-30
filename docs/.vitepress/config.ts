@@ -43,6 +43,7 @@ export default defineConfig({
             text: '技术文章归档',
             items: [
               { text: '归档说明', link: '/articles/' },
+              { text: 'Spring AI + A2A Java SDK 入门', link: '/articles/spring-ai-a2a-server-client-for-java-beginners' },
               { text: 'Spring AI 2.1 人工确认入门', link: '/articles/spring-ai-2-1-tool-call-confirmation-hitl-for-java-beginners' },
               { text: 'Gemini Interactions API + Spring Boot 入门', link: '/articles/gemini-interactions-api-spring-boot-for-java-beginners' },
               { text: 'JetBrains Koog + Spring AI 入门', link: '/articles/jetbrains-koog-spring-ai-agent-for-java-beginners' },

@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [Spring AI + A2A Java SDK 入门：用 spring-ai-a2a、AgentCard 与 A2AClient 打通跨服务 Java Agent 协作](/articles/spring-ai-a2a-server-client-for-java-beginners)
+
 - [Spring AI 2.1 人工确认入门：用 requiresConfirmation、ToolCallConfirmationPolicy 与 Session 持久化让工具审批扛住服务重启](/articles/spring-ai-2-1-tool-call-confirmation-hitl-for-java-beginners)
 
 - [Gemini Interactions API + Spring Boot 入门：用服务端状态、后台长任务与 Deep Research 构建新一代 Java AI 接口](/articles/gemini-interactions-api-spring-boot-for-java-beginners)
@@ -222,6 +224,8 @@ category: 技术文章
 - [技术专栏](/columns/)
 
 ## 当前收录
+- [Spring AI + A2A Java SDK 入门：用 spring-ai-a2a、AgentCard 与 A2AClient 打通跨服务 Java Agent 协作](/articles/spring-ai-a2a-server-client-for-java-beginners)
+
 - [Spring AI 2.1 人工确认入门：用 requiresConfirmation、ToolCallConfirmationPolicy 与 Session 持久化让工具审批扛住服务重启](/articles/spring-ai-2-1-tool-call-confirmation-hitl-for-java-beginners)
 
 - [Gemini Interactions API + Spring Boot 入门：用服务端状态、后台长任务与 Deep Research 构建新一代 Java AI 接口](/articles/gemini-interactions-api-spring-boot-for-java-beginners)
