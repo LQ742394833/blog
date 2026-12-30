@@ -105,7 +105,7 @@ articleType: comparison
 ## 五、自动化发布流程（严禁手工改侧边栏和归档页）
 
 1. 在 `docs/articles/` 下创建新 Markdown 文件并填写完整 Frontmatter（`domain`、`level`、`articleType`、`category`）。
-2. 运行同步脚本，自动更新侧边栏、归档 JSON、归档页和所有 Spring AI 专栏页：
+2. 运行同步脚本，自动更新侧边栏、归档 JSON、归档页、所有 Spring AI 专栏页，并**自动增量同步到本机 Anchor（锚点）知识库 `99 个人/LLCode博客`**（在无 Anchor 环境的 CI 构建中会自动跳过）：
    ```bash
    npm run docs:sync
    ```
