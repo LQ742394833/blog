@@ -10,6 +10,8 @@ category: SpringAI 知识技术专栏/专题深化/Agent 开发
 
 # Agent 开发
 
+- [Spring AI Agent 长期记忆与后台整理入门：用 AutoMemoryToolsAdvisor 与 AutoDreamAdvisor 让智能体跨会话记笔记、自动梳理记忆冲突](/articles/spring-ai-auto-memory-and-auto-dream-for-java-beginners)
+
 - [Spring AI + A2A Java SDK 入门：用 spring-ai-a2a、AgentCard 与 A2AClient 打通跨服务 Java Agent 协作](/articles/spring-ai-a2a-server-client-for-java-beginners)
 
 - [JetBrains Koog + Spring AI 入门：用 JVM 原生图编排、Checkpoints 与 Spring AI 适配器构建可控 Java Agent](/articles/jetbrains-koog-spring-ai-agent-for-java-beginners)

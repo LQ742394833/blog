@@ -10,6 +10,8 @@ category: 技术文章
 
 # 技术文章归档
 
+- [Spring AI Agent 长期记忆与后台整理入门：用 AutoMemoryToolsAdvisor 与 AutoDreamAdvisor 让智能体跨会话记笔记、自动梳理记忆冲突](/articles/spring-ai-auto-memory-and-auto-dream-for-java-beginners)
+
 - [Spring AI + A2A Java SDK 入门：用 spring-ai-a2a、AgentCard 与 A2AClient 打通跨服务 Java Agent 协作](/articles/spring-ai-a2a-server-client-for-java-beginners)
 
 - [Spring AI 2.1 人工确认入门：用 requiresConfirmation、ToolCallConfirmationPolicy 与 Session 持久化让工具审批扛住服务重启](/articles/spring-ai-2-1-tool-call-confirmation-hitl-for-java-beginners)
@@ -224,6 +226,8 @@ category: 技术文章
 - [技术专栏](/columns/)
 
 ## 当前收录
+- [Spring AI Agent 长期记忆与后台整理入门：用 AutoMemoryToolsAdvisor 与 AutoDreamAdvisor 让智能体跨会话记笔记、自动梳理记忆冲突](/articles/spring-ai-auto-memory-and-auto-dream-for-java-beginners)
+
 - [Spring AI + A2A Java SDK 入门：用 spring-ai-a2a、AgentCard 与 A2AClient 打通跨服务 Java Agent 协作](/articles/spring-ai-a2a-server-client-for-java-beginners)
 
 - [Spring AI 2.1 人工确认入门：用 requiresConfirmation、ToolCallConfirmationPolicy 与 Session 持久化让工具审批扛住服务重启](/articles/spring-ai-2-1-tool-call-confirmation-hitl-for-java-beginners)
