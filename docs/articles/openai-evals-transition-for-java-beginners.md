@@ -7,8 +7,11 @@ tags:
   - Evals
   - Java
   - Spring Boot
-  - AI工程化
-category: 技术文章
+  - AI 工程化
+category: 可观测性、评测与生产运维
+domain: observability-eval-ops
+level: L2-实战
+articleType: practice
 ---
 
 # OpenAI Evals 过渡期入门：在平台弃用时间线下，怎样给 Java AI 应用做好回归评测

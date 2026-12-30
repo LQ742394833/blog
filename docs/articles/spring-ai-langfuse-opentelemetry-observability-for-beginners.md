@@ -11,7 +11,10 @@ tags:
   - Java
   - LLM
   - Evaluation
-category: 技术文章
+category: 可观测性、评测与生产运维
+domain: observability-eval-ops
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI + Langfuse 工程化入门：用 Spring Boot 4 原生 OpenTelemetry 打通 LLM 追踪、提示词内容与线上评测

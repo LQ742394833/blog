@@ -4,12 +4,14 @@ description: 面向 Java 与 Spring Boot 开发者，讲清工具名称、描述
 date: 2026-09-22
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Tool Calling
   - Function Calling
   - Spring AI
-category: AI Agent
+category: 工具调用与执行边界
+domain: tool-calling-execution
+level: L2-实战
+articleType: practice
 ---
 
 # AI Agent 工具描述工程入门：模型选错工具，先别急着怪模型

@@ -8,7 +8,10 @@ tags:
   - pgvector
   - 成本优化
   - 向量数据库
-category: 技术文章
+category: RAG 与知识库检索
+domain: rag-retrieval
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # Spring AI Embedding 量化降本入门：1536 维浮点向量，真的需要 6KB 吗

@@ -4,12 +4,14 @@ description: 面向 Java 与 Spring Boot 开发者，讲清 Agent 调用外部�
 date: 2026-10-31
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Spring AI
   - Tool Calling
   - 安全
-category: AI Agent
+category: 安全、权限与合规治理
+domain: security-governance
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI Agent 工具凭据隔离入门：别把 API Key 交给模型保管

@@ -9,7 +9,10 @@ tags:
   - 幂等
   - 对账
   - Java
-category: 技术文章
+category: 工具调用与执行边界
+domain: tool-calling-execution
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI Agent 工具调用结果未知入门：超时后别立刻重试，先查清操作到底有没有成功

@@ -4,12 +4,14 @@ description: 面向 Java / Spring Boot 初学者，介绍多 Agent 并行执行�
 date: 2026-08-27
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Spring AI
   - Multi-Agent
   - 结果仲裁
-category: AI Agent
+category: Agent 架构与编排
+domain: agent-architecture
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI Agent 多 Agent 结果仲裁入门：别让并行结论互相打架

@@ -4,12 +4,14 @@ description: 面向 Java 与 Spring Boot 初学者，讲清如何把 Agent 生�
 date: 2026-11-13
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Spring AI
   - Tool Calling
   - MCP
-category: AI Agent
+category: 工具调用与执行边界
+domain: tool-calling-execution
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI Agent 大结果制品化入门：别把报表、图片和大 JSON 全塞回模型上下文

@@ -8,7 +8,10 @@ tags:
   - Java
   - 工作流编排
   - 类型安全
-category: 技术文章
+category: Agent 架构与编排
+domain: agent-architecture
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI Agent 0.8 入门：用类型安全图编排 Java Agent，实验项目先看清边界

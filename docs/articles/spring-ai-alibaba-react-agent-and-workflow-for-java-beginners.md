@@ -4,14 +4,16 @@ description: 面向有 Java 与 Spring Boot 基础的开发者，系统拆解 Sp
 date: 2026-12-22
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Spring AI
   - Spring AI Alibaba
   - Spring Boot
   - Tool Calling
   - Multi-Agent
-category: AI Agent
+category: Agent 架构与编排
+domain: agent-architecture
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI Alibaba Agent Framework 入门：用 `ReactAgent`、`Hook` 与 `SequentialAgent` 编排可控的 Java 智能体

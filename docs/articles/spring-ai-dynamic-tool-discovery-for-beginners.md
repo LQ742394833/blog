@@ -5,10 +5,13 @@ date: 2026-06-30
 tags:
   - Spring AI
   - Tool Calling
-  - Agent
+  - AI Agent
   - Java
   - Spring Boot
-category: 技术文章
+category: 工具调用与执行边界
+domain: tool-calling-execution
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI 动态工具发现入门：别让 50 个工具先把上下文塞满

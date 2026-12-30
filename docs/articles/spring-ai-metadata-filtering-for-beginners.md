@@ -8,7 +8,10 @@ tags:
   - Metadata Filter
   - Java
   - Spring Boot
-category: 技术文章
+category: RAG 与知识库检索
+domain: rag-retrieval
+level: L1-入门
+articleType: guide
 ---
 
 # Spring AI Metadata Filter 入门：RAG 不是只做相似度检索，还要先把范围查对

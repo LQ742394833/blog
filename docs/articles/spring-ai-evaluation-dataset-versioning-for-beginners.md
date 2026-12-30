@@ -9,7 +9,10 @@ tags:
   - Spring Boot
   - 测试工程
   - 数据治理
-category: 技术文章
+category: 可观测性、评测与生产运维
+domain: observability-eval-ops
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI 评测集版本治理入门：别让测试样本边改边测

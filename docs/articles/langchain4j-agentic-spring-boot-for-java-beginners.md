@@ -4,14 +4,16 @@ description: 面向有 Java 与 Spring Boot 基础的开发者，系统拆解 la
 date: 2026-12-19
 tags:
   - AI Agent
-  - Agent
   - LLM
   - LangChain4j
   - Spring Boot
   - Multi-Agent
   - Workflow
   - Tool Calling
-category: AI Agent
+category: Agent 架构与编排
+domain: agent-architecture
+level: L2-实战
+articleType: practice
 ---
 
 # LangChain4j Agentic + Spring Boot 入门：用声明式工作流与 AgenticScope 编排可控的 Java 多智能体

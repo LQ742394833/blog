@@ -12,7 +12,10 @@ tags:
   - Java
   - AI 评测
   - Coding Agent
-category: 技术文章
+category: 可观测性、评测与生产运维
+domain: observability-eval-ops
+level: L2-实战
+articleType: practice
 ---
 
 # Agent Bench + Agent Judge 入门：用分级裁判与声明式基准评测 Java Coding Agent

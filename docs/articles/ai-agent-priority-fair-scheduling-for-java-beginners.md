@@ -4,11 +4,13 @@ description: 面向 Java / Spring Boot 开发者，介绍多 Agent 运行争抢�
 date: 2026-08-26
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Spring AI
   - 任务调度
-category: AI Agent
+category: 可观测性、评测与生产运维
+domain: observability-eval-ops
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI Agent 任务优先级与公平调度入门：别让低优任务占满模型和工具

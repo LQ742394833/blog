@@ -8,7 +8,10 @@ tags:
   - OpenAI
   - Spring Boot
   - 语音合成
-category: 技术文章
+category: Spring AI 核心与模型集成
+domain: spring-ai-core
+level: L1-入门
+articleType: guide
 ---
 
 # Spring AI 语音合成入门：让 Java / Spring Boot 应用先把文本稳定说出来，再谈语音助手

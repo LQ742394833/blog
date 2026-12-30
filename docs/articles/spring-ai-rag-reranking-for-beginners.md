@@ -8,7 +8,10 @@ tags:
   - Re-ranking
   - Spring Boot
   - Java
-category: 技术文章
+category: RAG 与知识库检索
+domain: rag-retrieval
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI RAG 重排入门：检索命中了，为什么答案还是不靠谱

@@ -7,7 +7,10 @@ tags:
   - Spring Boot
   - OpenTelemetry
   - AI 工程化
-category: 技术文章
+category: MCP 与 A2A 协议生态
+domain: mcp-a2a-protocols
+level: L2-实战
+articleType: practice
 ---
 
 # MCP 2026 日志迁移入门：从协议内日志转向 SLF4J 与 OpenTelemetry

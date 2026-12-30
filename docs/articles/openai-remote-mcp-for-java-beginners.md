@@ -7,8 +7,11 @@ tags:
   - MCP
   - Spring Boot
   - Java
-  - AI工程化
-category: 技术文章
+  - AI 工程化
+category: MCP 与 A2A 协议生态
+domain: mcp-a2a-protocols
+level: L2-实战
+articleType: practice
 ---
 
 # OpenAI Remote MCP 入门：让 Java AI 应用通过 Responses API 安全接入外部工具

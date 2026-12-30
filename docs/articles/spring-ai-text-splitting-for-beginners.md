@@ -8,7 +8,10 @@ tags:
   - Chunking
   - Java
   - Spring Boot
-category: 技术文章
+category: RAG 与知识库检索
+domain: rag-retrieval
+level: L1-入门
+articleType: guide
 ---
 
 # Spring AI 文本切分入门：别让 RAG 在第一步就把文档切坏

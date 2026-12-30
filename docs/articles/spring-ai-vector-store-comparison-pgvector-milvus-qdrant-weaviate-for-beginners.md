@@ -9,7 +9,10 @@ tags:
   - Milvus
   - Qdrant
   - Weaviate
-category: 技术文章
+category: RAG 与知识库检索
+domain: rag-retrieval
+level: L2-实战
+articleType: comparison
 ---
 
 # Spring AI 向量数据库选型实战：从 PGvector 到 Milvus、Qdrant 与 Weaviate 的集成对比

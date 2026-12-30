@@ -4,11 +4,14 @@ description: 面向有 Java 和 Spring Boot 基础、但 AI 工程经验较少�
 date: 2026-06-11
 tags:
   - Spring AI
-  - Agent
+  - AI Agent
   - Workflow
   - Spring Boot
   - AI 工程化
-category: 技术文章
+category: Agent 架构与编排
+domain: agent-architecture
+level: L1-入门
+articleType: guide
 ---
 
 # Spring AI Agentic Workflow 入门：别一上来就做全自主 Agent

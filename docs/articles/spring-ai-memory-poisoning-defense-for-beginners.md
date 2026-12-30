@@ -8,7 +8,10 @@ tags:
   - AI Agent
   - 提示注入
   - AI 安全
-category: 技术文章
+category: 安全、权限与合规治理
+domain: security-governance
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # Spring AI 记忆投毒防护入门：别让一段恶意内容长期影响后续会话

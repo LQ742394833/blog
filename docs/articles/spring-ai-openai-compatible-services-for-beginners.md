@@ -8,7 +8,10 @@ tags:
   - Spring Boot
   - Java
   - 本地大模型
-category: 技术文章
+category: Spring AI 核心与模型集成
+domain: spring-ai-core
+level: L1-入门
+articleType: guide
 ---
 
 # Spring AI 对接 OpenAI 兼容模型服务入门：先统一接口，再谈换模型

@@ -8,7 +8,10 @@ tags:
   - Spring Boot
   - Artifact
   - 流式处理
-category: 技术文章
+category: MCP 与 A2A 协议生态
+domain: mcp-a2a-protocols
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # A2A Artifact 流式组装入门：收到一段结果，不等于拿到完整交付物

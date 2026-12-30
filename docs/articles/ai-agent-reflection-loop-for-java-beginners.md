@@ -4,12 +4,14 @@ description: 面向 Java 与 Spring Boot 开发者，讲清 Reflection 反思循
 date: 2026-09-16
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Reflection
   - Spring AI
   - Tool Calling
-category: AI Agent
+category: Agent 架构与编排
+domain: agent-architecture
+level: L1-入门
+articleType: guide
 ---
 
 # AI Agent 反思循环入门：别让模型第一次输出就直接上线

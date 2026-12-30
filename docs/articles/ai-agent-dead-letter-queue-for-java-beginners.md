@@ -4,12 +4,14 @@ description: 用失败分类、重试预算、失败指纹和死信记录隔离�
 date: 2026-08-11
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Spring AI
   - Tool Calling
   - 死信队列
-category: AI Agent
+category: 可观测性、评测与生产运维
+domain: observability-eval-ops
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI Agent 死信队列入门：别让确定性失败任务无限重试

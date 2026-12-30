@@ -7,7 +7,10 @@ tags:
   - MCP
   - Java
   - AI 工程化
-category: 技术文章
+category: MCP 与 A2A 协议生态
+domain: mcp-a2a-protocols
+level: L1-入门
+articleType: guide
 ---
 
 # Spring AI MCP 注解入门：用 @McpTool 把 Spring 方法暴露成工具

@@ -8,7 +8,10 @@ tags:
   - Prompt 工程
   - Java
   - Spring Boot
-category: 技术文章
+category: MCP 与 A2A 协议生态
+domain: mcp-a2a-protocols
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI MCP Prompts 入门：把可复用提示模板交给客户端管理

@@ -10,7 +10,10 @@ tags:
   - Extended Thinking
   - Citations
   - Spring Boot
-category: 技术文章
+category: 可观测性、评测与生产运维
+domain: observability-eval-ops
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI + Anthropic Claude 工程化入门：用 Prompt Caching、Adaptive Thinking 与 Citations 控住成本与幻觉

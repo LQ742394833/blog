@@ -4,11 +4,13 @@ description: 面向 Java 开发者讲清 Agent 高风险工具审批如何绑定
 date: 2026-09-01
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Spring AI
   - Tool Calling
-category: AI Agent
+category: 安全、权限与合规治理
+domain: security-governance
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI Agent 审批有效期入门：别让一次同意永久授权后续工具调用

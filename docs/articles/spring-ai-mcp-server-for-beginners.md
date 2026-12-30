@@ -8,7 +8,10 @@ tags:
   - MCP Server
   - Spring Boot
   - AI 工程化
-category: 技术文章
+category: MCP 与 A2A 协议生态
+domain: mcp-a2a-protocols
+level: L1-入门
+articleType: guide
 ---
 
 # Spring AI MCP Server 入门：把你的 Spring Boot 能力暴露给 AI 客户端

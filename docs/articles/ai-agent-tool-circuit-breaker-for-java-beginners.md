@@ -4,12 +4,14 @@ description: 用熔断器、工具可用性快照和确定性编排控制隔离�
 date: 2026-08-13
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Spring AI
   - Tool Calling
   - Resilience4j
-category: AI Agent
+category: 工具调用与执行边界
+domain: tool-calling-execution
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI Agent 工具熔断入门：下游持续故障时，别让模型反复调用放大事故

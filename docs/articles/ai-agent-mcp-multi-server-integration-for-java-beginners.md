@@ -4,12 +4,14 @@ description: 面向 Java 与 Spring Boot 开发者，讲清多 MCP 服务器集�
 date: 2026-11-03
 tags:
   - AI Agent
-  - Agent
   - LLM
   - MCP
   - Spring AI
   - Spring Boot
-category: AI Agent
+category: MCP 与 A2A 协议生态
+domain: mcp-a2a-protocols
+level: L2-实战
+articleType: practice
 ---
 
 # AI Agent MCP 集成入门：把多个 MCP 服务器接进一个 Spring Boot 应用

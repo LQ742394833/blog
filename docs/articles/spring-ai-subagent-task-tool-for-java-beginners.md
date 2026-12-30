@@ -4,13 +4,15 @@ description: 面向有 Java 与 Spring Boot 基础的开发者，讲清如何使
 date: 2026-12-15
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Spring AI
   - Multi-Agent
   - Subagent
   - Tool Calling
-category: AI Agent
+category: 工具调用与执行边界
+domain: tool-calling-execution
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI Subagent 编排入门：用 TaskTool 实现上下文隔离、最小权限与模型分层

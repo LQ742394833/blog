@@ -8,7 +8,10 @@ tags:
   - Responses API
   - Spring Boot
   - Java
-category: 技术文章
+category: 工具调用与执行边界
+domain: tool-calling-execution
+level: L1-入门
+articleType: guide
 ---
 
 # OpenAI Code Interpreter 入门：让 Java / Spring Boot 应用真正会跑 Python 处理文件

@@ -4,14 +4,16 @@ description: 面向有 Java 与 Spring Boot 基础的开发者，系统拆解 Re
 date: 2026-12-25
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Restate
   - Spring AI
   - Spring Boot
   - Tool Calling
   - Durable Execution
-category: AI Agent
+category: Agent 架构与编排
+domain: agent-architecture
+level: L2-实战
+articleType: practice
 ---
 
 # Restate + Spring AI 入门：用 `Virtual Object` 与 `Durable Journal` 打造轻量级可恢复 Java Agent

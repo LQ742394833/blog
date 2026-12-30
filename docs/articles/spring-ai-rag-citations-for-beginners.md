@@ -8,7 +8,10 @@ tags:
   - 引用溯源
   - Java
   - Spring Boot
-category: 技术文章
+category: RAG 与知识库检索
+domain: rag-retrieval
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI RAG 引用溯源入门：让答案告诉用户依据来自哪里

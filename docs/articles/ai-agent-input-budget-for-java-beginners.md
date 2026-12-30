@@ -4,11 +4,13 @@ description: 面向 Java 与 Spring Boot 开发者，讲清用户输入这一层
 date: 2026-09-28
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Context Engineering
   - Spring AI
-category: AI Agent
+category: 可观测性、评测与生产运维
+domain: observability-eval-ops
+level: L2-实战
+articleType: practice
 ---
 
 # AI Agent 输入预算入门：别让用户的一次粘贴拖垮整次会话

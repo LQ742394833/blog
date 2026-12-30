@@ -6,8 +6,11 @@ tags:
   - Spring AI
   - Observability
   - Spring Boot
-  - AI工程化
-category: 技术文章
+  - AI 工程化
+category: 可观测性、评测与生产运维
+domain: observability-eval-ops
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI 可观测性与成本治理入门：别让你的 AI 接口上线后变成黑盒

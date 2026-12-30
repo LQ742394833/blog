@@ -4,12 +4,14 @@ description: 用显式依赖拓扑和前置条件门禁约束 Agent 工具执行
 date: 2026-08-19
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Spring AI
   - Tool Calling
   - 工作流编排
-category: AI Agent
+category: 工具调用与执行边界
+domain: tool-calling-execution
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI Agent 工具依赖门禁入门：别让模型在前置条件未满足时乱序调用

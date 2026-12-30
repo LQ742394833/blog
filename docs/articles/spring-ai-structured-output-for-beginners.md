@@ -6,8 +6,11 @@ tags:
   - Spring AI
   - Structured Output
   - Spring Boot
-  - AI工程化
-category: 技术文章
+  - AI 工程化
+category: Spring AI 核心与模型集成
+domain: spring-ai-core
+level: L1-入门
+articleType: guide
 ---
 
 # Spring AI 结构化输出入门：别再让模型“随缘返回 JSON”

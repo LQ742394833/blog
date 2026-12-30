@@ -4,12 +4,14 @@ description: 面向 Java 与 Spring Boot 开发者，讲清文件进入 Agent �
 date: 2026-10-06
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Security
   - File Upload
   - Spring AI
-category: AI Agent
+category: 安全、权限与合规治理
+domain: security-governance
+level: L2-实战
+articleType: practice
 ---
 
 # AI Agent 文件工具入门：用户上传的附件，别让它变成攻击载荷

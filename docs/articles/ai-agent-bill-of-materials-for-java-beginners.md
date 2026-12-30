@@ -4,12 +4,14 @@ description: 面向 Java 与 Spring Boot 初学者，讲清如何用软件 SBOM 
 date: 2026-12-03
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Spring Boot
   - MCP
   - SBOM
-category: AI Agent
+category: 可观测性、评测与生产运维
+domain: observability-eval-ops
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI Agent 物料清单入门：模型、Prompt、MCP 工具和 Java 依赖到底谁变了

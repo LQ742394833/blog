@@ -4,12 +4,14 @@ description: 面向 Java 与 Spring Boot 初学者，讲清如何在 Agent 计�
 date: 2026-08-03
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Spring AI
   - Planning
   - Tool Calling
-category: AI Agent
+category: Agent 架构与编排
+domain: agent-architecture
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI Agent 计划校验入门：别让模型生成的步骤直接进入执行器

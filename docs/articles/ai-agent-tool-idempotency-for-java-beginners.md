@@ -4,12 +4,14 @@ description: 面向 Java 开发者说明 Agent 工具幂等键的设计、数据
 date: 2026-08-07
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Spring AI
   - Tool Calling
   - 幂等性
-category: AI Agent
+category: 工具调用与执行边界
+domain: tool-calling-execution
+level: L2-实战
+articleType: practice
 ---
 
 # AI Agent 工具幂等键入门：重试和断线重放时如何避免重复写入

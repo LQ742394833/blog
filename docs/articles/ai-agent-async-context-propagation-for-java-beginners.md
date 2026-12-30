@@ -9,7 +9,10 @@ tags:
   - 异步编程
   - 可观测性
   - 工程化
-category: 技术文章
+category: Agent 架构与编排
+domain: agent-architecture
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI Agent 异步上下文传播入门：别让 traceId、租户和取消信号在 CompletableFuture 里丢失

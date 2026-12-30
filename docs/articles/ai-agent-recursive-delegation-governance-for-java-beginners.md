@@ -4,12 +4,14 @@ description: 面向 Java 与 Spring Boot 初学者，讲清多 Agent 递归委�
 date: 2026-11-25
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Spring AI
   - Multi-Agent
   - Tool Calling
-category: AI Agent
+category: Agent 架构与编排
+domain: agent-architecture
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI Agent 递归委派治理入门：别让子 Agent 一层层拆任务拖垮系统

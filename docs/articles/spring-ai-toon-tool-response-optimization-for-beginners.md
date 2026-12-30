@@ -8,7 +8,10 @@ tags:
   - Tool Calling
   - Token 优化
   - Spring Boot
-category: 技术文章
+category: 工具调用与执行边界
+domain: tool-calling-execution
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI + TOON 入门：告别 Tool Calling 里的 JSON Token 税，用紧凑格式省下一半上下文成本

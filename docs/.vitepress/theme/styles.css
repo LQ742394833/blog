@@ -68,6 +68,16 @@
   }
 }
 
+.VPSidebarItem.level-1 .link {
+  overflow: hidden;
+}
+
+.VPSidebarItem.level-1 .text {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
 .VPDoc h1,
 .VPDoc h2 {
   letter-spacing: 0;

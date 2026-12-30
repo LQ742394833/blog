@@ -8,7 +8,10 @@ tags:
   - Spring AI
   - Java
   - 安全
-category: 技术文章
+category: MCP 与 A2A 协议生态
+domain: mcp-a2a-protocols
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # MCP Resource Links 安全消费入门：工具只返回一个 URI，宿主为什么不能自动追链

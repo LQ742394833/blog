@@ -4,12 +4,14 @@ description: 面向 Java 与 Spring Boot 初学者，讲清 Agent 工具参数�
 date: 2026-07-29
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Spring AI
   - Tool Calling
   - Bean Validation
-category: AI Agent
+category: 工具调用与执行边界
+domain: tool-calling-execution
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI Agent 工具参数校验入门：别把 JSON Schema 当成业务规则

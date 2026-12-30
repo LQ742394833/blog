@@ -7,8 +7,11 @@ tags:
   - Advisor
   - Spring Boot
   - RAG
-  - AI工程化
-category: 技术文章
+  - AI 工程化
+category: Spring AI 核心与模型集成
+domain: spring-ai-core
+level: L1-入门
+articleType: guide
 ---
 
 # Spring AI Advisor 入门：把记忆、检索、日志和拦截接到同一条调用链

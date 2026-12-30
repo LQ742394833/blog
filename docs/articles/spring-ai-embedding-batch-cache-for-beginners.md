@@ -8,7 +8,10 @@ tags:
   - RAG
   - Spring Boot
   - Java
-category: 技术文章
+category: RAG 与知识库检索
+domain: rag-retrieval
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI Embedding 批量生成与缓存入门：知识库重建时别重复计算相同向量

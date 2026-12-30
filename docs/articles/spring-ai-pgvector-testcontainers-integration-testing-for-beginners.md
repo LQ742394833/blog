@@ -7,7 +7,10 @@ tags:
   - Testcontainers
   - PGvector
   - 集成测试
-category: 技术文章
+category: RAG 与知识库检索
+domain: rag-retrieval
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI + Testcontainers 向量检索集成测试入门：别让 Mock 掩盖 PGvector 差异

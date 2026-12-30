@@ -4,12 +4,14 @@ description: 面向 Java 与 Spring Boot 开发者，讲清 Agent 调用下游�
 date: 2026-09-23
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Security
   - OAuth
   - Spring Security
-category: AI Agent
+category: Agent 架构与编排
+domain: agent-architecture
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI Agent 身份与委托入门：Agent 调下游接口时，它到底是谁

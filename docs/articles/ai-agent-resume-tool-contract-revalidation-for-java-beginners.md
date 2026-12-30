@@ -4,12 +4,14 @@ description: 面向 Java 与 Spring Boot 初学者，讲清 Agent 从检查点�
 date: 2026-12-04
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Spring AI
   - MCP
   - 检查点
-category: AI Agent
+category: 可观测性、评测与生产运维
+domain: observability-eval-ops
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI Agent 恢复前工具契约复核入门：检查点还在，旧计划还能继续执行吗

@@ -4,12 +4,14 @@ description: 用结构化完成声明、业务事实证据和确定性验收器�
 date: 2026-08-14
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Spring AI
   - Tool Calling
   - Reflection
-category: AI Agent
+category: Agent 架构与编排
+domain: agent-architecture
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI Agent 完成条件验证入门：别让模型一句“已完成”替代业务验收

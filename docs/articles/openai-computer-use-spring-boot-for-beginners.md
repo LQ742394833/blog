@@ -6,8 +6,11 @@ tags:
   - OpenAI
   - Computer Use
   - Spring Boot
-  - Agent
-category: 技术文章
+  - AI Agent
+category: 工具调用与执行边界
+domain: tool-calling-execution
+level: L2-实战
+articleType: practice
 ---
 
 # OpenAI Computer Use 入门：Spring Boot 如何安全执行模型的鼠标键盘动作

@@ -4,12 +4,14 @@ description: 面向 Java 与 Spring Boot 初学者，讲清如何为 Agent 工�
 date: 2026-08-12
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Spring AI
   - Tool Calling
   - 可观测性
-category: AI Agent
+category: 工具调用与执行边界
+domain: tool-calling-execution
+level: L2-实战
+articleType: practice
 ---
 
 # AI Agent 工具结果溯源入门：别让一次查询变成未经验证的事实

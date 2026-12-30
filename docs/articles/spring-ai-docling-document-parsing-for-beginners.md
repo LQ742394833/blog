@@ -8,7 +8,10 @@ tags:
   - Docling
   - 文档解析
   - Spring Boot
-category: 技术文章
+category: RAG 与知识库检索
+domain: rag-retrieval
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI + Docling 文档解析入门：别让双栏 PDF 和复杂表格毁掉你的 RAG 知识库

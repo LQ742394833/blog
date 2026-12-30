@@ -4,12 +4,14 @@ description: 面向 Java 与 Spring Boot 初学者，讲清 Agent 多层重试�
 date: 2026-11-23
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Spring AI
   - Tool Calling
   - 重试治理
-category: AI Agent
+category: 可观测性、评测与生产运维
+domain: observability-eval-ops
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI Agent 重试放大治理入门：模型、工作流和工具都重试，故障会被放大多少倍

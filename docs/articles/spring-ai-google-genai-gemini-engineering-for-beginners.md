@@ -10,7 +10,10 @@ tags:
   - Thinking
   - Google Search Grounding
   - Spring Boot
-category: 技术文章
+category: Spring AI 核心与模型集成
+domain: spring-ai-core
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI + Google GenAI 工程化入门：用 Context Caching、Thinking 分级与 Google Search Grounding 打造可溯源的 Gemini 应用

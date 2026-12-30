@@ -8,7 +8,10 @@ tags:
   - JSON Schema
   - Java
   - AI 工程化
-category: 技术文章
+category: Spring AI 核心与模型集成
+domain: spring-ai-core
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI 结构化输出自纠错入门：JSON 不合格时，让模型带着错误重试

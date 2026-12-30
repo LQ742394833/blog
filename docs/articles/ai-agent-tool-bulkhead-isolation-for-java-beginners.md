@@ -8,7 +8,10 @@ tags:
   - Spring AI
   - Resilience4j
   - Java
-category: 技术文章
+category: 工具调用与执行边界
+domain: tool-calling-execution
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI Agent 工具舱壁隔离入门：别让一个慢工具占满整个应用线程

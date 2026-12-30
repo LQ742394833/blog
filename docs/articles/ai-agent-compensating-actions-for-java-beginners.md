@@ -4,12 +4,14 @@ description: 面向 Java 开发者讲清 AI Agent 执行多步写操作时，如
 date: 2026-08-05
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Spring AI
   - Tool Calling
   - Saga
-category: AI Agent
+category: Agent 架构与编排
+domain: agent-architecture
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI Agent 补偿事务入门：多步工具调用部分成功后，别假装一次回滚就够了

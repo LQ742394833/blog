@@ -4,13 +4,15 @@ description: 面向 Java 与 Spring Boot 初学者，讲清 Agent 会话标识�
 date: 2026-11-10
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Spring AI
   - Spring Security
   - Chat Memory
   - 对象级授权
-category: AI Agent
+category: 安全、权限与合规治理
+domain: security-governance
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI Agent 会话越权防护入门：conversationId 不是授权凭据

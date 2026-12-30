@@ -11,7 +11,10 @@ tags:
   - RBAC
   - CEL
   - AI Gateway
-category: 技术文章
+category: MCP 与 A2A 协议生态
+domain: mcp-a2a-protocols
+level: L2-实战
+articleType: practice
 ---
 
 # Agentgateway + Spring AI MCP 网关入门：用协议级聚合与 CEL 权限控制管住企业工具调用

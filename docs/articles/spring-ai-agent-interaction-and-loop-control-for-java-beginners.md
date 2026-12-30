@@ -4,14 +4,16 @@ description: 面向有 Java 与 Spring Boot 基础的开发者，系统拆解 sp
 date: 2026-12-23
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Spring AI
   - Spring Boot
   - Tool Calling
   - Human-in-the-Loop
   - Observability
-category: AI Agent
+category: Agent 架构与编排
+domain: agent-architecture
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI Agent 交互澄清与运行控制入门：用 `AskUserQuestionTool`、`InterruptAdvisor` 与 `ToolCallListener` 管住正在跑的智能体

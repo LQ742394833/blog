@@ -4,13 +4,15 @@ description: 面向 Java 与 Spring Boot 初学者，讲清如何用命令账本
 date: 2026-11-14
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Spring AI
   - Tool Calling
   - Transactional Outbox
   - Kafka
-category: AI Agent
+category: Agent 架构与编排
+domain: agent-architecture
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI Agent 工具执行账本入门：把模型“想执行”变成可审计、可重放的业务命令

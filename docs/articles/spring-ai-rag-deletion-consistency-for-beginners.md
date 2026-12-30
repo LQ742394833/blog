@@ -7,7 +7,10 @@ tags:
   - RAG
   - 向量数据库
   - 数据一致性
-category: 技术文章
+category: RAG 与知识库检索
+domain: rag-retrieval
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # Spring AI RAG 删除一致性入门：文档下架后，别让向量库继续回答

@@ -8,7 +8,10 @@ tags:
   - AI Agent
   - Spring Boot
   - 上下文工程
-category: 技术文章
+category: Agent 架构与编排
+domain: agent-architecture
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI Agent Skills 入门：别把所有流程规则塞进 System Prompt，用 SkillsTool 实现按需加载

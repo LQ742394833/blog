@@ -8,7 +8,10 @@ tags:
   - 查询分解
   - 多跳检索
   - Java
-category: 技术文章
+category: RAG 与知识库检索
+domain: rag-retrieval
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI RAG 查询分解入门：复杂问题别只做一次向量检索

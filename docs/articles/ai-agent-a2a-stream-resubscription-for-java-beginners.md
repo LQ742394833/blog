@@ -8,7 +8,10 @@ tags:
   - Spring Boot
   - SSE
   - 可靠性
-category: 技术文章
+category: MCP 与 A2A 协议生态
+domain: mcp-a2a-protocols
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # A2A 流式订阅恢复入门：SSE 重连成功，不代表断线期间的事件都补回来了

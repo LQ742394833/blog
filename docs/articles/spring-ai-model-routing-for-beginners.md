@@ -6,8 +6,11 @@ tags:
   - Spring AI
   - Model Routing
   - Spring Boot
-  - AI工程化
-category: 技术文章
+  - AI 工程化
+category: Spring AI 核心与模型集成
+domain: spring-ai-core
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI 多模型路由入门：让你的 Java 应用按任务选择更合适的大模型

@@ -8,7 +8,10 @@ tags:
   - WebFlux
   - 背压
   - AI 工程化
-category: 技术文章
+category: Spring AI 核心与模型集成
+domain: spring-ai-core
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI 流式响应工程化入门：SSE 背压、心跳与断线重连

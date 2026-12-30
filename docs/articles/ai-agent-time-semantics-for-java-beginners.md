@@ -4,12 +4,14 @@ description: 面向 Java 与 Spring Boot 开发者，讲清 Agent 如何用受�
 date: 2026-10-28
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Spring AI
   - Tool Calling
   - Java Time
-category: AI Agent
+category: Agent 架构与编排
+domain: agent-architecture
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI Agent 时间语义入门：别让模型猜“现在”、时区和业务日

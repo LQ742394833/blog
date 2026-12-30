@@ -4,12 +4,14 @@ description: 面向 Java 与 Spring Boot 开发者，讲清 OpenAI Agents SDK �
 date: 2026-10-04
 tags:
   - AI Agent
-  - Agent
   - LLM
   - OpenAI
   - Spring AI
   - Tool Calling
-category: AI Agent
+category: Agent 架构与编排
+domain: agent-architecture
+level: L2-实战
+articleType: practice
 ---
 
 # OpenAI Agents SDK 入门：Java 开发者能从它身上借鉴什么

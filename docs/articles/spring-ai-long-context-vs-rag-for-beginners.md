@@ -8,7 +8,10 @@ tags:
   - 长上下文
   - 选型
   - Java
-category: 技术文章
+category: RAG 与知识库检索
+domain: rag-retrieval
+level: L2-实战
+articleType: comparison
 ---
 
 # Spring AI 长上下文选型入门：上下文窗口都这么大了吗，还要不要 RAG

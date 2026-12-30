@@ -8,7 +8,10 @@ tags:
   - Spring Boot
   - 任务取消
   - 分布式系统
-category: 技术文章
+category: MCP 与 A2A 协议生态
+domain: mcp-a2a-protocols
+level: L2-实战
+articleType: practice
 ---
 
 # A2A 任务取消入门：CancelTask 成功，不等于远端副作用已经回滚

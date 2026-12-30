@@ -8,7 +8,10 @@ tags:
   - 混合检索
   - RAG
   - Java
-category: 技术文章
+category: RAG 与知识库检索
+domain: rag-retrieval
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI RRF 检索融合入门：不用比较两路分数，也能合并关键词与向量排序

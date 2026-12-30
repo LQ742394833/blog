@@ -4,14 +4,16 @@ description: 面向有 Java 与 Spring Boot 基础的开发者，系统拆解 Te
 date: 2026-12-21
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Spring AI
   - Temporal
   - Spring Boot
   - Tool Calling
   - Durable Execution
-category: AI Agent
+category: Agent 架构与编排
+domain: agent-architecture
+level: L2-实战
+articleType: practice
 ---
 
 # Temporal + Spring AI 入门：用官方 `io.temporal:spring-ai` 让 Java Agent 扛住崩溃、重试与人工审批

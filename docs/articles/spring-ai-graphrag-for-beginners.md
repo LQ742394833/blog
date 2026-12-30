@@ -8,7 +8,10 @@ tags:
   - RAG
   - 知识图谱
   - Java
-category: 技术文章
+category: RAG 与知识库检索
+domain: rag-retrieval
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # Spring AI GraphRAG 入门：向量检索连不起来的那类问题，用知识图谱补上

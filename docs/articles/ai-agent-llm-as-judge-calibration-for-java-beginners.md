@@ -4,12 +4,14 @@ description: 面向 Java 与 Spring Boot 开发者，讲清 LLM-as-a-Judge 的�
 date: 2026-09-27
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Evaluation
   - LLM-as-a-Judge
   - Spring AI
-category: AI Agent
+category: 可观测性、评测与生产运维
+domain: observability-eval-ops
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI Agent 模型裁判入门：让模型给模型打分前，先把它校准

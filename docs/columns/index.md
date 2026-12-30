@@ -1,7 +1,7 @@
 ---
 title: 技术专栏
-description: LLCoding 博客的专题专栏入口，用于按主题、阅读阶段和内容角色组织长期内容。
-date: 2026-05-21
+description: LLCoding 博客的专题专栏入口，按学习路径与工程主题组织长期沉淀内容。
+date: 2026-12-30
 tags:
   - 技术专栏
   - 内容分类
@@ -10,52 +10,27 @@ category: 技术专栏
 
 # 技术专栏
 
-这里承载更长期、更系统的内容。当前整站采用“教程主线 + 专题专栏 + 独立归档”的组织方式：
+这里承载更长期、更系统的专题内容。建议按以下路径选择入口：
 
-1. 想按顺序系统学习，请先看 [Spring AI 教程主线](/spring-ai/)。
-2. 想按主题深入某个方向，请从下面的专栏进入。
-3. 想单篇查阅独立文章，请看 [技术文章归档](/articles/)。
+- **刚入门 Spring AI**：从 [Spring AI 教程主线](/spring-ai/) 按 01 → 09 顺序学习。
+- **想按主题系统深挖**：进入下方的两大专题专栏。
+- **想按领域或深度快速找单篇**：直接进入 [技术文章库（支持多维筛选）](/articles/)。
 
-## 当前专栏
+---
 
-### AI 原生开发专栏
+## 专栏导航
 
-面向 Java 工程师整理 AI Coding 的协作方式、工具教程、Prompt 方法、MCP 接入、Coding Agent 和踩坑复盘。
+| 专栏 | 面向读者 | 核心覆盖方向 | 入口 |
+| --- | --- | --- | --- |
+| **Spring AI 专题深挖** | Java / Spring Boot 后端工程师 | 模型能力、Prompt 工程、Function Calling & MCP、RAG 增强检索、Agent 架构开发、本地模型部署、企业级工程化（已按 L1/L2/L3 自动聚合并同步文章库） | [进入专栏 →](/columns/spring-ai/) |
+| **AI 原生开发专栏** | 希望提升日常研发效率的工程师 | Vibe Coding 路线、Cursor / Claude Code / Codex 工具教程、Plan 模式、多代理协同、AI Coding 避坑指南与模型/IDE 组合选型 | [进入专栏 →](/columns/ai-native-dev/) |
 
-[进入专栏](/columns/ai-native-dev/)
+---
 
-### Spring AI 专题深挖
+## 推荐阅读路线
 
-围绕 Spring AI、RAG、Prompt、Function Calling、模型能力、Agent 与企业级工程化展开持续沉淀。
-
-[进入专栏](/columns/spring-ai/)
-
-## 推荐阅读入口
-
-- [从 Spring AI 教程主线开始](/spring-ai/)
-- [进入 AI 原生开发专栏](/columns/ai-native-dev/)
-- [进入 Spring AI 专题深挖](/columns/spring-ai/)
-
-## 推荐层级
-
-```text
-首页
-  -> Spring AI 教程主线
-    -> 按顺序学习基础能力与工程化能力
-  -> 技术专栏
-    -> AI 原生开发专栏
-      -> Vibe Coding 与协作模式
-      -> AI Coding 工具教程
-      -> Prompt 驱动开发
-      -> MCP 与工具连接
-      -> Coding Agent
-      -> AI Coding 避坑指南
-      -> 工具选型与组合对比
-    -> Spring AI 专题深挖
-      -> 学习路线
-      -> 模型与能力
-      -> 提示与交互
-      -> 工具与 Agent
-      -> RAG 与知识库
-      -> 工程化与实战
-```
+1. **零基础上手**：[Spring AI 教程主线](/spring-ai/) → [Java AI 应用工程路线](/columns/spring-ai/ai-learning/java-ai-application-roadmap)
+2. **RAG 与知识库方向**：[RAG 增强检索专栏](/columns/spring-ai/rag/) → [文章库 · RAG 筛选](/articles/?domain=rag-retrieval)
+3. **Agent 与协议方向**：[Agent 开发专栏](/columns/spring-ai/agent-development/) → [Function Calling & MCP](/columns/spring-ai/function-calling/)
+4. **生产稳定性与安全**：[企业级工程化专栏](/columns/spring-ai/enterprise-engineering/) → [文章库 · 安全治理](/articles/?domain=security-governance)
+5. **AI 编程提效**：[Java 工程师 Vibe Coding 路线](/columns/ai-native-dev/vibe-coding/java-vibe-coding-roadmap) → [AI Coding 避坑指南](/columns/ai-native-dev/ai-coding-pitfalls/)

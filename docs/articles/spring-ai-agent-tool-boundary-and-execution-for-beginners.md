@@ -4,11 +4,13 @@ description: 从订单查询场景理解 Tool Calling 的执行链，并用白�
 date: 2026-08-22
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Spring AI
   - Tool Calling
-category: AI Agent
+category: 工具调用与执行边界
+domain: tool-calling-execution
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI Agent 工具边界入门：模型想调用，不等于后端应该执行

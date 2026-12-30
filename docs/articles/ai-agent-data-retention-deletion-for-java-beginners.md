@@ -4,11 +4,13 @@ description: 面向 Java 与 Spring Boot 开发者，讲清 Agent 对话数据�
 date: 2026-10-03
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Privacy
   - Data Governance
-category: AI Agent
+category: 安全、权限与合规治理
+domain: security-governance
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI Agent 数据保留与删除入门：用户说"删掉我的数据"之后

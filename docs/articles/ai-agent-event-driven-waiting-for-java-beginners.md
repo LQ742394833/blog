@@ -4,12 +4,14 @@ description: 用显式等待状态、关联令牌和事件驱动恢复处理人�
 date: 2026-08-17
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Spring AI
   - Tool Calling
   - 工作流编排
-category: AI Agent
+category: Agent 架构与编排
+domain: agent-architecture
+level: L2-实战
+articleType: practice
 ---
 
 # AI Agent 事件驱动等待入门：审批和异步任务没完成时，别让模型持续轮询

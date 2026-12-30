@@ -8,7 +8,10 @@ tags:
   - Tool Calling
   - DecisionModel
   - 工具治理
-category: 技术文章
+category: 工具调用与执行边界
+domain: tool-calling-execution
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI 2.1 决策式工具检索入门：没有合适工具时，别硬选一个

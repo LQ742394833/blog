@@ -8,7 +8,10 @@ tags:
   - Tool Calling
   - MCP
   - Spring Boot
-category: 技术文章
+category: MCP 与 A2A 协议生态
+domain: mcp-a2a-protocols
+level: L2-实战
+articleType: comparison
 ---
 
 # Spring AI 结构化输出、Tool Calling 与 MCP 选型入门：别把三件事混成一件事

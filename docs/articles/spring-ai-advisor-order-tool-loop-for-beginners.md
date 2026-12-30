@@ -7,7 +7,10 @@ tags:
   - Advisor
   - Tool Calling
   - Java
-category: 技术文章
+category: 工具调用与执行边界
+domain: tool-calling-execution
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI Advisor 顺序与 Tool Calling 循环入门：让每一次模型调用都可预测

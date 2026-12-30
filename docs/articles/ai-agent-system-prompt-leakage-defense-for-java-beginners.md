@@ -8,7 +8,10 @@ tags:
   - Prompt 安全
   - 访问控制
   - OWASP
-category: 技术文章
+category: 安全、权限与合规治理
+domain: security-governance
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI Agent 系统提示词泄露防护入门：System Prompt 不是保险箱，也不是权限系统

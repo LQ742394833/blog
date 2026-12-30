@@ -8,7 +8,10 @@ tags:
   - Spring Boot
   - Java
   - 成本优化
-category: 技术文章
+category: 可观测性、评测与生产运维
+domain: observability-eval-ops
+level: L1-入门
+articleType: guide
 ---
 
 # OpenAI Flex Processing 入门：让 Java / Spring Boot 的低优先级 AI 任务更省钱

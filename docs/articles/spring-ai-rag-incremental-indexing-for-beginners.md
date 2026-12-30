@@ -7,7 +7,10 @@ tags:
   - RAG
   - 向量数据库
   - 知识库运维
-category: 技术文章
+category: RAG 与知识库检索
+domain: rag-retrieval
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI RAG 增量更新入门：知识库变更后，如何避免新旧向量一起回答

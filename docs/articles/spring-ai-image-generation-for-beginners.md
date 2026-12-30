@@ -8,7 +8,10 @@ tags:
   - OpenAI
   - Java
   - Spring Boot
-category: 技术文章
+category: Spring AI 核心与模型集成
+domain: spring-ai-core
+level: L1-入门
+articleType: guide
 ---
 
 # Spring AI 图像生成入门：让 Java / Spring Boot 应用先稳定出图，再谈多模态工作流

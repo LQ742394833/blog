@@ -132,6 +132,15 @@ com.llcode.springai
 
 你可以换成自己的包名，只要 Controller、Service 和启动类在同一个 Spring Boot 扫描范围内即可。
 
+## 学完之后去哪里（进阶延伸）
+
+跑通以上 01 → 09 基础主线后，可以按业务方向直接进入 [技术文章库](/articles/) 对应的 L2 实战与 L3 进阶专题：
+
+- **深入知识库检索**：[RAG 与知识库检索（40 篇）](/articles/?domain=rag-retrieval)（混合检索、重排、GraphRAG、权限隔离与评测）
+- **构建多步任务智能体**：[Agent 架构与编排（50 篇）](/articles/?domain=agent-architecture)（LangGraph4j、Koog、Temporal/Restate、持久化记忆）
+- **连接外部系统与协议**：[MCP 与 A2A 协议生态（39 篇）](/articles/?domain=mcp-a2a-protocols) · [工具调用与执行边界（36 篇）](/articles/?domain=tool-calling-execution)
+- **面向生产上线**：[安全、权限与合规治理（33 篇）](/articles/?domain=security-governance) · [可观测性、评测与生产运维（46 篇）](/articles/?domain=observability-eval-ops)
+
 ## 官方资料
 
 - [Spring AI Reference](https://docs.spring.io/spring-ai/reference/)

@@ -7,8 +7,11 @@ tags:
   - Background mode
   - Spring Boot
   - Java
-  - AI工程化
-category: 技术文章
+  - AI 工程化
+category: Spring AI 核心与模型集成
+domain: spring-ai-core
+level: L1-入门
+articleType: guide
 ---
 
 # OpenAI Background mode 入门：让 Java AI 长任务不再阻塞接口

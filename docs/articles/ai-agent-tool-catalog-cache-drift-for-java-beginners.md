@@ -4,12 +4,14 @@ description: 面向 Java 与 Spring Boot 开发者，讲清 Agent 工具目录�
 date: 2026-10-17
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Spring AI
   - Tool Calling
   - MCP
-category: AI Agent
+category: 可观测性、评测与生产运维
+domain: observability-eval-ops
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI Agent 工具目录缓存入门：工具变了，别让旧能力描述继续驱动调用

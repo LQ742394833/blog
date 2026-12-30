@@ -8,7 +8,10 @@ tags:
   - Spring Boot
   - Webhook
   - 安全治理
-category: 技术文章
+category: MCP 与 A2A 协议生态
+domain: mcp-a2a-protocols
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # A2A 推送通知入门：长任务完成后，怎样安全地接住 Agent 回调

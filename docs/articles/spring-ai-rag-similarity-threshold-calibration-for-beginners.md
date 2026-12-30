@@ -8,7 +8,10 @@ tags:
   - 向量检索
   - 相似度阈值
   - 检索评测
-category: 技术文章
+category: RAG 与知识库检索
+domain: rag-retrieval
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI RAG 相似度阈值校准入门：别把示例里的 0.8 当成通用答案

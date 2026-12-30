@@ -4,12 +4,14 @@ description: 面向 Java / Spring Boot 开发者，讲清 Agent 并行调用多�
 date: 2026-10-18
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Spring AI
   - Tool Calling
   - CompletableFuture
-category: AI Agent
+category: 工具调用与执行边界
+domain: tool-calling-execution
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI Agent 并行工具结果合并入门：别让返回先后顺序改变最终结论

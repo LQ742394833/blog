@@ -7,7 +7,10 @@ tags:
   - Docker Model Runner
   - 本地大模型
   - OpenAI 兼容接口
-category: 技术文章
+category: Spring AI 核心与模型集成
+domain: spring-ai-core
+level: L1-入门
+articleType: guide
 ---
 
 # Spring AI + Docker Model Runner 入门：用 OpenAI 兼容接口运行本地大模型

@@ -4,13 +4,15 @@ description: 用任务级能力授权约束 Agent 可调用的工具、可操作
 date: 2026-08-10
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Tool Calling
   - Spring AI
   - Spring Security
   - 最小权限
-category: AI Agent
+category: 安全、权限与合规治理
+domain: security-governance
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI Agent 运行时能力授权入门：别让一次登录换来整场任务的全权限

@@ -9,7 +9,10 @@ tags:
   - PGvector
   - 向量数据库
   - 模型迁移
-category: 技术文章
+category: RAG 与知识库检索
+domain: rag-retrieval
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # Spring AI Embedding 模型迁移入门：用双索引切换避免知识库停机与召回错乱

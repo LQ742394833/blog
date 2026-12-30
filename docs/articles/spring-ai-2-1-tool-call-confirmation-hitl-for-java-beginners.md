@@ -9,7 +9,10 @@ tags:
   - Human-in-the-Loop
   - AI Agent
   - Java
-category: 技术文章
+category: 安全、权限与合规治理
+domain: security-governance
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI 2.1 人工确认入门：用 `requiresConfirmation`、`ToolCallConfirmationPolicy` 与 Session 持久化让工具审批扛住服务重启

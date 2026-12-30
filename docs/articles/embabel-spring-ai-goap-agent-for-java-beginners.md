@@ -9,7 +9,10 @@ tags:
   - GOAP
   - Spring Boot
   - Java
-category: 技术文章
+category: Agent 架构与编排
+domain: agent-architecture
+level: L2-实战
+articleType: practice
 ---
 
 # Embabel + Spring AI 入门：Spring 之父打造的 Java Agent 框架，用 GOAP 目标规划告别“全靠大模型瞎猜”

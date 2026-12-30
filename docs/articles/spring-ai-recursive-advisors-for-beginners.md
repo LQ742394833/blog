@@ -6,9 +6,12 @@ tags:
   - Spring AI
   - Advisor
   - Tool Calling
-  - Agent
+  - AI Agent
   - Spring Boot
-category: 技术文章
+category: Spring AI 核心与模型集成
+domain: spring-ai-core
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI Recursive Advisor 入门：为什么 AI 工具调用不能只靠模型自己循环

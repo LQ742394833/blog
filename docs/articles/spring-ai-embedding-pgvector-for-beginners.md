@@ -8,7 +8,10 @@ tags:
   - PGvector
   - Spring Boot
   - AI 工程化
-category: 技术文章
+category: RAG 与知识库检索
+domain: rag-retrieval
+level: L1-入门
+articleType: guide
 ---
 
 # Spring AI Embedding 与 PGvector 入门：让你的 Java 应用先学会相似度检索，再谈复杂 RAG

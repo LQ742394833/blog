@@ -190,3 +190,21 @@ spring:
 - [Spring AI Ollama Chat](https://docs.spring.io/spring-ai/reference/api/chat/ollama-chat.html)
 - [Ollama Documentation](https://docs.ollama.com/)
 - [Ollama OpenAI Compatibility](https://docs.ollama.com/openai)
+
+<!-- AUTO-ARTICLES:START -->
+
+## 专栏收录文章（共 4 篇）
+
+> 本清单由 `npm run docs:sync` 根据文章 Frontmatter 自动按深度分级生成，无需手工维护。
+
+### L1-入门（3 篇）
+
+- [Spring AI + Docker Model Runner 入门](/articles/spring-ai-docker-model-runner-for-beginners) `概念入门` · 2026-07-27
+- [Spring AI 对接 OpenAI 兼容模型服务入门](/articles/spring-ai-openai-compatible-services-for-beginners) `概念入门` · 2026-07-11
+- [Spring AI + Ollama 入门](/articles/spring-ai-ollama-for-beginners) `概念入门` · 2026-06-04
+
+### L2-实战（1 篇）
+
+- [Spring AI + DeepSeek 工程化入门](/articles/spring-ai-deepseek-engineering-for-beginners) `工程实战` · 2026-12-23
+
+<!-- AUTO-ARTICLES:END -->

@@ -8,7 +8,10 @@ tags:
   - Spring Boot
   - ChatClient
   - AI 工程化
-category: 技术文章
+category: Spring AI 核心与模型集成
+domain: spring-ai-core
+level: L1-入门
+articleType: guide
 ---
 
 # Spring AI Prompt Engineering Patterns 入门：把提示词从“临时字符串”变成可维护的工程资产

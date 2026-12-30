@@ -8,7 +8,10 @@ tags:
   - Spring Boot
   - 向量数据库
   - AI 工程化
-category: 技术文章
+category: RAG 与知识库检索
+domain: rag-retrieval
+level: L1-入门
+articleType: guide
 ---
 
 # Spring AI RAG 入门：让你的 Java AI 应用基于资料回答，而不是靠“猜”

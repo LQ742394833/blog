@@ -7,7 +7,10 @@ tags:
   - Spring Boot
   - Java
   - 架构设计
-category: 技术文章
+category: MCP 与 A2A 协议生态
+domain: mcp-a2a-protocols
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # MCP 2026 无会话架构入门：Spring Boot 服务如何告别 initialize 与 Mcp-Session-Id

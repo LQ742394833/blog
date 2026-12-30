@@ -4,12 +4,14 @@ description: 面向 Java 和 Spring Boot 初学者，介绍如何在重试、重
 date: 2026-08-21
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Spring AI
   - 并发控制
   - 幂等
-category: AI Agent
+category: 可观测性、评测与生产运维
+domain: observability-eval-ops
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI Agent 运行去重入门：别让一次用户请求启动两条任务

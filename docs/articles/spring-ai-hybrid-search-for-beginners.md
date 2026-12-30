@@ -8,7 +8,10 @@ tags:
   - RAG
   - PostgreSQL
   - pgvector
-category: 技术文章
+category: RAG 与知识库检索
+domain: rag-retrieval
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI 混合检索入门：别再只做向量召回，企业知识库还需要关键词命中

@@ -4,12 +4,14 @@ description: 面向 Java 与 Spring Boot 初学者，讲清高风险 Agent 工�
 date: 2026-11-06
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Spring AI
   - Tool Calling
   - 安全
-category: AI Agent
+category: 安全、权限与合规治理
+domain: security-governance
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI Agent 职责分离入门：别让同一个人发起、审批并执行高风险操作

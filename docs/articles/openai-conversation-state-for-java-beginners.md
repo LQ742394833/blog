@@ -8,7 +8,10 @@ tags:
   - Spring Boot
   - Spring AI
   - 会话状态
-category: 技术文章
+category: Spring AI 核心与模型集成
+domain: spring-ai-core
+level: L1-入门
+articleType: guide
 ---
 
 # OpenAI Conversation State 入门：别再手动拼整段聊天历史，先搞清 previous_response_id、Conversations API 和 Spring AI ChatMemory 的边界

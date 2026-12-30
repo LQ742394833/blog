@@ -7,7 +7,10 @@ tags:
   - RAG
   - AI 评测
   - LLM-as-a-Judge
-category: 技术文章
+category: RAG 与知识库检索
+domain: rag-retrieval
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI RAG 生成质量评测入门：相关不等于有依据，别用一个分数判断整条链路

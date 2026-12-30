@@ -4,12 +4,14 @@ description: 面向 Java 和 Spring Boot 开发者，讲清 Agent 事件流如�
 date: 2026-10-19
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Spring AI
   - 事件流
   - SSE
-category: AI Agent
+category: Agent 架构与编排
+domain: agent-architecture
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI Agent 事件流契约入门：别让前端把模型流片段当成业务状态

@@ -8,7 +8,10 @@ tags:
   - Spring Security
   - HTTP 安全
   - DNS 重绑定
-category: 技术文章
+category: MCP 与 A2A 协议生态
+domain: mcp-a2a-protocols
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # Spring AI MCP HTTP 入口安全入门：只绑定 localhost，为什么仍要校验 Origin 和 Host

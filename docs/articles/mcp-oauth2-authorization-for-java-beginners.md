@@ -8,7 +8,10 @@ tags:
   - 安全
   - Java
   - Spring Boot
-category: 技术文章
+category: MCP 与 A2A 协议生态
+domain: mcp-a2a-protocols
+level: L2-实战
+articleType: practice
 ---
 
 # MCP 授权入门：用 OAuth 2.1 把远程 MCP 服务器的调用管起来

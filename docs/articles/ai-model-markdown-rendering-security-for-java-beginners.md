@@ -8,7 +8,10 @@ tags:
   - Markdown
   - XSS
   - Vue
-category: 技术文章
+category: 安全、权限与合规治理
+domain: security-governance
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI 模型 Markdown 渲染安全入门：别把模型输出直接交给 v-html

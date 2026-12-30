@@ -8,7 +8,10 @@ tags:
   - Spring Boot
   - 向量检索
   - AI 工程化
-category: 技术文章
+category: RAG 与知识库检索
+domain: rag-retrieval
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI 高级 RAG 优化入门：为什么检索命中了，答案还是不对

@@ -4,12 +4,14 @@ description: 面向 Java 与 Spring Boot 开发者，讲清长任务 Agent 如�
 date: 2026-07-27
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Spring Boot
   - 状态机
   - 幂等性
-category: AI Agent
+category: Agent 架构与编排
+domain: agent-architecture
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI Agent 可恢复执行入门：用状态机、检查点和幂等键避免任务重跑

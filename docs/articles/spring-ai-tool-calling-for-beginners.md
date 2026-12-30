@@ -8,7 +8,10 @@ tags:
   - Function Calling
   - Spring Boot
   - AI 工程化
-category: 技术文章
+category: 工具调用与执行边界
+domain: tool-calling-execution
+level: L1-入门
+articleType: guide
 ---
 
 # Spring AI Tool Calling 入门：让你的 Java AI 应用真正会调用工具

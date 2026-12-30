@@ -7,8 +7,11 @@ tags:
   - Tool Calling
   - Spring Boot
   - Human in the Loop
-  - AI工程化
-category: 技术文章
+  - AI 工程化
+category: 安全、权限与合规治理
+domain: security-governance
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI 工具审批入门：别让 AI 直接执行高风险写操作

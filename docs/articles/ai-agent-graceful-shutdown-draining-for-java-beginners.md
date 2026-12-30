@@ -4,13 +4,15 @@ description: 面向 Java 与 Spring Boot 初学者，讲清 Agent 运行排空�
 date: 2026-11-12
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Spring AI
   - Spring Boot
   - Kubernetes
   - 优雅停机
-category: AI Agent
+category: 可观测性、评测与生产运维
+domain: observability-eval-ops
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI Agent 优雅停机入门：发布重启时，别把运行中的任务直接截断

@@ -4,12 +4,14 @@ description: 面向 Java / Spring Boot 初学者，介绍如何在工具边界�
 date: 2026-08-28
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Spring AI
   - Tool Calling
   - 故障注入
-category: AI Agent
+category: 可观测性、评测与生产运维
+domain: observability-eval-ops
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI Agent 故障注入测试入门：上线前主动演练超时、重复调用与结果未知

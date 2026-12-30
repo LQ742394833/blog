@@ -4,11 +4,13 @@ description: 面向 Java 与 Spring Boot 初学者，讲清 Agent Run 的并发�
 date: 2026-11-05
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Spring AI
   - Java
-category: AI Agent
+category: 可观测性、评测与生产运维
+domain: observability-eval-ops
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI Agent 运行准入控制入门：第一次模型调用前，先判断系统接不接得住

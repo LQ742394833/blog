@@ -4,13 +4,15 @@ description: 面向 Java 与 Spring Boot 开发者，讲清主管编排（Orches
 date: 2026-09-17
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Multi-Agent
   - Spring AI
   - Tool Calling
   - LangGraph
-category: AI Agent
+category: Agent 架构与编排
+domain: agent-architecture
+level: L2-实战
+articleType: practice
 ---
 
 # AI Agent 主管编排入门：别让多 Agent 协作退化成没有指挥的群聊

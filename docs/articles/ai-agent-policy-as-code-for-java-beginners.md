@@ -4,13 +4,15 @@ description: 面向 Java 与 Spring Boot 开发者，讲清如何把 Agent 工�
 date: 2026-11-16
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Tool Calling
   - Spring Boot
   - Spring Security
   - OPA
-category: AI Agent
+category: 安全、权限与合规治理
+domain: security-governance
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI Agent 策略即代码入门：别把工具授权规则散落在 Prompt 和 if-else 中

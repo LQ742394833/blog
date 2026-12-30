@@ -4,13 +4,15 @@ description: 面向 Java 与 Spring Boot 初学者，讲清 Agent 检查点的�
 date: 2026-11-09
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Spring AI
   - 安全
   - 检查点
   - 数据加密
-category: AI Agent
+category: 安全、权限与合规治理
+domain: security-governance
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI Agent 检查点敏感数据保护入门：任务能恢复，也别把秘密永久写进状态库

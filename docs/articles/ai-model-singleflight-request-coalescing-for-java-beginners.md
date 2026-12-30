@@ -8,7 +8,10 @@ tags:
   - Caffeine
   - Singleflight
   - 成本优化
-category: 技术文章
+category: 可观测性、评测与生产运维
+domain: observability-eval-ops
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI 模型请求合并入门：并发请求都一样时，别让每个线程都调用一次模型

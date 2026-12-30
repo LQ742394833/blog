@@ -8,7 +8,10 @@ tags:
   - Sampling
   - AI Agent
   - 安全治理
-category: 技术文章
+category: MCP 与 A2A 协议生态
+domain: mcp-a2a-protocols
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI MCP Sampling 入门：让服务端借用客户端模型，而不是自己保存模型密钥

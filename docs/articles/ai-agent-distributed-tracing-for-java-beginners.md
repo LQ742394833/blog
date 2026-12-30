@@ -4,12 +4,14 @@ description: 为 Spring Boot Agent 建立可检索的 Trace，把模型调用、
 date: 2026-08-23
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Spring AI
   - OpenTelemetry
   - 可观测性
-category: AI Agent
+category: 可观测性、评测与生产运维
+domain: observability-eval-ops
+level: L2-实战
+articleType: practice
 ---
 
 # AI Agent 分布式追踪入门：用 OpenTelemetry 串起模型、工具与异步任务

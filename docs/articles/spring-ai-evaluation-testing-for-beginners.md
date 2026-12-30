@@ -8,7 +8,10 @@ tags:
   - Spring Boot
   - RAG
   - 测试
-category: 技术文章
+category: 可观测性、评测与生产运维
+domain: observability-eval-ops
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI 评估测试入门：别让你的 Java AI 应用只会“看起来答对了”

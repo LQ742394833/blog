@@ -7,7 +7,10 @@ tags:
   - RAG
   - 查询路由
   - Java
-category: 技术文章
+category: RAG 与知识库检索
+domain: rag-retrieval
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI 查询路由入门：先判断问题，再决定是否检索

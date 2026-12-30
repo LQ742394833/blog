@@ -4,12 +4,14 @@ description: 面向 Java 与 Spring Boot 初学者，讲清如何识别 Agent �
 date: 2026-08-01
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Spring AI
   - Tool Calling
   - Agent Loop
-category: AI Agent
+category: Agent 架构与编排
+domain: agent-architecture
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI Agent 无进展循环检测入门：别只靠最大轮次阻止工具空转

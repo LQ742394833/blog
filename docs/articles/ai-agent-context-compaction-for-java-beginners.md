@@ -6,7 +6,10 @@ tags:
   - AI Agent
   - 上下文工程
   - Spring AI
-category: 技术文章
+category: Agent 架构与编排
+domain: agent-architecture
+level: L2-实战
+articleType: practice
 ---
 
 # AI Agent 上下文压缩入门：摘要不是删日志

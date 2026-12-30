@@ -9,7 +9,10 @@ tags:
   - Spring Boot
   - JSON Schema
   - Bean Validation
-category: 技术文章
+category: 工具调用与执行边界
+domain: tool-calling-execution
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI Agent 工具参数语义校验入门：JSON Schema 通过了，也不代表业务请求可以执行

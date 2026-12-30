@@ -4,12 +4,14 @@ description: 面向 Java 与 Spring Boot 开发者，讲清 Agent 项目的分�
 date: 2026-10-10
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Architecture
   - Spring Boot
   - Spring AI
-category: AI Agent
+category: Agent 架构与编排
+domain: agent-architecture
+level: L1-入门
+articleType: guide
 ---
 
 # AI Agent 代码组织入门：别把整个 Agent 写成一个 Service 类

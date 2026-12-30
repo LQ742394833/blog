@@ -7,8 +7,11 @@ tags:
   - Responses API
   - Spring Boot
   - Java
-  - AI工程化
-category: 技术文章
+  - AI 工程化
+category: Spring AI 核心与模型集成
+domain: spring-ai-core
+level: L1-入门
+articleType: guide
 ---
 
 # OpenAI Responses API 入门：为什么 2026 年做新的 Java AI 接口，不该再从 Chat Completions 开始

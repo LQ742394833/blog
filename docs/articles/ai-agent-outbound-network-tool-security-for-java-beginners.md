@@ -4,13 +4,15 @@ description: 面向 Java 和 Spring Boot 初学者，讲清 Agent 使用 HTTP、
 date: 2026-08-25
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Spring AI
   - Tool Calling
   - SSRF
   - 安全
-category: AI Agent
+category: 安全、权限与合规治理
+domain: security-governance
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI Agent 出站网络工具安全入门：别让模型把任意 URL 变成内网探测器

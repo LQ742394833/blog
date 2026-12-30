@@ -4,12 +4,14 @@ description: 面向 Java 与 Spring Boot 初学者，讲清 MCP 客户端注册�
 date: 2026-12-11
 tags:
   - AI Agent
-  - Agent
   - LLM
   - MCP
   - OAuth
   - Spring Boot
-category: AI Agent
+category: MCP 与 A2A 协议生态
+domain: mcp-a2a-protocols
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # MCP CIMD 客户端注册入门：DCR 退场后，用一个 HTTPS URL 连接多个授权服务器

@@ -8,7 +8,10 @@ tags:
   - Resilience4j
   - 限流
   - 重试
-category: 技术文章
+category: 可观测性、评测与生产运维
+domain: observability-eval-ops
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI 调用限流与重试入门：别让 429 和超时拖垮你的 Java AI 接口

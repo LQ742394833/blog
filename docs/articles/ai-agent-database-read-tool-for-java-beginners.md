@@ -4,12 +4,14 @@ description: 面向 Java 与 Spring Boot 开发者，讲清把数据库能力暴
 date: 2026-09-30
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Tool Calling
   - Spring AI
   - Security
-category: AI Agent
+category: 工具调用与执行边界
+domain: tool-calling-execution
+level: L2-实战
+articleType: practice
 ---
 
 # AI Agent 数据库工具入门：模型想查数，不等于能连生产库

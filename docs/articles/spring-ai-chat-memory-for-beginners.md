@@ -1,4 +1,4 @@
-﻿---
+---
 title: Spring AI 会话记忆入门：让你的聊天接口真正“记住上下文”
 description: 面向 Java 与 Spring Boot 初学者，系统讲清 Spring AI ChatMemory、conversationId、持久化存储与工程落地要点。
 date: 2026-05-22
@@ -6,8 +6,11 @@ tags:
   - Spring AI
   - ChatMemory
   - Spring Boot
-  - AI工程化
-category: 技术文章
+  - AI 工程化
+category: Agent 架构与编排
+domain: agent-architecture
+level: L1-入门
+articleType: guide
 ---
 
 # Spring AI 会话记忆入门：让你的聊天接口真正“记住上下文”

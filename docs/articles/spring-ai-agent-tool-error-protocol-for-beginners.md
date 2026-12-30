@@ -4,12 +4,14 @@ description: 面向 Java 与 Spring Boot 初学者，讲清 Agent 工具如何�
 date: 2026-07-30
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Spring AI
   - Tool Calling
   - MCP
-category: AI Agent
+category: 工具调用与执行边界
+domain: tool-calling-execution
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI Agent 工具错误协议入门：别让模型遇到失败只会盲目重试

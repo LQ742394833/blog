@@ -8,7 +8,10 @@ tags:
   - Tool Calling
   - Spring Security
   - AI 安全
-category: 技术文章
+category: 工具调用与执行边界
+domain: tool-calling-execution
+level: L1-入门
+articleType: guide
 ---
 
 # Spring AI ToolContext 入门：别让模型决定租户、用户与权限边界

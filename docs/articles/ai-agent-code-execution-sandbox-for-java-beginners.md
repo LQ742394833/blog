@@ -4,12 +4,14 @@ description: 以 Spring Boot 为例拆分代码生成与隔离执行，建立资
 date: 2026-09-10
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Spring AI
   - Tool Calling
   - 沙箱安全
-category: AI Agent
+category: 工具调用与执行边界
+domain: tool-calling-execution
+level: L2-实战
+articleType: practice
 ---
 
 # AI Agent 代码执行工具沙箱入门：别让模型生成的脚本直接跑在应用服务器

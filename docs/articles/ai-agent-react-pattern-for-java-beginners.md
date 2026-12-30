@@ -4,12 +4,14 @@ description: 面向 Java 与 Spring Boot 开发者，讲清 ReAct 的 Thought-Ac
 date: 2026-09-25
 tags:
   - AI Agent
-  - Agent
   - LLM
   - ReAct
   - Tool Calling
   - Spring AI
-category: AI Agent
+category: Agent 架构与编排
+domain: agent-architecture
+level: L1-入门
+articleType: guide
 ---
 
 # AI Agent ReAct 模式入门：模型怎样边想边做

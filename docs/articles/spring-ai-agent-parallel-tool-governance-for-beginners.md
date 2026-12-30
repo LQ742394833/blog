@@ -4,10 +4,13 @@ description: 面向 Java 开发者讲清 Agent 并发工具调用的边界、幂
 date: 2026-08-04
 tags:
   - Spring AI
-  - Agent
+  - AI Agent
   - Tool Calling
   - 工程化
-category: 技术文章
+category: 工具调用与执行边界
+domain: tool-calling-execution
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI Agent 并发工具调用治理入门：并行不是越多越快

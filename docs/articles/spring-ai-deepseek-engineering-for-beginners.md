@@ -10,7 +10,10 @@ tags:
   - Spring Boot
   - Java
   - Tool Calling
-category: 技术文章
+category: Spring AI 核心与模型集成
+domain: spring-ai-core
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI + DeepSeek 工程化入门：用 DeepSeek V4、Thinking 分级与硬盘缓存打造高性价比 Java AI 应用

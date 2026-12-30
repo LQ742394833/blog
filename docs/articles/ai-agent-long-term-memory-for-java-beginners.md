@@ -4,12 +4,14 @@ description: 面向 Java 与 Spring Boot 开发者，讲清 Agent 跨会话长�
 date: 2026-09-21
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Memory
   - Spring AI
   - Vector Store
-category: AI Agent
+category: Agent 架构与编排
+domain: agent-architecture
+level: L1-入门
+articleType: guide
 ---
 
 # AI Agent 长期记忆入门：会话结束后，什么值得记住

@@ -4,13 +4,15 @@ description: 面向 Java 与 Spring Boot 初学者，讲清同一 Agent 工具�
 date: 2026-12-01
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Spring AI
   - Tool Calling
   - Spring Cloud LoadBalancer
   - Resilience4j
-category: AI Agent
+category: 工具调用与执行边界
+domain: tool-calling-execution
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI Agent 工具实例路由入门：主备下游别让模型选，交给 Java 执行层

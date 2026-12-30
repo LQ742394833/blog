@@ -4,11 +4,13 @@ description: 面向 Java 与 Spring Boot 开发者，讲清 Agent 用户反馈�
 date: 2026-09-24
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Evaluation
   - Spring AI
-category: AI Agent
+category: 可观测性、评测与生产运维
+domain: observability-eval-ops
+level: L2-实战
+articleType: practice
 ---
 
 # AI Agent 反馈闭环入门：别让线上差评只躺在评论区

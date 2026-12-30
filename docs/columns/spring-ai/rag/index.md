@@ -173,3 +173,60 @@ Map.of(
 - RAG 文档切分策略。
 - RAG 常见问题：检索不到、答非所问、上下文太长。
 - 企业 RAG 的权限过滤和版本管理。
+
+<!-- AUTO-ARTICLES:START -->
+
+## 专栏收录文章（共 40 篇）
+
+> 本清单由 `npm run docs:sync` 根据文章 Frontmatter 自动按深度分级生成，无需手工维护。
+
+### L1-入门（7 篇）
+
+- [Spring AI 2.1 自带向量入门](/articles/spring-ai-own-embeddings-for-beginners) `概念入门` · 2026-12-03
+- [Spring AI 文本切分入门](/articles/spring-ai-text-splitting-for-beginners) `概念入门` · 2026-07-07
+- [Spring AI Metadata Filter 入门](/articles/spring-ai-metadata-filtering-for-beginners) `概念入门` · 2026-07-06
+- [Spring AI ETL 文档摄入管道入门](/articles/spring-ai-etl-pipeline-for-beginners) `概念入门` · 2026-07-01
+- [OpenAI File Search 入门](/articles/openai-file-search-for-java-beginners) `概念入门` · 2026-06-24
+- [Spring AI Embedding 与 PGvector 入门](/articles/spring-ai-embedding-pgvector-for-beginners) `概念入门` · 2026-06-10
+- [Spring AI RAG 入门](/articles/spring-ai-rag-for-beginners) `概念入门` · 2026-06-01
+
+### L2-实战（26 篇）
+
+- [Spring AI + Docling 文档解析入门](/articles/spring-ai-docling-document-parsing-for-beginners) `工程实战` · 2026-12-15
+- [Spring AI 多语言 RAG 入门](/articles/spring-ai-multilingual-rag-for-beginners) `工程实战` · 2026-11-23
+- [Spring AI RAG 元数据增强入门](/articles/spring-ai-rag-metadata-enrichment-for-beginners) `工程实战` · 2026-11-10
+- [Spring AI RAG 查询分解入门](/articles/spring-ai-rag-query-decomposition-for-beginners) `工程实战` · 2026-11-09
+- [Spring AI RAG 相似度阈值校准入门](/articles/spring-ai-rag-similarity-threshold-calibration-for-beginners) `工程实战` · 2026-11-08
+- [Spring AI RAG 上下文压缩入门](/articles/spring-ai-rag-contextual-compression-for-beginners) `工程实战` · 2026-11-06
+- [Spring AI RRF 检索融合入门](/articles/spring-ai-rrf-retrieval-fusion-for-beginners) `工程实战` · 2026-11-05
+- [Spring AI HyDE 检索入门](/articles/spring-ai-hyde-retrieval-for-beginners) `工程实战` · 2026-11-02
+- [Spring AI 父子分块检索入门](/articles/spring-ai-parent-child-retrieval-for-beginners) `工程实战` · 2026-10-20
+- [Spring AI 查询路由入门](/articles/spring-ai-query-routing-for-beginners) `工程实战` · 2026-10-19
+- [Spring AI 长上下文选型入门](/articles/spring-ai-long-context-vs-rag-for-beginners) `选型对比` · 2026-10-13
+- [Spring AI 多模态 RAG 入门](/articles/spring-ai-multimodal-rag-for-beginners) `工程实战` · 2026-10-12
+- [Spring AI Agentic RAG 入门](/articles/spring-ai-agentic-rag-for-beginners) `工程实战` · 2026-10-10
+- [Spring AI RAG 生成质量评测入门](/articles/spring-ai-rag-generation-evaluation-for-beginners) `工程实战` · 2026-09-14
+- [Spring AI 向量数据库选型实战](/articles/spring-ai-vector-store-comparison-pgvector-milvus-qdrant-weaviate-for-beginners) `选型对比` · 2026-09-12
+- [Spring AI RAG 检索结果去重入门](/articles/spring-ai-rag-result-deduplication-diversity-for-beginners) `工程实战` · 2026-09-10
+- [Spring AI + Testcontainers 向量检索集成测试入门](/articles/spring-ai-pgvector-testcontainers-integration-testing-for-beginners) `工程实战` · 2026-09-09
+- [Spring AI Embedding 批量生成与缓存入门](/articles/spring-ai-embedding-batch-cache-for-beginners) `工程实战` · 2026-08-28
+- [Spring AI RAG 检索评测入门](/articles/spring-ai-rag-retrieval-evaluation-for-beginners) `工程实战` · 2026-08-27
+- [Spring AI RAG 拒答与证据门禁入门](/articles/spring-ai-rag-abstention-evidence-gate-for-beginners) `工程实战` · 2026-08-19
+- [Spring AI RAG 引用溯源入门](/articles/spring-ai-rag-citations-for-beginners) `工程实战` · 2026-07-27
+- [Spring AI RAG 增量更新入门](/articles/spring-ai-rag-incremental-indexing-for-beginners) `工程实战` · 2026-07-25
+- [Spring AI 查询改写与多查询扩展入门](/articles/spring-ai-query-rewrite-and-expansion-for-beginners) `工程实战` · 2026-07-22
+- [Spring AI 混合检索入门](/articles/spring-ai-hybrid-search-for-beginners) `工程实战` · 2026-07-21
+- [Spring AI RAG 重排入门](/articles/spring-ai-rag-reranking-for-beginners) `工程实战` · 2026-07-04
+- [Spring AI 高级 RAG 优化入门](/articles/spring-ai-advanced-rag-for-beginners) `工程实战` · 2026-06-17
+
+### L3-进阶（7 篇）
+
+- [Spring AI RAG 检索延迟预算入门](/articles/spring-ai-rag-retrieval-latency-budget-for-beginners) `进阶治理` · 2026-11-11
+- [Spring AI GraphRAG 入门](/articles/spring-ai-graphrag-for-beginners) `进阶治理` · 2026-11-03
+- [Spring AI RAG 索引版本治理入门](/articles/spring-ai-rag-index-versioning-for-beginners) `进阶治理` · 2026-11-01
+- [Spring AI Embedding 量化降本入门](/articles/spring-ai-embedding-quantization-for-beginners) `进阶治理` · 2026-10-11
+- [Spring AI RAG 文档摄入隔离入门](/articles/spring-ai-rag-ingestion-quarantine-for-beginners) `进阶治理` · 2026-08-12
+- [Spring AI Embedding 模型迁移入门](/articles/spring-ai-embedding-model-migration-for-beginners) `进阶治理` · 2026-08-10
+- [Spring AI RAG 删除一致性入门](/articles/spring-ai-rag-deletion-consistency-for-beginners) `进阶治理` · 2026-08-10
+
+<!-- AUTO-ARTICLES:END -->

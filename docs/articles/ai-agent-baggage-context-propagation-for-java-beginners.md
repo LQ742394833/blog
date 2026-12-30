@@ -9,7 +9,10 @@ tags:
   - OpenTelemetry
   - 可观测性
   - 安全
-category: 技术文章
+category: 可观测性、评测与生产运维
+domain: observability-eval-ops
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI Agent Baggage 上下文传播入门：跨服务传递运行信息，别把秘密塞进请求头

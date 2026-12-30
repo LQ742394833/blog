@@ -4,12 +4,14 @@ description: 面向 Java 与 Spring Boot 初学者，讲清 A2A input-required �
 date: 2026-12-09
 tags:
   - AI Agent
-  - Agent
   - LLM
   - A2A
   - Spring Boot
   - 多轮交互
-category: AI Agent
+category: MCP 与 A2A 协议生态
+domain: mcp-a2a-protocols
+level: L2-实战
+articleType: practice
 ---
 
 # A2A 补充输入恢复入门：远端 Agent 追问后，怎样继续原任务而不是误开新任务

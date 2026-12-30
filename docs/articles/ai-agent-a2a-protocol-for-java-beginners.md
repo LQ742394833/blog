@@ -5,10 +5,12 @@ date: 2026-11-04
 tags:
   - A2A
   - AI Agent
-  - Agent
   - 协议
   - Java
-category: 技术文章
+category: MCP 与 A2A 协议生态
+domain: mcp-a2a-protocols
+level: L1-入门
+articleType: guide
 ---
 
 # A2A 协议入门：让你的 Java Agent 和别人的 Agent 说同一种语言

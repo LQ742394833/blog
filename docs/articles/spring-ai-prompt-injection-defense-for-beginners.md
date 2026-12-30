@@ -6,9 +6,12 @@ tags:
   - Spring AI
   - Prompt Injection
   - Spring Boot
-  - AI工程化
+  - AI 工程化
   - 安全
-category: 技术文章
+category: 安全、权限与合规治理
+domain: security-governance
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI 提示注入防护入门：别让外部内容带偏你的 Java AI 应用

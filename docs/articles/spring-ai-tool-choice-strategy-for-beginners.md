@@ -8,7 +8,10 @@ tags:
   - AI Agent
   - Java
   - 安全
-category: 技术文章
+category: 工具调用与执行边界
+domain: tool-calling-execution
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI 工具选择策略入门：让模型该调用时调用，不该调用时停下

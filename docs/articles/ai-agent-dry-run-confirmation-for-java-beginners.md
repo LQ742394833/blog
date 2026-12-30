@@ -4,12 +4,14 @@ description: 面向 Java 与 Spring Boot 初学者，讲清 Agent 调用写工�
 date: 2026-10-10
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Spring AI
   - Tool Calling
   - 安全
-category: AI Agent
+category: 安全、权限与合规治理
+domain: security-governance
+level: L2-实战
+articleType: practice
 ---
 
 # AI Agent 高风险工具预演入门：审批前先看清真实影响

@@ -147,3 +147,53 @@ double score = cosineSimilarity(left, right);
 - 多模态模型在截图分析中的实践。
 - 向量模型替换为什么需要重新向量化。
 - AI 模型调用成本如何评估。
+
+<!-- AUTO-ARTICLES:START -->
+
+## 专栏收录文章（共 33 篇）
+
+> 本清单由 `npm run docs:sync` 根据文章 Frontmatter 自动按深度分级生成，无需手工维护。
+
+### L1-入门（22 篇）
+
+- [Spring AI 2.1 模型结束原因入门](/articles/spring-ai-finish-reason-governance-for-beginners) `概念入门` · 2026-12-04
+- [Spring AI 2.1 DecisionModel 入门](/articles/spring-ai-decision-model-for-beginners) `概念入门` · 2026-11-19
+- [Spring AI 2.1 Message Parts 入门](/articles/spring-ai-message-parts-for-beginners) `概念入门` · 2026-10-30
+- [Spring AI + Docker Model Runner 入门](/articles/spring-ai-docker-model-runner-for-beginners) `概念入门` · 2026-07-27
+- [OpenAI 推理模型入门](/articles/openai-reasoning-models-for-java-beginners) `概念入门` · 2026-07-18
+- [Spring AI 2.0 升级入门](/articles/spring-ai-2-upgrade-for-beginners) `概念入门` · 2026-07-14
+- [Spring AI 语音合成入门](/articles/spring-ai-text-to-speech-for-beginners) `概念入门` · 2026-07-13
+- [OpenAI Conversation State 入门](/articles/openai-conversation-state-for-java-beginners) `概念入门` · 2026-07-12
+- [Spring AI 对接 OpenAI 兼容模型服务入门](/articles/spring-ai-openai-compatible-services-for-beginners) `概念入门` · 2026-07-11
+- [Spring AI 图像生成入门](/articles/spring-ai-image-generation-for-beginners) `概念入门` · 2026-07-09
+- [Spring AI 音频转写入门](/articles/spring-ai-audio-transcription-for-beginners) `概念入门` · 2026-07-08
+- [OpenAI Realtime API 入门](/articles/openai-realtime-api-for-java-beginners) `概念入门` · 2026-06-29
+- [OpenAI Web Search 入门](/articles/openai-web-search-for-java-beginners) `概念入门` · 2026-06-28
+- [OpenAI Background mode 入门](/articles/openai-background-mode-for-java-beginners) `概念入门` · 2026-06-23
+- [OpenAI Responses API 入门](/articles/openai-responses-api-for-java-beginners) `概念入门` · 2026-06-22
+- [Spring AI Prompt Engineering Patterns 入门](/articles/spring-ai-prompt-engineering-patterns-for-beginners) `概念入门` · 2026-06-15
+- [Spring AI 上下文工程入门](/articles/spring-ai-context-engineering-for-beginners) `概念入门` · 2026-06-12
+- [Spring AI 多模态入门](/articles/spring-ai-multimodal-for-beginners) `概念入门` · 2026-06-09
+- [Spring AI ChatClient 流式输出入门](/articles/spring-ai-streaming-for-beginners) `概念入门` · 2026-06-08
+- [Spring AI + Ollama 入门](/articles/spring-ai-ollama-for-beginners) `概念入门` · 2026-06-04
+- [Spring AI Advisor 入门](/articles/spring-ai-advisors-for-beginners) `概念入门` · 2026-06-03
+- [Spring AI 结构化输出入门](/articles/spring-ai-structured-output-for-beginners) `概念入门` · 2026-05-25
+
+### L2-实战（10 篇）
+
+- [Gemini Interactions API + Spring Boot 入门](/articles/gemini-interactions-api-spring-boot-for-java-beginners) `工程实战` · 2026-12-29
+- [Spring AI + DeepSeek 工程化入门](/articles/spring-ai-deepseek-engineering-for-beginners) `工程实战` · 2026-12-23
+- [Spring AI + Google GenAI 工程化入门](/articles/spring-ai-google-genai-gemini-engineering-for-beginners) `工程实战` · 2026-12-21
+- [Spring AI 结构化输出自纠错入门](/articles/spring-ai-structured-output-validation-self-correction-for-beginners) `工程实战` · 2026-10-27
+- [OpenAI Webhook + Spring Boot 入门](/articles/openai-webhooks-spring-boot-for-beginners) `工程实战` · 2026-10-12
+- [Spring AI 多租户模型路由与配额隔离入门](/articles/spring-ai-multi-tenant-model-routing-quota-for-beginners) `工程实战` · 2026-08-23
+- [Spring AI 流式响应工程化入门](/articles/spring-ai-sse-backpressure-reconnect-for-java-beginners) `工程实战` · 2026-07-28
+- [Spring AI Provider-Native Structured Output 入门：别再只靠提示词赌 JSON 结果](/articles/spring-ai-provider-native-structured-output-for-beginners) `工程实战` · 2026-07-05
+- [Spring AI Recursive Advisor 入门](/articles/spring-ai-recursive-advisors-for-beginners) `工程实战` · 2026-07-02
+- [Spring AI 多模型路由入门](/articles/spring-ai-model-routing-for-beginners) `工程实战` · 2026-06-09
+
+### L3-进阶（1 篇）
+
+- [Spring AI 结构化输出 Schema 演进入门](/articles/spring-ai-structured-output-schema-evolution-for-beginners) `进阶治理` · 2026-08-13
+
+<!-- AUTO-ARTICLES:END -->

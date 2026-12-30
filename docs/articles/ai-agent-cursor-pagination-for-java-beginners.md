@@ -4,13 +4,15 @@ description: 面向 Java / Spring Boot 开发者，讲解如何用游标契约�
 date: 2026-09-14
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Tool Calling
   - Spring AI
   - MCP
   - 分页
-category: AI Agent
+category: 工具调用与执行边界
+domain: tool-calling-execution
+level: L2-实战
+articleType: practice
 ---
 
 # AI Agent 分页工具遍历入门：别让模型只看第一页就下结论

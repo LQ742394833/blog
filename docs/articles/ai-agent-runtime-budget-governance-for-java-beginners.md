@@ -4,12 +4,14 @@ description: 用统一的时间、Token、工具次数预算约束 Agent 运行�
 date: 2026-08-18
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Spring AI
   - Tool Calling
   - 成本治理
-category: AI Agent
+category: 可观测性、评测与生产运维
+domain: observability-eval-ops
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI Agent 运行时预算治理入门：别让最后一次调用耗尽整条任务

@@ -7,8 +7,11 @@ tags:
   - ChatMemory
   - Spring Boot
   - JDBC
-  - AI工程化
-category: 技术文章
+  - AI 工程化
+category: Agent 架构与编排
+domain: agent-architecture
+level: L1-入门
+articleType: guide
 ---
 
 # Spring AI 持久化会话记忆入门：别让你的聊天接口一重启就“失忆”

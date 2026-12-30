@@ -8,7 +8,10 @@ tags:
   - Embedding
   - 多语言检索
   - 向量数据库
-category: 技术文章
+category: RAG 与知识库检索
+domain: rag-retrieval
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI 多语言 RAG 入门：中文知识库遇到英文问题，别先假设向量模型都懂

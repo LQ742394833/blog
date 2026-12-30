@@ -4,12 +4,14 @@ description: 面向 Java 与 Spring Boot 开发者，讲清 Agent 服务上多�
 date: 2026-10-07
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Deployment
   - Spring Boot
   - Spring AI
-category: AI Agent
+category: 可观测性、评测与生产运维
+domain: observability-eval-ops
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI Agent 水平扩展入门：从单机 Demo 到多实例部署

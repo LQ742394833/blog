@@ -6,8 +6,11 @@ tags:
   - Spring AI
   - Multimodal
   - Spring Boot
-  - AI工程化
-category: 技术文章
+  - AI 工程化
+category: Spring AI 核心与模型集成
+domain: spring-ai-core
+level: L1-入门
+articleType: guide
 ---
 
 # Spring AI 多模态入门：让你的 Java 应用先“看懂图片”，再谈复杂 AI 场景

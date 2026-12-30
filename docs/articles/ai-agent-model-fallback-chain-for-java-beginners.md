@@ -4,11 +4,13 @@ description: 面向 Java 与 Spring Boot 开发者，讲清重试、熔断与降
 date: 2026-09-29
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Fallback
   - Spring AI
-category: AI Agent
+category: Agent 架构与编排
+domain: agent-architecture
+level: L2-实战
+articleType: practice
 ---
 
 # AI Agent 模型降级链入门：主模型挂了，你的 Agent 怎么办

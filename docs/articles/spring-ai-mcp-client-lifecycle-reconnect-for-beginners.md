@@ -7,7 +7,10 @@ tags:
   - MCP
   - Java
   - 可靠性
-category: 技术文章
+category: MCP 与 A2A 协议生态
+domain: mcp-a2a-protocols
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI MCP 客户端连接生命周期入门：别把一次断线当成一次业务失败

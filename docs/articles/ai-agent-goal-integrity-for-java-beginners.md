@@ -4,13 +4,15 @@ description: 面向 Java 与 Spring Boot 初学者，讲清如何用可信任务
 date: 2026-11-01
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Spring AI
   - Tool Calling
   - MCP
   - Agent 安全
-category: AI Agent
+category: 安全、权限与合规治理
+domain: security-governance
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI Agent 目标完整性入门：别让工具结果偷偷改写任务范围

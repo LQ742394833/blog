@@ -7,8 +7,11 @@ tags:
   - Spring Boot
   - 升级迁移
   - Tool Calling
-  - AI工程化
-category: 技术文章
+  - AI 工程化
+category: Spring AI 核心与模型集成
+domain: spring-ai-core
+level: L1-入门
+articleType: guide
 ---
 
 # Spring AI 2.0 升级入门：从 1.x 迁到 2.0.x 前，先把 Boot 版本、Starter 改名和 OpenAI 边界看清楚

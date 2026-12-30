@@ -8,7 +8,10 @@ tags:
   - 模型路由
   - 成本治理
   - Java
-category: 技术文章
+category: Spring AI 核心与模型集成
+domain: spring-ai-core
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI 多租户模型路由与配额隔离入门：别让一个租户拖垮所有 AI 请求

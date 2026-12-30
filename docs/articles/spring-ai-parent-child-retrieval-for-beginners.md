@@ -7,7 +7,10 @@ tags:
   - RAG
   - 向量检索
   - 文档分块
-category: 技术文章
+category: RAG 与知识库检索
+domain: rag-retrieval
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI 父子分块检索入门：小块负责命中，大块负责回答

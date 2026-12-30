@@ -8,7 +8,10 @@ tags:
   - 文档安全
   - Prompt Injection
   - Java
-category: 技术文章
+category: RAG 与知识库检索
+domain: rag-retrieval
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # Spring AI RAG 文档摄入隔离入门：别让刚上传的文件直接进入生产知识库

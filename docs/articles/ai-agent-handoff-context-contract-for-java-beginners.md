@@ -4,12 +4,14 @@ description: 面向 Java 与 Spring Boot 初学者，讲清多 Agent 交接时�
 date: 2026-08-03
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Multi-Agent
   - Context Engineering
   - Spring Boot
-category: AI Agent
+category: Agent 架构与编排
+domain: agent-architecture
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI Agent 上下文交接入门：多 Agent 协作别把整段会话层层转发

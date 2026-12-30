@@ -7,8 +7,11 @@ tags:
   - Web Search
   - Java
   - Spring Boot
-  - AI工程化
-category: 技术文章
+  - AI 工程化
+category: Spring AI 核心与模型集成
+domain: spring-ai-core
+level: L1-入门
+articleType: guide
 ---
 
 # OpenAI Web Search 入门：让 Java AI 应用在需要最新信息时再联网

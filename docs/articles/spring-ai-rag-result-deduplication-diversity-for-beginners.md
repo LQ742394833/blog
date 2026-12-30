@@ -7,7 +7,10 @@ tags:
   - RAG
   - 检索去重
   - DocumentPostProcessor
-category: 技术文章
+category: RAG 与知识库检索
+domain: rag-retrieval
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI RAG 检索结果去重入门：别让同一份文档的相邻切片挤满 Top-K

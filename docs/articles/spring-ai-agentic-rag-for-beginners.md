@@ -6,9 +6,12 @@ tags:
   - Spring AI
   - RAG
   - Tool Calling
-  - Agent
+  - AI Agent
   - Java
-category: 技术文章
+category: RAG 与知识库检索
+domain: rag-retrieval
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI Agentic RAG 入门：把检索变成工具，让模型自己决定查不查、查什么

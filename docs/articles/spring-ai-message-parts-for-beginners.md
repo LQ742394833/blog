@@ -8,7 +8,10 @@ tags:
   - Tool Calling
   - 多模态
   - Java
-category: 技术文章
+category: Spring AI 核心与模型集成
+domain: spring-ai-core
+level: L1-入门
+articleType: guide
 ---
 
 # Spring AI 2.1 Message Parts 入门：别把推理、工具调用和多模态内容压成一个字符串

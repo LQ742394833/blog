@@ -10,7 +10,10 @@ tags:
   - Spring AI
   - Java
   - Deep Research
-category: 技术文章
+category: Spring AI 核心与模型集成
+domain: spring-ai-core
+level: L2-实战
+articleType: practice
 ---
 
 # Gemini Interactions API + Spring Boot 入门：用服务端状态、后台长任务与 Deep Research 构建新一代 Java AI 接口

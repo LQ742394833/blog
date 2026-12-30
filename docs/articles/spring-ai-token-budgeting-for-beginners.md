@@ -8,7 +8,10 @@ tags:
   - 上下文窗口
   - 成本治理
   - Spring Boot
-category: 技术文章
+category: 可观测性、评测与生产运维
+domain: observability-eval-ops
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI Token 预算治理入门：别让上下文越堆越多，最后把成本和延迟一起拉爆

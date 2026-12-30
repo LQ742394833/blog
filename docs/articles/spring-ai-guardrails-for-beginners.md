@@ -6,7 +6,10 @@ tags:
   - Spring AI
   - Guardrails
   - AI 安全
-category: 技术文章
+category: 安全、权限与合规治理
+domain: security-governance
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI Guardrails 入门：在模型调用前后建立可测试的安全护栏

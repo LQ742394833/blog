@@ -8,7 +8,10 @@ tags:
   - 元数据增强
   - 向量检索
   - Java
-category: 技术文章
+category: RAG 与知识库检索
+domain: rag-retrieval
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI RAG 元数据增强入门：给切片补上关键词和上下文，再决定它怎样参与检索

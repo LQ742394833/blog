@@ -7,7 +7,10 @@ tags:
   - Ollama
   - Spring Boot
   - 本地大模型
-category: 技术文章
+category: Spring AI 核心与模型集成
+domain: spring-ai-core
+level: L1-入门
+articleType: guide
 ---
 
 # Spring AI + Ollama 入门：让你的 Java 应用先跑通本地大模型

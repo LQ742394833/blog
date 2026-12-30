@@ -4,12 +4,14 @@ description: 面向 Java 与 Spring Boot 开发者，讲清 Agent 持久化状�
 date: 2026-10-27
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Spring AI
   - LangGraph
   - 状态迁移
-category: AI Agent
+category: Agent 架构与编排
+domain: agent-architecture
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI Agent 运行状态版本迁移入门：新版本发布后，旧任务还能安全恢复吗

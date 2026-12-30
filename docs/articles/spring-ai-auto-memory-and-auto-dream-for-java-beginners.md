@@ -4,7 +4,6 @@ description: 面向有 Java 与 Spring Boot 基础的开发者，系统拆解 sp
 date: 2026-12-29
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Spring AI
   - Spring Boot
@@ -12,7 +11,10 @@ tags:
   - AutoMemory
   - AutoDream
   - Java
-category: AI Agent
+category: Agent 架构与编排
+domain: agent-architecture
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI Agent 长期记忆与后台整理入门：用 `AutoMemoryToolsAdvisor` 与 `AutoDreamAdvisor` 让智能体跨会话记笔记、自动梳理记忆冲突

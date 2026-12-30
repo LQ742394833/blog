@@ -8,7 +8,10 @@ tags:
   - Java
   - Spring Boot
   - 上下文工程
-category: 技术文章
+category: MCP 与 A2A 协议生态
+domain: mcp-a2a-protocols
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI MCP Resources 入门：把业务资料交给模型，而不是做成可执行工具

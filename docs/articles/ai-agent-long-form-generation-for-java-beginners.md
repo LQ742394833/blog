@@ -4,12 +4,14 @@ description: 面向 Java 与 Spring Boot 开发者，讲清长报告生成的三
 date: 2026-10-11
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Workflow
   - Spring AI
   - Planning
-category: AI Agent
+category: Agent 架构与编排
+domain: agent-architecture
+level: L2-实战
+articleType: practice
 ---
 
 # AI Agent 长报告生成入门：大纲先行、分段撰写、逐段过关

@@ -8,7 +8,10 @@ tags:
   - Tool Calling
   - 上下文工程
   - AI 安全
-category: 技术文章
+category: 工具调用与执行边界
+domain: tool-calling-execution
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI Agent 工具输出治理入门：别让一份大 JSON 撑爆上下文

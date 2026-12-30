@@ -4,11 +4,13 @@ description: 以 Spring Boot 为例拆分模型调用、工具执行与数据库
 date: 2026-09-09
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Spring AI
   - 事务管理
-category: AI Agent
+category: Agent 架构与编排
+domain: agent-architecture
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI Agent 事务边界入门：别把模型循环包进一个长事务

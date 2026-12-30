@@ -8,7 +8,10 @@ tags:
   - RAG
   - Java
   - 向量数据库
-category: 技术文章
+category: RAG 与知识库检索
+domain: rag-retrieval
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI 多模态 RAG 入门：让知识库看懂截图、图表和表格图片

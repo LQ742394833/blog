@@ -8,7 +8,10 @@ tags:
   - Token 预算
   - Tool Calling
   - Java
-category: 技术文章
+category: Agent 架构与编排
+domain: agent-architecture
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI 2.1 会话压缩入门：按完整轮次和 Token 预算裁剪，别截断工具调用链

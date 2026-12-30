@@ -8,7 +8,10 @@ tags:
   - Token
   - 成本治理
   - Java
-category: 技术文章
+category: 可观测性、评测与生产运维
+domain: observability-eval-ops
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI 多步调用成本计量入门：别只记录 Agent 最后一次模型请求

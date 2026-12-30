@@ -4,11 +4,13 @@ description: 用不可变运行快照记录 Agent 依赖的模型、提示词、
 date: 2026-09-03
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Spring AI
   - 可观测性
-category: AI Agent
+category: 可观测性、评测与生产运维
+domain: observability-eval-ops
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI Agent 可复现运行入门：给模型、提示词和工具绑定一份配置快照

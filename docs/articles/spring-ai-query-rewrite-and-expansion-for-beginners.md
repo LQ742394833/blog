@@ -8,7 +8,10 @@ tags:
   - Query Rewrite
   - Query Expansion
   - Java
-category: 技术文章
+category: RAG 与知识库检索
+domain: rag-retrieval
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI 查询改写与多查询扩展入门：别让用户一换说法，RAG 就开始答偏

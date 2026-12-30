@@ -8,7 +8,10 @@ tags:
   - Prompt Caching
   - 成本优化
   - Java
-category: 技术文章
+category: 可观测性、评测与生产运维
+domain: observability-eval-ops
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI 语义缓存入门：问题只换个说法，为什么还要再付一次模型费

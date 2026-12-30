@@ -8,7 +8,10 @@ tags:
   - Responses API
   - Spring Boot
   - Java
-category: 技术文章
+category: Spring AI 核心与模型集成
+domain: spring-ai-core
+level: L1-入门
+articleType: guide
 ---
 
 # OpenAI 推理模型入门：Java / Spring Boot 应用何时该用 reasoning，何时不该用

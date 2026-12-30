@@ -4,13 +4,15 @@ description: 面向有 Java 与 Spring Boot 基础的开发者，讲清如何使
 date: 2026-12-18
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Google ADK
   - Spring AI
   - Multi-Agent
   - Workflow
-category: AI Agent
+category: Agent 架构与编排
+domain: agent-architecture
+level: L2-实战
+articleType: practice
 ---
 
 # Google ADK for Java + Spring AI 入门：用确定性工作流 Agent 编排可控的 Java 多智能体

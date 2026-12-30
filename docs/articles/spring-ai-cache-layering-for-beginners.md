@@ -8,7 +8,10 @@ tags:
   - Prompt Caching
   - 语义缓存
   - Java
-category: 技术文章
+category: 可观测性、评测与生产运维
+domain: observability-eval-ops
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI 缓存分层入门：别把 Prompt Caching、语义缓存和业务结果缓存混成一层

@@ -4,12 +4,14 @@ description: 面向 Java 与 Spring Boot 开发者，讲清模型漂移的来源
 date: 2026-11-04
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Evaluation
   - Observability
   - Spring AI
-category: AI Agent
+category: 可观测性、评测与生产运维
+domain: observability-eval-ops
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI Agent 模型漂移监控入门：供应商悄悄升级了模型，你怎么第一个知道

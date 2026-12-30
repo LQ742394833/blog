@@ -4,13 +4,15 @@ description: 面向 Java 与 Spring Boot 初学者，讲清 Agent 先读后写�
 date: 2026-08-04
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Tool Calling
   - Spring AI
   - Spring Boot
   - 乐观锁
-category: AI Agent
+category: 工具调用与执行边界
+domain: tool-calling-execution
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI Agent 过期事实防护入门：别让旧工具结果驱动新写操作

@@ -8,7 +8,10 @@ tags:
   - RAG
   - Spring Boot
   - 向量数据库
-category: 技术文章
+category: RAG 与知识库检索
+domain: rag-retrieval
+level: L1-入门
+articleType: guide
 ---
 
 # Spring AI ETL 文档摄入管道入门：先把知识喂对，再谈 RAG 回答质量

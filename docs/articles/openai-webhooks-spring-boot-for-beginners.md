@@ -8,7 +8,10 @@ tags:
   - Spring Boot
   - 异步任务
   - 安全
-category: 技术文章
+category: Spring AI 核心与模型集成
+domain: spring-ai-core
+level: L2-实战
+articleType: practice
 ---
 
 # OpenAI Webhook + Spring Boot 入门：异步任务完成后，怎样安全地接住回调

@@ -4,7 +4,6 @@ description: 面向有 Java 与 Spring Boot 基础的开发者，系统拆解 ma
 date: 2026-12-27
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Spring AI
   - Spring Boot
@@ -12,7 +11,10 @@ tags:
   - Tool Calling
   - Agent Sandbox
   - 沙箱安全
-category: AI Agent
+category: 工具调用与执行边界
+domain: tool-calling-execution
+level: L2-实战
+articleType: practice
 ---
 
 # Agent Sandbox + Spring AI 入门：用统一 `Sandbox` 接口打通本地、Docker 与 E2B MicroVM 隔离执行

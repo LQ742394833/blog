@@ -4,13 +4,15 @@ description: 面向有 Java 与 Spring Boot 基础的开发者，讲清 Plan-and
 date: 2026-12-14
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Planning
   - Plan-and-Execute
   - Spring AI
   - Tool Calling
-category: AI Agent
+category: Agent 架构与编排
+domain: agent-architecture
+level: L1-入门
+articleType: guide
 ---
 
 # AI Agent Plan-and-Execute 入门：别让每一步推理都背着全量历史，用规划与执行分离控住长任务

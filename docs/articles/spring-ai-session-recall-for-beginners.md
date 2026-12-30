@@ -7,7 +7,10 @@ tags:
   - 会话记忆
   - AI Agent
   - Spring Boot
-category: 技术文章
+category: Agent 架构与编排
+domain: agent-architecture
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI 2.1 会话召回入门：历史消息被压缩后，让模型按关键词自己找回来

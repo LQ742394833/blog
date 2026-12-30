@@ -9,7 +9,10 @@ tags:
   - SSE
   - Spring Boot
   - 协议工程化
-category: 技术文章
+category: MCP 与 A2A 协议生态
+domain: mcp-a2a-protocols
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI + AG-UI 协议入门：别再手写五花八门的 SSE 格式，用标准事件流打通 Java Agent 与前端界面

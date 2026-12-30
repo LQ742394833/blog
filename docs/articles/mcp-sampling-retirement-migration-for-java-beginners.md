@@ -4,12 +4,14 @@ description: 面向 Java 与 Spring Boot 初学者，讲清 MCP Sampling 弃用�
 date: 2026-12-10
 tags:
   - AI Agent
-  - Agent
   - LLM
   - MCP
   - Spring AI
   - Sampling
-category: AI Agent
+category: MCP 与 A2A 协议生态
+domain: mcp-a2a-protocols
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # MCP Sampling 退场迁移入门：从客户端代调用模型，改为 Server 直连模型

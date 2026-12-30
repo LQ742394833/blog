@@ -4,12 +4,14 @@ description: 面向 Java 与 Spring Boot 开发者，讲清 AI 网关的职责�
 date: 2026-10-05
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Architecture
   - Spring AI
   - Security
-category: AI Agent
+category: Agent 架构与编排
+domain: agent-architecture
+level: L2-实战
+articleType: practice
 ---
 
 # AI 网关入门：模型调用该不该收口成一层

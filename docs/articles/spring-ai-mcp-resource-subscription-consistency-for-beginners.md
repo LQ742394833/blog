@@ -4,11 +4,13 @@ description: 面向 Java 与 Spring Boot 初学者，讲清 MCP Resource 更新�
 date: 2026-12-08
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Spring AI
   - MCP
-category: AI Agent
+category: MCP 与 A2A 协议生态
+domain: mcp-a2a-protocols
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # Spring AI MCP 资源订阅一致性入门：收到 updated 通知，不等于已经拿到最新内容

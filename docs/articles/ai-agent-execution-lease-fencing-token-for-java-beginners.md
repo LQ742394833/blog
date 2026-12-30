@@ -4,11 +4,13 @@ description: 面向 Java 与 Spring Boot 开发者，讲清多实例 Agent 如�
 date: 2026-08-18
 tags:
   - AI Agent
-  - Agent
   - Spring Boot
   - 并发控制
   - 分布式系统
-category: 技术文章
+category: Agent 架构与编排
+domain: agent-architecture
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI Agent 执行租约与围栏令牌入门：别让旧执行器继续写业务

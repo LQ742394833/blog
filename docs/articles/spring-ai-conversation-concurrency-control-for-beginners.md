@@ -8,7 +8,10 @@ tags:
   - 并发控制
   - Spring Boot
   - 乐观锁
-category: 技术文章
+category: Agent 架构与编排
+domain: agent-architecture
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # Spring AI 会话并发控制入门：别让同一会话的两次提问串乱记忆

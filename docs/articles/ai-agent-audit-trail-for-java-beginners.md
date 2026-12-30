@@ -9,7 +9,10 @@ tags:
   - 审计日志
   - 可观测性
   - AI 治理
-category: 技术文章
+category: 安全、权限与合规治理
+domain: security-governance
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI Agent 审计日志入门：别把链路追踪当成业务证据

@@ -8,7 +8,10 @@ tags:
   - HyDE
   - 向量检索
   - Java
-category: 技术文章
+category: RAG 与知识库检索
+domain: rag-retrieval
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI HyDE 检索入门：先生成一份“假文档”，再去真实知识库找答案

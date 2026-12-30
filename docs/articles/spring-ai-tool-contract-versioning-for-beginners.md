@@ -8,7 +8,10 @@ tags:
   - AI Agent
   - JSON Schema
   - 版本治理
-category: 技术文章
+category: 工具调用与执行边界
+domain: tool-calling-execution
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # Spring AI 工具契约版本治理入门：参数改名时，别让旧任务调用新接口

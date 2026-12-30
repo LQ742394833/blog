@@ -4,12 +4,14 @@ description: 面向 Java 与 Spring Boot 初学者，讲清 MCP Elicitation 的 
 date: 2026-11-20
 tags:
   - AI Agent
-  - Agent
   - LLM
   - MCP
   - Spring AI
   - Elicitation
-category: AI Agent
+category: MCP 与 A2A 协议生态
+domain: mcp-a2a-protocols
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # MCP Elicitation 敏感信息通道入门：补业务字段走表单，密码和 Token 必须离开 Agent

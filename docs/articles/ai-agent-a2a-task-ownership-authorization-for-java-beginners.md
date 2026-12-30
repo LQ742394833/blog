@@ -4,12 +4,14 @@ description: 面向 Java 与 Spring Boot 初学者，讲清 A2A taskId、context
 date: 2026-12-07
 tags:
   - AI Agent
-  - Agent
   - LLM
   - A2A
   - Spring Boot
   - 访问控制
-category: AI Agent
+category: MCP 与 A2A 协议生态
+domain: mcp-a2a-protocols
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # A2A 任务访问授权入门：拿到 taskId，不等于能查看、取消和订阅任务

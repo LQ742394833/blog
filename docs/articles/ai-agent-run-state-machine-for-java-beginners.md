@@ -4,12 +4,14 @@ description: 面向 Java 与 Spring Boot 初学者，讲清 Agent 运行生命�
 date: 2026-11-21
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Spring AI
   - 状态机
   - 并发控制
-category: AI Agent
+category: Agent 架构与编排
+domain: agent-architecture
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI Agent 运行状态机入门：任务取消后，别让异步回调把它重新跑起来

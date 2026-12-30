@@ -8,7 +8,10 @@ tags:
   - 隐私保护
   - LLM
   - Java
-category: 技术文章
+category: 安全、权限与合规治理
+domain: security-governance
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # Spring AI 敏感数据最小化入门：别把整份用户资料都发给模型

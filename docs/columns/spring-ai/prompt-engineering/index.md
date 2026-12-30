@@ -166,3 +166,36 @@ Prompt 不是写完就结束，需要评测。
 - Prompt 注入是什么，Java 后端如何防护。
 - Few-shot 在分类任务中的使用。
 - Prompt 版本管理和评测集设计。
+
+<!-- AUTO-ARTICLES:START -->
+
+## 专栏收录文章（共 16 篇）
+
+> 本清单由 `npm run docs:sync` 根据文章 Frontmatter 自动按深度分级生成，无需手工维护。
+
+### L1-入门（4 篇）
+
+- [OpenAI Prompt Caching 入门](/articles/openai-prompt-caching-for-java-beginners) `概念入门` · 2026-06-25
+- [Spring AI Prompt Engineering Patterns 入门](/articles/spring-ai-prompt-engineering-patterns-for-beginners) `概念入门` · 2026-06-15
+- [Spring AI 上下文工程入门](/articles/spring-ai-context-engineering-for-beginners) `概念入门` · 2026-06-12
+- [Spring AI 结构化输出入门](/articles/spring-ai-structured-output-for-beginners) `概念入门` · 2026-05-25
+
+### L2-实战（9 篇）
+
+- [Spring AI + Anthropic Claude 工程化入门](/articles/spring-ai-anthropic-prompt-caching-thinking-citations-for-beginners) `工程实战` · 2026-12-20
+- [Spring AI 结构化输出自纠错入门](/articles/spring-ai-structured-output-validation-self-correction-for-beginners) `工程实战` · 2026-10-27
+- [Spring AI 语义缓存入门](/articles/spring-ai-semantic-cache-for-beginners) `工程实战` · 2026-09-17
+- [Spring AI MCP Prompts 入门](/articles/spring-ai-mcp-prompts-for-java-beginners) `工程实战` · 2026-08-21
+- [Spring AI Prompt 版本治理入门](/articles/spring-ai-prompt-versioning-and-canary-release-for-beginners) `工程实战` · 2026-08-07
+- [Spring AI 缓存分层入门](/articles/spring-ai-cache-layering-for-beginners) `工程实战` · 2026-07-24
+- [Spring AI 结构化输出、Tool Calling 与 MCP 选型入门](/articles/spring-ai-structured-output-vs-tool-calling-vs-mcp-for-beginners) `选型对比` · 2026-07-23
+- [Spring AI Provider-Native Structured Output 入门：别再只靠提示词赌 JSON 结果](/articles/spring-ai-provider-native-structured-output-for-beginners) `工程实战` · 2026-07-05
+- [Spring AI 提示注入防护入门](/articles/spring-ai-prompt-injection-defense-for-beginners) `工程实战` · 2026-05-28
+
+### L3-进阶（3 篇）
+
+- [AI Agent 系统提示词泄露防护入门](/articles/ai-agent-system-prompt-leakage-defense-for-java-beginners) `进阶治理` · 2026-11-18
+- [Spring AI 结构化输出 Schema 演进入门](/articles/spring-ai-structured-output-schema-evolution-for-beginners) `进阶治理` · 2026-08-13
+- [Spring AI RAG 文档摄入隔离入门](/articles/spring-ai-rag-ingestion-quarantine-for-beginners) `进阶治理` · 2026-08-12
+
+<!-- AUTO-ARTICLES:END -->

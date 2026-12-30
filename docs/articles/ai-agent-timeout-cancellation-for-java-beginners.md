@@ -4,11 +4,13 @@ description: 面向 Java 与 Spring Boot 开发者，讲清 Agent 为什么需�
 date: 2026-07-28
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Spring AI
   - 超时治理
-category: AI Agent
+category: Agent 架构与编排
+domain: agent-architecture
+level: L2-实战
+articleType: practice
 ---
 
 # AI Agent 超时与取消入门：给每次运行设置截止时间和资源边界

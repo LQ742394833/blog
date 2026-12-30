@@ -4,12 +4,14 @@ description: 面向 Java 与 Spring Boot 开发者，讲清 Agent 代码的四�
 date: 2026-10-08
 tags:
   - AI Agent
-  - Agent
   - Testing
   - JUnit
   - Spring AI
   - Tool Calling
-category: AI Agent
+category: 可观测性、评测与生产运维
+domain: observability-eval-ops
+level: L2-实战
+articleType: practice
 ---
 
 # AI Agent 单元测试入门：把模型从测试里拿掉

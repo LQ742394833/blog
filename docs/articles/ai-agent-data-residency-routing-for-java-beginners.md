@@ -4,12 +4,14 @@ description: 用 Spring AI 多 ChatClient 与 ToolContext，把同一次 Agent �
 date: 2026-11-27
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Spring AI
   - Tool Calling
   - 数据安全
-category: AI Agent
+category: 安全、权限与合规治理
+domain: security-governance
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI Agent 数据驻留路由入门：模型、工具和记忆别跨错区域

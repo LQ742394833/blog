@@ -6,8 +6,11 @@ tags:
   - Spring AI
   - MCP
   - Spring Boot
-  - AI工程化
-category: 技术文章
+  - AI 工程化
+category: MCP 与 A2A 协议生态
+domain: mcp-a2a-protocols
+level: L1-入门
+articleType: guide
 ---
 
 # Spring AI MCP 入门：让你的 Java AI 应用安全接入外部工具

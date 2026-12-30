@@ -8,7 +8,10 @@ tags:
   - 延迟预算
   - 超时治理
   - Java
-category: 技术文章
+category: RAG 与知识库检索
+domain: rag-retrieval
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # Spring AI RAG 检索延迟预算入门：向量库变慢时，别让模型绕过证据作答

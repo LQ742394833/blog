@@ -7,8 +7,11 @@ tags:
   - Moderation
   - Spring Boot
   - Java
-  - AI安全
-category: 技术文章
+  - AI 安全
+category: 安全、权限与合规治理
+domain: security-governance
+level: L1-入门
+articleType: guide
 ---
 
 # Spring AI 内容审核入门：别把“不安全输出”全丢给模型自己判断

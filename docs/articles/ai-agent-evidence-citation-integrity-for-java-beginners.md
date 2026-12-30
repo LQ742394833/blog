@@ -4,12 +4,14 @@ description: 面向 Java 与 Spring Boot 开发者，讲清如何把 Agent 最�
 date: 2026-11-17
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Spring AI
   - Tool Calling
   - MCP
-category: AI Agent
+category: 安全、权限与合规治理
+domain: security-governance
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI Agent 证据链入门：有引用不等于结论有依据

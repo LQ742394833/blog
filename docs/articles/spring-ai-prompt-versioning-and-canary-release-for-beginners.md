@@ -7,7 +7,10 @@ tags:
   - Prompt 工程
   - 灰度发布
   - AI 工程治理
-category: 技术文章
+category: 可观测性、评测与生产运维
+domain: observability-eval-ops
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI Prompt 版本治理入门：像发布代码一样灰度、评测与回滚提示词

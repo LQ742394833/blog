@@ -8,7 +8,10 @@ tags:
   - 流式输出
   - SSE
   - Spring Boot
-category: 技术文章
+category: Spring AI 核心与模型集成
+domain: spring-ai-core
+level: L1-入门
+articleType: guide
 ---
 
 # Spring AI ChatClient 流式输出入门：让你的 Java AI 接口先实时返回，再谈复杂 Agent

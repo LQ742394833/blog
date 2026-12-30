@@ -4,12 +4,14 @@ description: 通过 MCP 初始化、协议版本和能力协商，为 Spring Boo
 date: 2026-10-15
 tags:
   - AI Agent
-  - Agent
   - LLM
   - MCP
   - Spring AI
   - Tool Calling
-category: AI Agent
+category: MCP 与 A2A 协议生态
+domain: mcp-a2a-protocols
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # Spring AI MCP 能力协商入门：别让 Agent 把“能连上”误当成“能安全调用”

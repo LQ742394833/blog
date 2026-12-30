@@ -8,7 +8,10 @@ tags:
   - Java
   - Spring Boot
   - WebSocket
-category: 技术文章
+category: Spring AI 核心与模型集成
+domain: spring-ai-core
+level: L1-入门
+articleType: guide
 ---
 
 # OpenAI Realtime API 入门：让 Java / Spring Boot 应用做出低延迟 AI 实时会话

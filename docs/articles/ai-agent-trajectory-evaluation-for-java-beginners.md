@@ -4,12 +4,14 @@ description: 用可记录、可断言的 Agent 轨迹测试工具顺序、参数
 date: 2026-08-10
 tags:
   - AI Agent
-  - Agent
   - LLM
   - 轨迹评估
   - Tool Calling
   - Spring AI
-category: AI Agent
+category: 可观测性、评测与生产运维
+domain: observability-eval-ops
+level: L2-实战
+articleType: practice
 ---
 
 # AI Agent 轨迹评估入门：别只看最终答案，要检查每一步工具调用

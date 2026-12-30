@@ -8,7 +8,10 @@ tags:
   - Spring Boot
   - 尾延迟
   - Hedged Requests
-category: 技术文章
+category: 可观测性、评测与生产运维
+domain: observability-eval-ops
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI 模型请求对冲入门：P99 变慢时，别一开始就同时发两份请求

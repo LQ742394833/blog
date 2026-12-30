@@ -5,9 +5,12 @@ date: 2026-09-03
 tags:
   - Spring AI
   - MCP
-  - Agent
+  - AI Agent
   - 工程化
-category: 技术文章
+category: MCP 与 A2A 协议生态
+domain: mcp-a2a-protocols
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI MCP Progress 入门：让长时间工具调用可见、可控

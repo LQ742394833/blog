@@ -8,7 +8,10 @@ tags:
   - Transcription
   - Java
   - Spring Boot
-category: 技术文章
+category: Spring AI 核心与模型集成
+domain: spring-ai-core
+level: L1-入门
+articleType: guide
 ---
 
 # Spring AI 音频转写入门：让 Java / Spring Boot 应用先听懂语音，再谈语音助手

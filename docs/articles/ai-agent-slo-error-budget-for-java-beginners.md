@@ -8,7 +8,10 @@ tags:
   - Spring AI
   - 可观测性
   - 工程治理
-category: 技术文章
+category: 可观测性、评测与生产运维
+domain: observability-eval-ops
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI Agent SLO 与错误预算入门：别只盯 200，让模型服务可衡量、可发布

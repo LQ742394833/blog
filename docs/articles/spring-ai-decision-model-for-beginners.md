@@ -8,7 +8,10 @@ tags:
   - AI 工程化
   - 分类
   - 人工复核
-category: 技术文章
+category: Spring AI 核心与模型集成
+domain: spring-ai-core
+level: L1-入门
+articleType: guide
 ---
 
 # Spring AI 2.1 DecisionModel 入门：分类和打分别再绕一圈 ChatClient

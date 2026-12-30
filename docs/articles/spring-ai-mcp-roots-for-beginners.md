@@ -7,7 +7,10 @@ tags:
   - MCP
   - AI 安全
   - Java
-category: 技术文章
+category: MCP 与 A2A 协议生态
+domain: mcp-a2a-protocols
+level: L1-入门
+articleType: guide
 ---
 
 # Spring AI MCP Roots 入门：用客户端根目录约束文件访问边界

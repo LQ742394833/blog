@@ -4,12 +4,14 @@ description: 面向 Java 与 Spring Boot 初学者，讲清 A2A Agent Card 的�
 date: 2026-12-05
 tags:
   - AI Agent
-  - Agent
   - LLM
   - A2A
   - Spring Boot
   - Agent Card
-category: AI Agent
+category: MCP 与 A2A 协议生态
+domain: mcp-a2a-protocols
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI Agent A2A 卡片信任入门：发现了远端 Agent，不等于可以立刻委托

@@ -4,11 +4,13 @@ description: 面向 Java 与 Spring Boot 开发者，讲清评测分数的两个
 date: 2026-10-09
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Evaluation
   - Data Analysis
-category: AI Agent
+category: 可观测性、评测与生产运维
+domain: observability-eval-ops
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI Agent 评测统计入门：20 条样本跑出的 87 分，别急着当真

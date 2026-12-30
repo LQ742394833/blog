@@ -4,11 +4,13 @@ description: 面向 Java 开发者讲清工具返回内容为什么不可信，�
 date: 2026-08-29
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Spring AI
   - Tool Calling
-category: AI Agent
+category: 安全、权限与合规治理
+domain: security-governance
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI Agent 工具输出隔离入门：别让外部数据伪装成下一条指令

@@ -4,13 +4,15 @@ description: 面向 Java / Spring Boot 开发者，讲解针对 Agent 非确定�
 date: 2026-09-12
 tags:
   - AI Agent
-  - Agent
   - LLM
   - 测试
   - 断言
   - Tool Calling
   - Spring AI
-category: AI Agent
+category: 可观测性、评测与生产运维
+domain: observability-eval-ops
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI Agent 非确定性断言入门：模型输出每次都不一样，你拿什么做自动化回归？

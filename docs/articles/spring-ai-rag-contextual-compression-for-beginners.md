@@ -8,7 +8,10 @@ tags:
   - 上下文压缩
   - DocumentPostProcessor
   - Java
-category: 技术文章
+category: RAG 与知识库检索
+domain: rag-retrieval
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI RAG 上下文压缩入门：召回 20 段，不等于全都塞给模型

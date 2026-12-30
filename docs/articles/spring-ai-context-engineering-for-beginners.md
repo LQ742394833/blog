@@ -8,7 +8,10 @@ tags:
   - Prompt Engineering
   - Spring Boot
   - AI 工程化
-category: 技术文章
+category: Spring AI 核心与模型集成
+domain: spring-ai-core
+level: L1-入门
+articleType: guide
 ---
 
 # Spring AI 上下文工程入门：别只会堆 Prompt，要先把信息送对地方

@@ -8,7 +8,10 @@ tags:
   - AI 评测
   - Spring Boot
   - Java
-category: 技术文章
+category: RAG 与知识库检索
+domain: rag-retrieval
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI RAG 检索评测入门：用 Recall@K、MRR 和 nDCG 告别“感觉搜得还行”

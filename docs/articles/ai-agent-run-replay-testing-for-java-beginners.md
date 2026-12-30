@@ -4,13 +4,15 @@ description: 面向 Java 开发者讲清如何记录 Agent 的可回放证据，
 date: 2026-08-31
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Spring AI
   - Tool Calling
   - 可观测性
   - 测试
-category: AI Agent
+category: 可观测性、评测与生产运维
+domain: observability-eval-ops
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI Agent 运行回放测试入门：线上异常别靠重跑真实工具来复现

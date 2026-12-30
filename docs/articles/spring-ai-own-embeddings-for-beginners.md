@@ -8,7 +8,10 @@ tags:
   - VectorStore
   - RAG
   - Java
-category: 技术文章
+category: RAG 与知识库检索
+domain: rag-retrieval
+level: L1-入门
+articleType: guide
 ---
 
 # Spring AI 2.1 自带向量入门：已有 Embedding 时，别再让 VectorStore 重算一遍

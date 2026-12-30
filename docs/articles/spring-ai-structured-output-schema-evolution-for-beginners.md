@@ -8,7 +8,10 @@ tags:
   - JSON Schema
   - Java
   - 契约治理
-category: 技术文章
+category: Spring AI 核心与模型集成
+domain: spring-ai-core
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # Spring AI 结构化输出 Schema 演进入门：DTO 改字段时别让新旧任务一起崩

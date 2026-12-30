@@ -8,7 +8,10 @@ tags:
   - AI Agent
   - Spring Boot
   - 可观测性
-category: 技术文章
+category: 工具调用与执行边界
+domain: tool-calling-execution
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI Tool Calling 结果契约入门：别把内部异常原样喂给模型

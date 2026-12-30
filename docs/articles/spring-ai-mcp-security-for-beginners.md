@@ -7,8 +7,11 @@ tags:
   - MCP
   - 安全
   - Spring Boot
-  - AI工程化
-category: 技术文章
+  - AI 工程化
+category: MCP 与 A2A 协议生态
+domain: mcp-a2a-protocols
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI MCP 安全入门：别把文件系统和数据库工具直接裸露给模型

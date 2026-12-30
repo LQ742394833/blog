@@ -4,11 +4,13 @@ description: 用可持久化状态、恢复令牌和人工决策记录，设计�
 date: 2026-09-02
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Spring AI
   - Human-in-the-loop
-category: AI Agent
+category: Agent 架构与编排
+domain: agent-architecture
+level: L2-实战
+articleType: practice
 ---
 
 # AI Agent 暂停与恢复入门：把人工接管变成显式状态

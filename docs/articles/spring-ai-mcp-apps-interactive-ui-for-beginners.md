@@ -4,14 +4,16 @@ description: 面向有 Java 与 Spring Boot 基础的开发者，系统拆解 MC
 date: 2026-12-20
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Spring AI
   - MCP
   - MCP Apps
   - Spring Boot
   - Tool Calling
-category: AI Agent
+category: MCP 与 A2A 协议生态
+domain: mcp-a2a-protocols
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI + MCP Apps 入门：别让 Agent 只吐纯文本，用 `ui://` 资源与 `MetaProvider` 在聊天窗口里嵌出安全可交互的业务界面

@@ -8,7 +8,10 @@ tags:
   - Spring Boot
   - Java
   - 成本优化
-category: 技术文章
+category: 可观测性、评测与生产运维
+domain: observability-eval-ops
+level: L1-入门
+articleType: guide
 ---
 
 # OpenAI Batch API 入门：让 Java AI 离线任务更便宜、更稳、更适合批量处理

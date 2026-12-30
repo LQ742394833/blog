@@ -7,8 +7,11 @@ tags:
   - Prompt Caching
   - Spring Boot
   - Java
-  - AI工程化
-category: 技术文章
+  - AI 工程化
+category: 可观测性、评测与生产运维
+domain: observability-eval-ops
+level: L1-入门
+articleType: guide
 ---
 
 # OpenAI Prompt Caching 入门：别只会堆 Prompt，先把 Java AI 接口的延迟和成本降下来

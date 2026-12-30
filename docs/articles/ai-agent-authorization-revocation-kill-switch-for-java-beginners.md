@@ -4,13 +4,15 @@ description: 面向 Java 与 Spring Boot 初学者，讲清长时间 Agent 运�
 date: 2026-11-08
 tags:
   - AI Agent
-  - Agent
   - LLM
   - Spring AI
   - Spring Security
   - Tool Calling
   - 安全
-category: AI Agent
+category: 安全、权限与合规治理
+domain: security-governance
+level: L3-进阶
+articleType: deep-dive
 ---
 
 # AI Agent 授权撤销与紧急停止入门：任务已经获批，出事后怎样立刻踩刹车

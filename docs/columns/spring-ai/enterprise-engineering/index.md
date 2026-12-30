@@ -206,3 +206,99 @@ AI 应用要关注普通接口之外的指标：
 - AI 接口如何做缓存、限流和降级。
 - 大模型调用成本如何统计和优化。
 - AI 应用安全清单：Key、Prompt、权限、日志。
+
+<!-- AUTO-ARTICLES:START -->
+
+## 专栏收录文章（共 79 篇）
+
+> 本清单由 `npm run docs:sync` 根据文章 Frontmatter 自动按深度分级生成，无需手工维护。
+
+### L1-入门（4 篇）
+
+- [OpenAI Flex Processing 入门](/articles/openai-flex-processing-for-java-beginners) `概念入门` · 2026-07-16
+- [Spring AI 内容审核入门](/articles/spring-ai-moderation-for-beginners) `概念入门` · 2026-07-03
+- [OpenAI Prompt Caching 入门](/articles/openai-prompt-caching-for-java-beginners) `概念入门` · 2026-06-25
+- [OpenAI Batch API 入门](/articles/openai-batch-api-for-java-beginners) `概念入门` · 2026-06-22
+
+### L2-实战（25 篇）
+
+- [Spring AI 2.1 人工确认入门](/articles/spring-ai-2-1-tool-call-confirmation-hitl-for-java-beginners) `工程实战` · 2026-12-30
+- [Agent Bench + Agent Judge 入门](/articles/agent-bench-and-agent-judge-for-java-beginners) `工程实战` · 2026-12-28
+- [Spring AI + Langfuse 工程化入门](/articles/spring-ai-langfuse-opentelemetry-observability-for-beginners) `工程实战` · 2026-12-25
+- [Spring AI + Anthropic Claude 工程化入门](/articles/spring-ai-anthropic-prompt-caching-thinking-citations-for-beginners) `工程实战` · 2026-12-20
+- [Spring AI 多步调用成本计量入门](/articles/spring-ai-cumulative-usage-for-tool-calling-for-beginners) `工程实战` · 2026-10-29
+- [Spring AI Evaluator 入门](/articles/spring-ai-evaluator-ci-quality-gate-for-beginners) `工程实战` · 2026-10-15
+- [AI Agent 高风险工具预演入门](/articles/ai-agent-dry-run-confirmation-for-java-beginners) `工程实战` · 2026-10-10
+- [AI Agent 单元测试入门](/articles/ai-agent-unit-testing-strategy-for-java-beginners) `工程实战` · 2026-10-08
+- [AI Agent 文件工具入门](/articles/ai-agent-file-tool-security-for-java-beginners) `工程实战` · 2026-10-06
+- [AI Agent 输入预算入门](/articles/ai-agent-input-budget-for-java-beginners) `工程实战` · 2026-09-28
+- [AI Agent 反馈闭环入门](/articles/ai-agent-feedback-loop-for-java-beginners) `工程实战` · 2026-09-24
+- [Spring AI 语义缓存入门](/articles/spring-ai-semantic-cache-for-beginners) `工程实战` · 2026-09-17
+- [Spring AI Guardrails 入门](/articles/spring-ai-guardrails-for-beginners) `工程实战` · 2026-09-08
+- [Spring AI 评测集版本治理入门](/articles/spring-ai-evaluation-dataset-versioning-for-beginners) `工程实战` · 2026-09-01
+- [AI Agent 分布式追踪入门](/articles/ai-agent-distributed-tracing-for-java-beginners) `工程实战` · 2026-08-23
+- [AI Agent 轨迹评估入门](/articles/ai-agent-trajectory-evaluation-for-java-beginners) `工程实战` · 2026-08-10
+- [Spring AI Prompt 版本治理入门](/articles/spring-ai-prompt-versioning-and-canary-release-for-beginners) `工程实战` · 2026-08-07
+- [Spring AI 缓存分层入门](/articles/spring-ai-cache-layering-for-beginners) `工程实战` · 2026-07-24
+- [Spring AI 工具审批入门](/articles/spring-ai-tool-approval-for-beginners) `工程实战` · 2026-07-20
+- [OpenAI Evals 过渡期入门](/articles/openai-evals-transition-for-java-beginners) `工程实战` · 2026-06-27
+- [Spring AI Token 预算治理入门](/articles/spring-ai-token-budgeting-for-beginners) `工程实战` · 2026-06-16
+- [Spring AI 调用限流与重试入门](/articles/spring-ai-rate-limit-and-retry-for-beginners) `工程实战` · 2026-06-14
+- [Spring AI 评估测试入门](/articles/spring-ai-evaluation-testing-for-beginners) `工程实战` · 2026-06-02
+- [Spring AI 提示注入防护入门](/articles/spring-ai-prompt-injection-defense-for-beginners) `工程实战` · 2026-05-28
+- [Spring AI 可观测性与成本治理入门](/articles/spring-ai-observability-cost-governance-for-beginners) `工程实战` · 2026-05-27
+
+### L3-进阶（50 篇）
+
+- [AI Agent 会话污点追踪入门](/articles/ai-agent-session-taint-tracking-for-java-beginners) `进阶治理` · 2026-12-06
+- [AI Agent 恢复前工具契约复核入门](/articles/ai-agent-resume-tool-contract-revalidation-for-java-beginners) `进阶治理` · 2026-12-04
+- [AI Agent 物料清单入门](/articles/ai-agent-bill-of-materials-for-java-beginners) `进阶治理` · 2026-12-03
+- [AI Agent 多人审批聚合入门](/articles/ai-agent-quorum-approval-gate-for-java-beginners) `进阶治理` · 2026-12-02
+- [AI Agent 授权决策缓存失效入门](/articles/ai-agent-authorization-decision-cache-invalidation-for-java-beginners) `进阶治理` · 2026-11-30
+- [AI Agent 数据驻留路由入门](/articles/ai-agent-data-residency-routing-for-java-beginners) `进阶治理` · 2026-11-27
+- [AI 模型请求合并入门](/articles/ai-model-singleflight-request-coalescing-for-java-beginners) `进阶治理` · 2026-11-24
+- [AI Agent 重试放大治理入门](/articles/ai-agent-retry-amplification-control-for-java-beginners) `进阶治理` · 2026-11-23
+- [AI Agent 工具描述投毒入门](/articles/ai-agent-tool-metadata-poisoning-for-java-beginners) `进阶治理` · 2026-11-20
+- [AI Agent 记忆召回授权入门](/articles/ai-agent-memory-retrieval-authorization-for-java-beginners) `进阶治理` · 2026-11-18
+- [AI Agent 系统提示词泄露防护入门](/articles/ai-agent-system-prompt-leakage-defense-for-java-beginners) `进阶治理` · 2026-11-18
+- [AI Agent 证据链入门](/articles/ai-agent-evidence-citation-integrity-for-java-beginners) `进阶治理` · 2026-11-17
+- [AI Agent 策略即代码入门](/articles/ai-agent-policy-as-code-for-java-beginners) `进阶治理` · 2026-11-16
+- [AI 模型 Markdown 渲染安全入门](/articles/ai-model-markdown-rendering-security-for-java-beginners) `进阶治理` · 2026-11-14
+- [AI 模型请求对冲入门](/articles/ai-model-hedged-requests-tail-latency-for-java-beginners) `进阶治理` · 2026-11-13
+- [AI Agent Baggage 上下文传播入门](/articles/ai-agent-baggage-context-propagation-for-java-beginners) `进阶治理` · 2026-11-12
+- [AI Agent 优雅停机入门](/articles/ai-agent-graceful-shutdown-draining-for-java-beginners) `进阶治理` · 2026-11-12
+- [AI Agent 轨迹采样入门](/articles/ai-agent-trace-tail-sampling-for-java-beginners) `进阶治理` · 2026-11-11
+- [AI Agent 会话越权防护入门](/articles/ai-agent-conversation-ownership-authorization-for-java-beginners) `进阶治理` · 2026-11-10
+- [AI Agent 检查点敏感数据保护入门](/articles/ai-agent-checkpoint-sensitive-data-protection-for-java-beginners) `进阶治理` · 2026-11-09
+- [AI Agent 授权撤销与紧急停止入门](/articles/ai-agent-authorization-revocation-kill-switch-for-java-beginners) `进阶治理` · 2026-11-08
+- [AI Agent 防篡改审计入门](/articles/ai-agent-tamper-evident-audit-log-for-java-beginners) `进阶治理` · 2026-11-07
+- [AI Agent 职责分离入门](/articles/ai-agent-separation-of-duties-for-java-beginners) `进阶治理` · 2026-11-06
+- [AI Agent 运行准入控制入门](/articles/ai-agent-run-admission-control-for-java-beginners) `进阶治理` · 2026-11-05
+- [AI Agent 模型漂移监控入门](/articles/ai-agent-model-drift-monitoring-for-java-beginners) `进阶治理` · 2026-11-04
+- [AI Agent 目标完整性入门](/articles/ai-agent-goal-integrity-for-java-beginners) `进阶治理` · 2026-11-01
+- [AI Agent 工具凭据隔离入门](/articles/ai-agent-tool-credential-isolation-for-java-beginners) `进阶治理` · 2026-10-31
+- [AI Agent 工具目录缓存入门](/articles/ai-agent-tool-catalog-cache-drift-for-java-beginners) `进阶治理` · 2026-10-17
+- [AI Agent SLO 与错误预算入门](/articles/ai-agent-slo-error-budget-for-java-beginners) `进阶治理` · 2026-10-10
+- [AI Agent 评测统计入门](/articles/ai-agent-eval-statistics-for-java-beginners) `进阶治理` · 2026-10-09
+- [AI Agent 水平扩展入门](/articles/ai-agent-horizontal-scaling-for-java-beginners) `进阶治理` · 2026-10-07
+- [AI Agent 数据保留与删除入门](/articles/ai-agent-data-retention-deletion-for-java-beginners) `进阶治理` · 2026-10-03
+- [AI Agent 模型裁判入门](/articles/ai-agent-llm-as-judge-calibration-for-java-beginners) `进阶治理` · 2026-09-27
+- [AI Agent 非确定性断言入门](/articles/ai-agent-non-deterministic-assertion-for-java-beginners) `进阶治理` · 2026-09-12
+- [AI Agent 可复现运行入门](/articles/ai-agent-run-reproducibility-snapshot-for-java-beginners) `进阶治理` · 2026-09-03
+- [AI Agent 审批有效期入门](/articles/ai-agent-approval-expiration-binding-for-java-beginners) `进阶治理` · 2026-09-01
+- [AI Agent 运行回放测试入门](/articles/ai-agent-run-replay-testing-for-java-beginners) `进阶治理` · 2026-08-31
+- [AI Agent 工具输出隔离入门](/articles/ai-agent-untrusted-tool-output-isolation-for-java-beginners) `进阶治理` · 2026-08-29
+- [AI Agent 故障注入测试入门](/articles/ai-agent-fault-injection-testing-for-java-beginners) `进阶治理` · 2026-08-28
+- [AI Agent 任务优先级与公平调度入门](/articles/ai-agent-priority-fair-scheduling-for-java-beginners) `进阶治理` · 2026-08-26
+- [AI Agent 出站网络工具安全入门](/articles/ai-agent-outbound-network-tool-security-for-java-beginners) `进阶治理` · 2026-08-25
+- [AI Agent 生产发布门禁入门](/articles/ai-agent-production-release-gates-for-java-beginners) `进阶治理` · 2026-08-24
+- [AI Agent 运行去重入门](/articles/ai-agent-run-deduplication-for-java-beginners) `进阶治理` · 2026-08-21
+- [AI Agent 运行时预算治理入门](/articles/ai-agent-runtime-budget-governance-for-java-beginners) `进阶治理` · 2026-08-18
+- [AI Agent 死信队列入门](/articles/ai-agent-dead-letter-queue-for-java-beginners) `进阶治理` · 2026-08-11
+- [Spring AI 敏感数据最小化入门](/articles/spring-ai-sensitive-data-minimization-for-beginners) `进阶治理` · 2026-08-11
+- [AI Agent 运行时能力授权入门](/articles/ai-agent-runtime-capability-authorization-for-java-beginners) `进阶治理` · 2026-08-10
+- [AI Agent 审计日志入门](/articles/ai-agent-audit-trail-for-java-beginners) `进阶治理` · 2026-08-05
+- [Spring AI RAG 权限隔离入门](/articles/spring-ai-rag-authorization-isolation-for-beginners) `进阶治理` · 2026-08-03
+- [Spring AI 记忆投毒防护入门](/articles/spring-ai-memory-poisoning-defense-for-beginners) `进阶治理` · 2026-07-30
+
+<!-- AUTO-ARTICLES:END -->

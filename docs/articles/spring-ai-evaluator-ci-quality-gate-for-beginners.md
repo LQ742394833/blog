@@ -7,7 +7,10 @@ tags:
   - RAG
   - 评测
   - CI
-category: 技术文章
+category: 可观测性、评测与生产运维
+domain: observability-eval-ops
+level: L2-实战
+articleType: practice
 ---
 
 # Spring AI Evaluator 入门：把 RAG 质量门禁接进 CI

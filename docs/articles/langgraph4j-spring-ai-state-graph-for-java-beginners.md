@@ -4,13 +4,15 @@ description: 面向 Java 与 Spring Boot 开发者，讲清 LangGraph4j 的 Stat
 date: 2026-12-12
 tags:
   - AI Agent
-  - Agent
   - LLM
   - LangGraph
   - LangGraph4j
   - Spring AI
   - 工作流编排
-category: AI Agent
+category: Agent 架构与编排
+domain: agent-architecture
+level: L2-实战
+articleType: practice
 ---
 
 # LangGraph4j + Spring AI 入门：用有向状态图编排可控的 Java AI Agent
