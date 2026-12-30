@@ -1,6 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img" aria-label="LLCode logo">
-  <rect width="96" height="96" rx="18" fill="#111827"/>
-  <path d="M24 24h10v38h24v10H24V24Z" fill="#38bdf8"/>
-  <path d="M44 24h10v38h18v10H44V24Z" fill="#a3e635"/>
-  <path d="M67 33l10 15-10 15-7-4 7-11-7-11 7-4Z" fill="#f8fafc"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="LLCode Logo">
+  <defs>
+    <radialGradient id="q-bg" cx="50%" cy="46%" r="65%">
+      <stop offset="0%" stop-color="#122136"/>
+      <stop offset="60%" stop-color="#0a101a"/>
+      <stop offset="100%" stop-color="#05080f"/>
+    </radialGradient>
+    <radialGradient id="q-sphere" cx="38%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#1e3a5f" stop-opacity="0.78"/>
+      <stop offset="55%" stop-color="#0f172a" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#060b14" stop-opacity="1"/>
+    </radialGradient>
+    <linearGradient id="q-orbit1" x1="48" y1="180" x2="464" y2="332" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5eead4" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="q-orbit2" x1="464" y1="168" x2="48" y2="344" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#bef264" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="q-glyph" x1="156" y1="130" x2="356" y2="370" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#99f6e4"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <filter id="q-glow" filterUnits="userSpaceOnUse" x="0" y="0" width="512" height="512">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#q-bg)" stroke="#1e293b" stroke-width="4"/>
+
+  <circle cx="256" cy="256" r="146" fill="url(#q-sphere)" stroke="#38bdf8" stroke-opacity="0.32" stroke-width="2.5"/>
+
+  <ellipse cx="256" cy="256" rx="206" ry="70" transform="rotate(-24 256 256)"
+           fill="none" stroke="url(#q-orbit1)" stroke-width="4.5" filter="url(#q-glow)"/>
+  <ellipse cx="256" cy="256" rx="196" ry="62" transform="rotate(28 256 256)"
+           fill="none" stroke="url(#q-orbit2)" stroke-width="3.2" opacity="0.88"/>
+
+  <circle cx="441" cy="175" r="11" fill="#bef264" filter="url(#q-glow)"/>
+  <circle cx="84" cy="338" r="8" fill="#5eead4" filter="url(#q-glow)"/>
+
+  <g fill="none" stroke="url(#q-glyph)" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" filter="url(#q-glow)">
+    <path d="M194 156 V282 Q194 300 212 300 H254"/>
+    <path d="M158 334 Q158 352 178 352 H328 Q348 352 348 332 V292"/>
+    <path d="M254 352 V222 Q254 204 272 204 H328 Q348 204 348 222 V242"/>
+  </g>
 </svg>

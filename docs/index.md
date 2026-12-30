@@ -12,7 +12,7 @@ hero:
   text: Java 工程师的 AI 应用与工程化笔记
   tagline: 以教程主线带你系统学习 Spring AI，以 7 大工程主题域与 L1/L2/L3 深度梯度沉淀 RAG、MCP、Agent 与生产治理实践。
   image:
-    src: /images/llcode-logo.svg
+    src: /images/llcode-hero-logo.svg
     alt: LLCoding 博客
   actions:
     - theme: brand

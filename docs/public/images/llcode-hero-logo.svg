@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="LLCode Quantum Orbital Logo">
+  <defs>
+    <radialGradient id="q-bg" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#122136"/>
+      <stop offset="60%" stop-color="#0a101a"/>
+      <stop offset="100%" stop-color="#05080f"/>
+    </radialGradient>
+    <radialGradient id="q-sphere" cx="38%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#1e3a5f" stop-opacity="0.75"/>
+      <stop offset="55%" stop-color="#0f172a" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#060b14" stop-opacity="1"/>
+    </radialGradient>
+    <linearGradient id="q-orbit1" x1="64" y1="160" x2="448" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5eead4" stop-opacity="0.92"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.92"/>
+    </linearGradient>
+    <linearGradient id="q-orbit2" x1="448" y1="140" x2="64" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#bef264" stop-opacity="0.78"/>
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0.82"/>
+    </linearGradient>
+    <linearGradient id="q-glyph" x1="170" y1="120" x2="340" y2="310" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#99f6e4"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <filter id="q-glow" filterUnits="userSpaceOnUse" x="0" y="0" width="512" height="512">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect x="16" y="16" width="480" height="480" rx="108" fill="url(#q-bg)" stroke="#1e293b" stroke-width="3"/>
+
+  <circle cx="256" cy="218" r="128" fill="url(#q-sphere)" stroke="#38bdf8" stroke-opacity="0.28" stroke-width="2"/>
+
+  <ellipse cx="256" cy="218" rx="184" ry="62" transform="rotate(-24 256 218)"
+           fill="none" stroke="url(#q-orbit1)" stroke-width="3.5" filter="url(#q-glow)"/>
+  <ellipse cx="256" cy="218" rx="176" ry="56" transform="rotate(28 256 218)"
+           fill="none" stroke="url(#q-orbit2)" stroke-width="2.5" opacity="0.85"/>
+
+  <circle cx="422" cy="146" r="9" fill="#bef264" filter="url(#q-glow)"/>
+  <circle cx="102" cy="292" r="6" fill="#5eead4" filter="url(#q-glow)"/>
+
+  <g fill="none" stroke="url(#q-glyph)" stroke-width="17" stroke-linecap="round" stroke-linejoin="round" filter="url(#q-glow)">
+    <path d="M202 134 V242 Q202 258 218 258 H254"/>
+    <path d="M172 288 Q172 302 188 302 H318 Q334 302 334 286 V252"/>
+    <path d="M254 302 V190 Q254 174 270 174 H318 Q334 174 334 190 V206"/>
+  </g>
+
+  <text x="256" y="424" text-anchor="middle"
+        font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+        font-size="40" font-weight="700" letter-spacing="14"
+        fill="#f8fafc">LLCODE</text>
+</svg>
