@@ -24,4 +24,4 @@ category: 关于
 
 - 所有文章均遵循 [内容分级与写作规范](/WRITING_GUIDE)，按 `guide / practice / comparison / deep-dive` 四类文体组织，强调真实版本基线、工程取舍与可验证清单。
 - 站点基于 **VitePress** 构建，通过自动化脚本（`npm run docs:sync`）根据 Frontmatter 自动维护分组侧边栏、归档索引与专栏收录，部署于 Cloudflare Pages。
-- 源码仓库：[Gitee - xiaoaijun/blog](https://gitee.com/xiaoaijun/blog)
+- 源码仓库：[GitHub - LQ742394833/blog](https://github.com/LQ742394833/blog)

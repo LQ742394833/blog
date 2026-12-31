@@ -5,7 +5,7 @@
 项目内容全部使用 Markdown 维护，适合个人长期写作、开源知识库沉淀，也适合作为技术教程站模板复用。源码当前托管仓库为：
 
 ```text
-https://gitee.com/xiaoaijun/blog.git
+https://github.com/LQ742394833/blog.git
 ```
 
 ## 项目定位
@@ -48,7 +48,7 @@ https://gitee.com/xiaoaijun/blog.git
 - TypeScript，用于 VitePress 配置和主题扩展
 - Markdown，用于站点内容维护
 - Cloudflare Pages / Wrangler，用于静态站点部署
-- Gitee / Git，用于源码托管和版本管理
+- GitHub / Git，用于源码托管和版本管理
 
 ## 快速开始
 
@@ -434,18 +434,17 @@ pages_build_output_dir = "docs/.vitepress/dist"
 NODE_VERSION = "20"
 ```
 
-### Gitee / GitHub 镜像方案
+### GitHub + Cloudflare Pages 方案
 
 推荐维护方式：
 
 ```text
-Gitee 保存源码
-  -> GitHub 或 GitLab 镜像仓库
-  -> Cloudflare Pages 自动构建
+GitHub 保存源码
+  -> Cloudflare Pages 连接 GitHub 仓库自动构建
   -> 发布静态站点
 ```
 
-如果不想维护镜像仓库，可以本地执行：
+如果不想连接仓库，可以本地执行：
 
 ```bash
 npm run docs:build
@@ -486,8 +485,8 @@ Thumbs.db
 2. 本地运行 `npm run docs:dev` 预览内容。
 3. 新增文章后同步更新分类页和侧边栏。
 4. 提交前运行 `npm run docs:build`。
-5. 使用 Git 提交到 Gitee。
-6. 同步到部署镜像仓库后，由 Cloudflare Pages 自动构建发布。
+5. 使用 Git 提交并推送到 GitHub。
+6. 由 Cloudflare Pages 自动构建发布。
 
 提交前建议检查：
 
@@ -603,4 +602,4 @@ head: [
 
 - 项目名称：LLCoding博客
 - 主要方向：Java、Spring AI、AI 应用工程化、Vibe Coding、RAG、Agent
-- 源码仓库：`https://gitee.com/xiaoaijun/blog.git`
+- 源码仓库：`https://github.com/LQ742394833/blog.git`
