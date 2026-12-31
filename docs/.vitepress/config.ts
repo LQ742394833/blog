@@ -1,7 +1,11 @@
 import { defineConfig } from 'vitepress'
 import { articlesSidebar } from './generated/articles-sidebar'
 
+// GitHub Pages 项目页部署在 /blog/ 子路径（由 CI 注入 VITEPRESS_BASE）；本地与自定义域名默认根路径
+const base = process.env.VITEPRESS_BASE || '/'
+
 export default defineConfig({
+  base,
   title: 'LLCoding 博客',
   titleTemplate: 'LLCoding 博客 | :title',
   description: '专注 Java、AI 应用开发和工程实践的个人技术教程站',
@@ -11,7 +15,7 @@ export default defineConfig({
   appearance: true,
   srcExclude: ['research/**'],
   head: [
-    ['link', { rel: 'icon', type: 'image/svg+xml', href: '/images/llcode-logo.svg' }]
+    ['link', { rel: 'icon', type: 'image/svg+xml', href: `${base}images/llcode-logo.svg` }]
   ],
   themeConfig: {
     logo: '/images/llcode-logo.svg',

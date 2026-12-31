@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { withBase } from 'vitepress'
 import archiveData from '../../generated/articles-data.json'
 
 interface ArticleItem {
@@ -46,13 +47,13 @@ function levelClass(level: string): string {
     <div class="section-block">
       <div class="section-head">
         <h2>按主题域探索</h2>
-        <a href="/articles/" class="section-more">进入完整筛选库 →</a>
+        <a :href="withBase('/articles/')" class="section-more">进入完整筛选库 →</a>
       </div>
       <div class="domain-grid">
         <a
           v-for="d in domains"
           :key="d.id"
-          :href="`/articles/?domain=${d.id}`"
+          :href="withBase(`/articles/?domain=${d.id}`)"
           class="domain-card"
         >
           <div class="domain-top">
@@ -67,13 +68,13 @@ function levelClass(level: string): string {
     <div class="section-block">
       <div class="section-head">
         <h2>最近更新</h2>
-        <a href="/articles/" class="section-more">查看全部 {{ archiveData.total }} 篇 →</a>
+        <a :href="withBase('/articles/')" class="section-more">查看全部 {{ archiveData.total }} 篇 →</a>
       </div>
       <div class="latest-grid">
         <a
           v-for="item in latestArticles"
           :key="item.slug"
-          :href="item.link"
+          :href="withBase(item.link)"
           class="latest-card"
           :title="item.title"
         >

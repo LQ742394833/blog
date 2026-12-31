@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { computed, onMounted, ref } from 'vue'
+import { withBase } from 'vitepress'
 import archiveData from '../../generated/articles-data.json'
 
 interface ArticleItem {
@@ -187,7 +188,7 @@ function levelClass(level: string): string {
           <span class="badge badge-type">{{ item.articleTypeLabel }}</span>
           <span class="card-date">{{ item.date }}</span>
         </div>
-        <a :href="item.link" class="card-title" :title="item.title">
+        <a :href="withBase(item.link)" class="card-title" :title="item.title">
           <span class="card-title-main">{{ item.mainTitle }}</span>
           <span v-if="item.subTitle" class="card-title-sub">{{ item.subTitle }}</span>
         </a>
