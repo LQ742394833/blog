@@ -157,7 +157,7 @@ Agent 必须有明确终止条件：
 
 <!-- AUTO-ARTICLES:START -->
 
-## 专栏收录文章（共 50 篇）
+## 专栏收录文章（共 51 篇）
 
 > 本清单由 `npm run docs:sync` 根据文章 Frontmatter 自动按深度分级生成，无需手工维护。
 
@@ -198,8 +198,9 @@ Agent 必须有明确终止条件：
 - [AI Agent 事件驱动等待入门](/articles/ai-agent-event-driven-waiting-for-java-beginners) `工程实战` · 2026-08-17
 - [AI Agent 超时与取消入门](/articles/ai-agent-timeout-cancellation-for-java-beginners) `工程实战` · 2026-07-28
 
-### L3-进阶（19 篇）
+### L3-进阶（20 篇）
 
+- [Java Agent 编排与持久化选型对比](/articles/java-agent-orchestration-frameworks-comparison) `选型对比` · 2026-12-31
 - [AI Agent 递归委派治理入门](/articles/ai-agent-recursive-delegation-governance-for-java-beginners) `进阶治理` · 2026-11-25
 - [AI Agent 运行状态机入门](/articles/ai-agent-run-state-machine-for-java-beginners) `进阶治理` · 2026-11-21
 - [AI Agent 澄清门禁入门](/articles/ai-agent-clarification-gate-for-java-beginners) `进阶治理` · 2026-11-19

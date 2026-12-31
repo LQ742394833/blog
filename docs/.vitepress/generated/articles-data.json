@@ -1,5 +1,5 @@
 {
-  "total": 278,
+  "total": 279,
   "domains": [
     {
       "id": "spring-ai-core",
@@ -17,7 +17,7 @@
       "id": "agent-architecture",
       "label": "Agent 架构与编排",
       "desc": "ReAct、规划执行、多智能体框架、持久化工作流与跨会话记忆",
-      "count": 50
+      "count": 51
     },
     {
       "id": "mcp-a2a-protocols",
@@ -55,7 +55,7 @@
     },
     {
       "id": "L3-进阶",
-      "count": 103
+      "count": 104
     }
   ],
   "articleTypes": [
@@ -77,10 +77,33 @@
     {
       "id": "comparison",
       "label": "选型对比",
-      "count": 4
+      "count": 5
     }
   ],
   "articles": [
+    {
+      "slug": "java-agent-orchestration-frameworks-comparison",
+      "link": "/articles/java-agent-orchestration-frameworks-comparison",
+      "title": "Java Agent 编排与持久化选型对比",
+      "mainTitle": "Java Agent 编排与持久化选型对比",
+      "subTitle": "",
+      "shortTitle": "Agent 编排框架选型",
+      "description": "面向已有 Spring Boot 生产经验的架构师与资深工程师，横向对比 Spring AI 2.1 原生编排、LangGraph4j 1.9、JetBrains Koog 1.5、Google ADK 2.0 与 Temporal / Restate 五类 Java Agent 编排与持久化路线，覆盖状态模型、崩溃恢复、人工审批、运维代价、决策树与防腐层迁移策略。",
+      "date": "2026-12-31",
+      "domain": "agent-architecture",
+      "domainLabel": "Agent 架构与编排",
+      "level": "L3-进阶",
+      "articleType": "comparison",
+      "articleTypeLabel": "选型对比",
+      "tags": [
+        "AI Agent",
+        "Spring AI",
+        "LangGraph4j",
+        "JetBrains Koog",
+        "Google ADK",
+        "Durable Execution"
+      ]
+    },
     {
       "slug": "spring-ai-vs-langchain4j-architecture-comparison",
       "link": "/articles/spring-ai-vs-langchain4j-architecture-comparison",

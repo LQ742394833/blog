@@ -6,7 +6,7 @@ export const articlesSidebar: DefaultTheme.SidebarItem[] = [
     "text": "文章库",
     "items": [
       {
-        "text": "全部文章索引（278 篇）",
+        "text": "全部文章索引（279 篇）",
         "link": "/articles/"
       },
       {
@@ -324,9 +324,13 @@ export const articlesSidebar: DefaultTheme.SidebarItem[] = [
     ]
   },
   {
-    "text": "Agent 架构与编排（50）",
+    "text": "Agent 架构与编排（51）",
     "collapsed": true,
     "items": [
+      {
+        "text": "Agent 编排框架选型",
+        "link": "/articles/java-agent-orchestration-frameworks-comparison"
+      },
       {
         "text": "Agent 长期记忆与后台整理",
         "link": "/articles/spring-ai-auto-memory-and-auto-dream-for-java-beginners"
